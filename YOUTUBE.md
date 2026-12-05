@@ -3,7 +3,7 @@
 Títulos, descripciones, capítulos y textos de miniatura para los 8 episodios de la
 playlist **"Expediente C++ | Curso en español: de 1979 a C++ moderno"**.
 
-Basado en `prompts/ep01`–`ep08`, `ep01/GUION.md` y `ep02/GUION.md` (2026-12-05).
+Basado en `prompts/ep01`–`ep08` y en los guiones de ep01, ep02 y ep03 (2026-12-05).
 
 ## Criterios usados
 
@@ -18,8 +18,9 @@ Basado en `prompts/ep01`–`ep08`, `ep01/GUION.md` y `ep02/GUION.md` (2026-12-05
 - **Las dos primeras líneas de la descripción** (~150 caracteres) son las que se
   ven sin pulsar "más": repiten el gancho y la palabra clave.
 - **Capítulos** con marca de tiempo, empezando en `0:00` (mínimo 3, de 10 s o
-  más): mejoran retención y aparecen en Google. Los de ep01 y ep02 salen de
-  `video/timing.json`; en ep03-ep08 hay que rellenarlos tras el render.
+  más): mejoran retención y aparecen en Google. Los de ep01, ep02 y ep03 salen de
+  `video/timing.json` (inicio de cada escena); en ep04-ep08 hay que rellenarlos
+  tras el render.
 - **Una pregunta para comentarios** y un llamado a suscribirse concreto (el
   siguiente expediente), no genérico.
 - **3 hashtags** como máximo: YouTube muestra los tres primeros sobre el título.
@@ -27,8 +28,8 @@ Basado en `prompts/ep01`–`ep08`, `ep01/GUION.md` y `ep02/GUION.md` (2026-12-05
 - **2 títulos alternativos** por episodio para la prueba A/B de YouTube Studio
   ("Probar y comparar"). La miniatura lleva 2-4 palabras que **complementan**
   el título, no lo repiten.
-- Los datos de las descripciones de ep01 y ep02 salen de sus guiones (verificados
-  en sus `FUENTES.md`). En ep03-ep08 los textos describen el plan del prompt:
+- Los datos de las descripciones de ep01, ep02 y ep03 salen de sus guiones
+  (verificados en sus `FUENTES.md`). En ep04-ep08 los textos describen el plan del prompt:
   revisar contra el guion final antes de publicar y borrar lo que no entre.
 
 ## Etiquetas comunes
@@ -140,7 +141,7 @@ Playlist completa: [enlace a la playlist]
 
 ## Episodio 3: El renacimiento, nace el C++ moderno
 
-- **Estado:** por generar (`prompts/ep03_cpp11_cpp14.md`).
+- **Estado:** listo (`ep03/ep03.mp4`, 11:00, voz Rodrigo).
 - **Título:** `C++11 cambió todo: el mismo código antes y después | Expediente C++ #03`
 - **Alternativa A:** `Qué es el C++ moderno (y por qué empezó en C++11) | Expediente C++ #03`
 - **Alternativa B:** `auto, lambdas, move y smart pointers: nace C++ moderno | Expediente C++ #03`
@@ -151,14 +152,26 @@ El mismo programa en C++03 y en C++11, lado a lado. La diferencia se ve antes de
 explicarla: así nació el C++ moderno.
 
 C++11 cambió la forma de escribir C++. Vemos qué significa "moderno" y cada
-novedad desde el problema que resuelve: auto, decltype, range-for, nullptr,
-enum class e inicialización con llaves; lambdas; move semantics y referencias
-rvalue; unique_ptr y shared_ptr para olvidarte de delete; constexpr, override y
-final; y la nueva biblioteca con thread, mutex y future. Cerramos con C++14:
-lambdas genéricas, make_unique y más.
+novedad desde el problema que resuelve, con su error típico compilado: auto,
+decltype, for de rango, nullptr, enum class e inicialización con llaves;
+lambdas y capturas; move semantics y referencias rvalue; unique_ptr y
+shared_ptr para olvidarte de delete (y el adiós a auto_ptr); constexpr,
+override, final y plantillas variádicas; y la nueva biblioteca: array,
+unordered_map, thread, mutex y future. Cerramos con C++14: lambdas genéricas,
+retorno deducido, make_unique, constexpr con bucles, literales binarios,
+separador de dígitos y plantillas de variables.
 
 Capítulos
-0:00 [rellenar tras el render]
+0:00 El mismo programa en C++03 y en C++11
+0:39 Por qué C++11 y qué es el C++ moderno
+1:52 Escribir menos: auto, decltype, nullptr, enum class y llaves
+3:33 Lambdas: funciones donde se usan
+4:33 Mover en vez de copiar: rvalue references y std::move
+5:43 Memoria sin delete: unique_ptr y shared_ptr
+6:57 Trabajo en compilación: constexpr, override y variádicas
+8:02 La biblioteca nueva: array, unordered_map, thread y future
+9:07 C++14: lambdas genéricas, make_unique y más
+10:17 Antes y después (y rumbo a C++17)
 
 Todo el código del video está compilado. Código y cheat sheet: [enlace al repo]
 
@@ -365,7 +378,7 @@ Playlist completa: [enlace a la playlist]
 ## Antes de publicar
 
 - Sustituir `[enlace a la playlist]` y `[enlace al repo]`.
-- Rellenar los capítulos de ep03-ep08 con `video/timing.json` de cada episodio
+- Rellenar los capítulos de ep04-ep08 con `video/timing.json` de cada episodio
   (inicio de cada escena) y revisar que el primero sea `0:00`.
 - Cotejar cada descripción con el guion final: quitar temas que no entraron y
   ajustar las cifras del título o la miniatura (ep04, ep05) a lo que muestra el
