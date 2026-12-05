@@ -1,7 +1,8 @@
 # Expediente C++ — Títulos y descripciones para YouTube
 
 Títulos, descripciones, capítulos y textos de miniatura para los 8 episodios de la
-playlist **"Expediente C++ | Curso en español: de 1979 a C++ moderno"**.
+playlist **"Expediente C++ | Curso en español: de 1979 a C++ moderno"**:
+<https://www.youtube.com/playlist?list=PLDec35dxaOGE>.
 
 Basado en `prompts/ep01`–`ep08` y en los guiones de ep01, ep02 y ep03 (2026-12-05).
 
@@ -90,7 +91,7 @@ comentarios.
 Próximo expediente: las piezas del lenguaje y C++98. Suscríbete y activa la
 campana para no perderte el caso.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #programacion #historiadelaprogramacion
 ```
@@ -134,7 +135,7 @@ templates o la STL? Cuéntamelo abajo.
 Próximo expediente: C++11, el renacimiento. El momento en que nace el C++
 moderno. Suscríbete para verlo.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #aprenderprogramacion #cplusplus
 ```
@@ -180,7 +181,7 @@ terminaste de entender?
 
 Próximo expediente: C++17, menos ceremonia. Suscríbete para no perdértelo.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #cpp11 #programacion
 ```
@@ -217,7 +218,7 @@ Pregunta para ti: ¿tu proyecto ya usa C++17 o sigue en una versión anterior?
 
 Próximo expediente: C++20, el gran salto. Suscríbete para verlo.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #cpp17 #programacion
 ```
@@ -256,7 +257,7 @@ producción?
 Próximo expediente: C++23, C++26 y la comparación con C++17. Suscríbete para
 verlo.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #cpp20 #programacion
 ```
@@ -295,7 +296,7 @@ Pregunta para ti: ¿qué novedad de C++26 esperas más: reflection o contracts?
 Próximo expediente: de la terminal a tu app, con Makefile, CMake e import std.
 Suscríbete para verlo.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #cpp23 #cpp26
 ```
@@ -330,7 +331,7 @@ Pregunta para ti: ¿Makefile o CMake? ¿Cuál usas y por qué?
 Próximo expediente: los aliados, los frameworks y librerías de C++ por caso de
 uso. Suscríbete para el cierre de la serie.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #cmake #programacion
 ```
@@ -370,14 +371,14 @@ Pregunta para ti: ¿qué librería de C++ no puede faltar en tu proyecto?
 Este es el último expediente de la serie. Si te sirvió, suscríbete y comparte la
 playlist con alguien que esté aprendiendo C++.
 
-Playlist completa: [enlace a la playlist]
+Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 #cpp #programacion #cplusplus
 ```
 
 ## Antes de publicar
 
-- Sustituir `[enlace a la playlist]` y `[enlace al repo]`.
+- Sustituir `[enlace al repo]` (la playlist ya está enlazada).
 - Rellenar los capítulos de ep04-ep08 con `video/timing.json` de cada episodio
   (inicio de cada escena) y revisar que el primero sea `0:00`.
 - Cotejar cada descripción con el guion final: quitar temas que no entraron y
