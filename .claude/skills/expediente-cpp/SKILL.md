@@ -47,6 +47,11 @@ El episodio 1 (`ep01/`) es la implementación de referencia. Para un episodio nu
 - Profundidad 2.5D: tres `.layer` con `data-p` (0.6 mesa, 1 plano principal, 1.3 primer plano desenfocado). La cámara (`K.cam`) mueve las capas con parallax.
 - Evitar: gradientes neón, tarjetas genéricas, slides con bullets, emojis.
 - Créditos de fotos en pantalla (`.credit`, claro sobre la mesa, `data-layout-ignore`). El logo de C++ va en la capa `<!--OVER-->`, sin rotación ni filtros; solo opacidad/escala uniforme.
+- **Assets nuevos en cada episodio (libertad del agente).** No te limites a los del ep01: agrega todos los que
+  sirvan a la meta (fotos de época, personas, documentos del comité, hardware, logos de proyectos sin alterar,
+  capturas propias). Sin pedir permiso, siempre que sean dominio público, CC0 o licencia compatible verificada en
+  la ficha (Commons por API), descargados a una carpeta nueva dentro de `epNN/`, revisados antes de usarlos y
+  registrados en `CREDITS.md`. Lo único que sigue requiriendo permiso: modelos, paquetes, instalaciones y `sudo`.
 - Fotos de terceros: convertir a duotono tinta/papel (máx. 1400 px) y registrar autor, URL, licencia y cambios en `CREDITS.md`. Licencias comprobadas con la API de Commons (`prop=imageinfo&iiprop=extmetadata`).
 
 ## 5. Motion (kit `video/src/kit.js`)

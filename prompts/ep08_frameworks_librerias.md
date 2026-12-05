@@ -117,6 +117,8 @@ skill, secciones 1, 3 y 5).
 
 ## Assets
 
+- Tienes libertad para agregar todos los assets nuevos que quieras, siempre que
+  sirvan a la meta del episodio. No hace falta pedir permiso para bajarlos.
 - Reutiliza los assets de `assets/` y de episodios anteriores cuando sirvan.
 - Usa logos de frameworks y librerías solo si su licencia o guía de marca lo
   permite; registra esa verificación. Si no está claro, usa el nombre en

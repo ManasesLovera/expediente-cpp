@@ -119,8 +119,11 @@ skill, secciones 1, 3 y 5).
 
 ## Assets
 
+- Tienes libertad para agregar todos los assets nuevos que quieras, siempre que
+  sirvan a la meta del episodio (fotos de época, documentos, personas, hardware,
+  logos de proyectos sin alterar…). No hace falta pedir permiso para bajarlos.
 - Reutiliza los assets de `assets/` y de episodios anteriores cuando sirvan.
-- Si hace falta algo nuevo: dominio público, CC0 o licencias que permitan este
+- Para cada asset nuevo: dominio público, CC0 o licencias que permitan este
   uso, en alta resolución, con la licencia verificada en la ficha del archivo.
 - Registra autor, URL y licencia en `ep07/CREDITS.md`.
 - El logo de C++ va sin ninguna alteración. Usa logos de herramientas (CMake,
