@@ -26,9 +26,8 @@ Un prompt por episodio de "Expediente C++ | Curso en español: de 1979 a C++ mod
 
 ## Notas
 
-- `ep01_origen.md` es una copia de `../PROMPT_CLAUDE_CODE.md` (el original se
-  dejó en su sitio), con líneas en blanco añadidas para markdownlint y sin la
-  sección "ESTADO ACTUAL" de la sesión del episodio 1, para poder empezar de
-  cero.
+- `ep01_origen.md` es el prompt original del episodio 1, con líneas en blanco
+  añadidas para markdownlint y sin la sección "ESTADO ACTUAL" de aquella sesión,
+  para poder empezar de cero.
 - Las palabras de guion de los episodios 3 a 8 se estimaron a ~150 palabras por
   minuto, igual que el episodio 2 (1500-1800 para 10-12 min).

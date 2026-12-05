@@ -105,7 +105,6 @@ Idea: acompañar cada episodio con un repo o cheat sheet con el detalle completo
 
 Inventario observado el 2026-12-05 (solo lectura; el episodio 1 seguía en generación).
 
-- `PROMPT_CLAUDE_CODE.md` — prompt del episodio 1 (original).
 - `prompts/` — un prompt por episodio (`ep01`–`ep08`) y `README.md` con el
   orden de uso.
 - `.claude/skills/expediente-cpp/SKILL.md` — skill del proyecto.
