@@ -90,8 +90,12 @@ python3 epNN/tools/build.py               # compositions/*.html, index.html, cue
 python3 epNN/tools/mezcla.py              # mezcla y master
 cd epNN/video && npx hyperframes check    # debe decir "Check passed"
 npx hyperframes snapshot --at <tiempos> --no-end -o <dir>   # revisar cada estación
-npx hyperframes render -o renders/epNN_render.mp4 --quality looks
+nice -n 19 npx hyperframes render -o renders/epNN_render.mp4 --quality looks --workers 1   # SIEMPRE bajo CPU (ver abajo)
 ```
+
+**Render siempre en modo bajo CPU (obligatorio).** Con `--workers auto` el equipo del usuario se congela; prefiere
+esperar más. Usa `nice -n 19` y `--workers 1` en `render`, y `nice -n 19` en `check`, `snapshot`, `narrar.py`,
+`soundtrack.py` y `mezcla.py`; corre el render en segundo plano. No subas los workers para ganar tiempo.
 
 Remux final con el master: `ffmpeg -i render.mp4 -i ../audio/mezcla_master.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart epNN.mp4`, y verificar con `ebur128=peak=true`.
 
@@ -119,3 +123,19 @@ Remux final con el master: `ffmpeg -i render.mp4 -i ../audio/mezcla_master.wav -
 - `tiempos.py`: el relleno final de escena se calcula con `frames * (SR // 30)` (con `dur * SR` en coma flotante podía salir negativo).
 - Una escena por estación de cámara de ~1900 px; cada estación ≈ un párrafo. 10 escenas ≈ 10,5 min con ~1480 palabras (Rodrigo ≈ 140 palabras/min).
 - Prueba el build con un `timing.json` provisional (duración por longitud de cláusula) mientras se genera la voz: permite revisar layout y `check` en paralelo.
+
+## 10. Lecciones del episodio 3
+
+- Voz: el ep03 también va con Rodrigo (el usuario lo pidió "igual que ep02"). Si el prompt dice otra voz, pregunta.
+- Si ya hay un `zonos3-server` en 1919, úsalo y bájale la prioridad (`renice -n 19 -p <pid>`); narra con `nice -n 19 python3 tools/narrar.py` en segundo plano (≈ 15 min para ~1450 palabras).
+- `narrar.py` lee el guion **al arrancar**: si corriges el guion mientras narra, regenera después ese párrafo (`narrar.py 9.4`).
+- `numero()` ahora cubre 2000–2099 ("dos mil once"). Diccionario ampliado con `nullptr`, `constexpr`, `unique_ptr`, `std::move`, etc. (ver `ep03/PRONUNCIACION.md`).
+- Control de duración sin ASR: palabras por minuto por párrafo (110–170 es normal; los párrafos con muchas siglas como "C++14" bajan a ~100 porque una "palabra" son cuatro sílabas habladas).
+- `code/compila.sh` elige el estándar por archivo (`std_de`) y genera también los logs "cruzados": lo de C++11 compilado como C++03 y lo de C++14 como C++11. Revisa esos logs antes de narrar qué falla y qué solo avisa (el separador de dígitos en C++11 da aviso **y** error).
+- `.layer > .o` fuerza `width: max-content`: un ancho puesto en el `<style>` de la escena pierde; pon el ancho **en línea** (`style="width:520px"`) en fichas con texto que debe partirse.
+- Una hoja de código estrecha con líneas largas se desborda y asoma en la estación vecina: ancho de hoja ≥ (caracteres × 16,8 px a 28 px) + 88 px.
+- Tamaños mínimos de la serie desde ep03: `.code.sm` 28/39 px, `.log` 28/36 px, `.meta` 28 px (elimina casi todos los `text_below_floor`).
+- `tiempos.py` tiene `COLA_ESC` por escena: la escena 1 (carpeta de título) y la 10 (despedida) necesitan ~4 s de cola para que el título se lea.
+- Sello de la ficha de capítulo en `left:860px` (en 1060 se salía de la carpeta).
+- Antes/después "como hojas del expediente": hoja vieja a la izquierda con tachón SVG y sello, hoja nueva encima a la derecha solapando solo el margen (sin tapar código, sin `content_overlap`).
+- Render con poca CPU **siempre** (pedido del usuario: la PC se congelaba con varios workers y prefiere esperar): `nice -n 19 npx hyperframes render --workers 1`; check, snapshots, voz y audio también con `nice -n 19`. Ver sección 7.
