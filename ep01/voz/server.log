@@ -1,0 +1,41 @@
+zonos3-server: using zac-keep2.gguf found next to model: gguf/zac-keep2.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | Intel(R) Core(TM) i7-4712MQ CPU @ 2.30GHz; loaded 190 tensors, 0.58 GiB
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.56s (RTF 2.323)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.74s (RTF 2.438)
+zonos3-server: backbone warmup (4 ladder widths) in 3583 ms
+zonos3-server: backbone=gguf/backbone-ptq.gguf decoders=[keep2_plain=gguf/zac-keep2.gguf] spk-encoder=gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=(none) backend=CPU batch=8 zac-threads=4 python-src=/home/mlovera/AI/ZONOS3-Mini/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /home/mlovera/AI/ZONOS3-Mini/studio/dist)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.21s (RTF 2.747)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 4.35s (RTF 2.836)

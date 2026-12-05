@@ -1,0 +1,1 @@
+Para entender C++, primero hay que abrir dos carpetas. La primera es C. Lo creó Dennis Ritchie en los Laboratorios Bell, a partir del lenguaje B de Ken Thompson, entre 1971 y 1973. En el verano de 1973, el núcleo de UNIX se reescribió en C. C era rápido, cercano a la máquina y portable.

@@ -1,0 +1,1 @@
+Ahora vamos a ver qué es RAII en C++: Resource Acquisition Is Initialization. Veremos qué problema resuelve, y por qué es la base del C++ moderno.

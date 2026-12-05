@@ -1,0 +1,1 @@
+El error común es olvidar virtual. Sin esa palabra, la llamada se decide por el tipo del puntero, no por el objeto. Esta referencia apunta a un cuadrado, y aun así imprime cero. Y una regla más: si vas a borrar objetos derivados a través de la base, el destructor de la base también debe ser virtual.

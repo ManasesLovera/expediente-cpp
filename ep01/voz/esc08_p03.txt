@@ -1,0 +1,1 @@
+En el próximo expediente abrimos esa carpeta: los fundamentos del lenguaje, C++98 y C++03. Nos vemos ahí.

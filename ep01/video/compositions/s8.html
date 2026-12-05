@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /><title>Escena 8</title></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Anton"; src: url("../assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-VF.ttf") format("truetype"); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-Italic-VF.ttf") format("truetype"); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #1B1A17; color: #1B1A17; font-family: "Courier Prime", monospace; }
+.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.desk { position: absolute; left: -2400px; top: -1600px; width: 9600px; height: 6000px;
+  background: url("../assets/tex/mesa.jpg") 0 0 / 2400px 1500px repeat; }
+.o { position: absolute; box-sizing: border-box; }
+.shadow { filter: drop-shadow(0 16px 20px rgba(12, 11, 10, 0.55)) drop-shadow(0 2px 3px rgba(12, 11, 10, 0.45)); }
+.shadow-lo { filter: drop-shadow(0 6px 8px rgba(12, 11, 10, 0.45)); }
+
+/* Papeles */
+.paper { background: url("../assets/tex/papel_1.jpg") center / cover; color: #1B1A17; }
+.paper.p2 { background-image: url("../assets/tex/papel_2.jpg"); }
+.paper.p3 { background-image: url("../assets/tex/papel_3.jpg"); }
+.paper.claro { background-image: url("../assets/tex/papel_claro.jpg"); }
+.manila { background: url("../assets/tex/manila.jpg") center / cover; color: #1B1A17; }
+.pad { padding: 56px 64px; }
+.card { background:
+    linear-gradient(#C8372D, #C8372D) 0 96px / 100% 3px no-repeat,
+    repeating-linear-gradient(to bottom, rgba(31, 78, 121, 0) 0 50px, rgba(31, 78, 121, 0.32) 50px 52px) 0 98px / 100% 100% no-repeat,
+    url("../assets/tex/papel_claro.jpg") center / cover;
+  padding: 26px 40px 30px; color: #1B1A17; }
+.card .head { font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.06em; text-transform: uppercase; height: 66px; }
+.card .line { font-size: 31px; line-height: 52px; }
+
+/* Carpeta */
+.folder { background: url("../assets/tex/manila.jpg") center / cover; border-radius: 6px; }
+.folder .tab { position: absolute; top: -58px; height: 62px; padding: 8px 30px 0; border-radius: 10px 10px 0 0;
+  background: url("../assets/tex/manila.jpg") 0 0 / 600px 400px; font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.08em; }
+.folder .cover { position: absolute; inset: 0; background: url("../assets/tex/manila.jpg") 30% 40% / cover;
+  transform-origin: 0 50%; border-radius: 6px; box-shadow: inset 0 0 0 2px rgba(27, 26, 23, 0.12); }
+
+/* Tipografía */
+.anton { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.01em; }
+.serif { font-family: "Playfair Display", serif; }
+.serif-i { font-family: "Playfair Display", serif; font-style: italic; }
+.mono { font-family: "Courier Prime", monospace; }
+.b { font-weight: 700; }
+.ink { color: #1B1A17; } .red { color: #C8372D; } .blue { color: #1F4E79; } .mustard { color: #E0A526; } .paper-c { color: #EDE3CF; }
+.small { font-size: 22px; } .meta { font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; }
+.credit { font-family: "Courier Prime"; font-size: 20px; color: rgba(237, 227, 207, 0.88); line-height: 1.25; }
+.typed span.ch { opacity: 0; }
+
+/* Sello */
+.stamp { position: absolute; color: #C8372D; border: 7px solid currentColor; border-radius: 8px; padding: 6px 26px 10px;
+  font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 64px; line-height: 1.05; letter-spacing: 0.04em; white-space: nowrap;
+  -webkit-mask-image: url("../assets/tex/tinta.png"); mask-image: url("../assets/tex/tinta.png");
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; mix-blend-mode: multiply; }
+.stamp.blue { color: #1F4E79; }
+.stamp.round { border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+.stamp .sub { display: block; font-family: "Courier Prime"; font-weight: 700; font-size: 24px; letter-spacing: 0.12em; }
+
+/* Cinta adhesiva */
+.tape { position: absolute; height: 48px; background: rgba(224, 165, 38, 0.55); mix-blend-mode: multiply;
+  clip-path: polygon(0 8%, 3% 0, 6% 10%, 9% 0, 100% 0, 97% 12%, 100% 26%, 97% 40%, 100% 55%, 97% 70%, 100% 86%, 97% 100%, 0 100%, 3% 88%, 0 72%, 3% 58%, 0 44%, 3% 30%); }
+
+/* Marcador / subrayado */
+.hl { position: relative; display: inline-block; isolation: isolate; }
+.hl > .mk { position: absolute; left: -8px; right: -8px; top: 18%; bottom: 4%; background: rgba(224, 165, 38, 0.75);
+  transform-origin: 0 50%; mix-blend-mode: multiply; border-radius: 3px 8px 4px 9px; }
+.hl.solid > .mk { mix-blend-mode: normal; }
+.hl.solid > span:not(.mk) { position: relative; }
+.hl.red > .mk { background: rgba(200, 55, 45, 0.35); }
+.hl.blue > .mk { background: rgba(31, 78, 121, 0.28); }
+.ul { position: absolute; height: 8px; background: #C8372D; border-radius: 4px; transform-origin: 0 50%; }
+.ul.blue { background: #1F4E79; } .ul.mustard { background: #E0A526; }
+
+/* Fotos recortadas */
+.photo { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 18px 18px 0; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo .cap { padding: 12px 4px 14px; font-family: "Courier Prime"; font-size: 24px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Código */
+.code { font-family: "Courier Prime", monospace; font-size: 30px; line-height: 42px; white-space: pre; color: #1B1A17; }
+.code .k { color: #1F4E79; font-weight: 700; } .code .c { color: #6d6458; font-style: italic; } .code .n { color: #C8372D; }
+
+/* SVG dibujado a mano */
+svg.draw { position: absolute; overflow: visible; }
+svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Capas de acabado */
+.lamp { position: absolute; inset: 0; background: radial-gradient(circle at 28% 18%, rgba(224, 165, 38, 0.16), rgba(224, 165, 38, 0) 60%); mix-blend-mode: screen; }
+.vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, rgba(12, 11, 10, 0) 58%, rgba(12, 11, 10, 0.55) 100%); }
+.grain { position: absolute; left: -512px; top: -512px; width: 2944px; height: 2104px; background: url("../assets/tex/grano.png") 0 0 / 512px 512px repeat;
+  mix-blend-mode: overlay; opacity: 0.55; }
+.top { position: absolute; inset: 0; }
+.rotulo { position: absolute; left: 64px; bottom: 54px; padding: 10px 22px 8px; background: #1B1A17; color: #EDE3CF;
+  font-family: "Courier Prime"; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; }
+.rotulo .dot { color: #C8372D; }
+
+
+  #s8-logo { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 28px; box-shadow: 0 16px 22px rgba(12,11,10,.55); }
+  #s8-logo img { display: block; width: 100%; height: auto; }
+  #s8-fin { position: absolute; inset: 0; background: #1B1A17; }
+
+      </style>
+      <div id="root" data-composition-id="s8" data-width="1920" data-height="1080" data-duration="36.4333">
+<div class="layer" data-p="0.6">
+  <div class="desk"></div>
+  <div class="o" style="left:-150px;top:-200px;width:500px;height:500px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.7"></div>
+  <div class="o shadow-lo" style="left:1700px;top:-500px;width:640px;height:860px;rotate:11deg"><div class="paper p3" style="position:absolute;inset:0" data-torn="l" id="s8-bg1"></div></div>
+  <div class="o" style="left:100px;top:2300px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-6deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- Estación 1: el dilema resuelto -->
+  <div class="o card shadow" id="s8-org" style="left:90px;top:300px;width:640px;height:400px;rotate:-3deg">
+    <div class="head">Ficha A</div>
+    <div class="anton blue" style="font-size:96px">Organización</div>
+    <svg class="draw" id="s8-ck1" style="left:470px;top:250px" width="120" height="100" viewBox="0 0 120 100"><path d="M10 55 L45 88 L110 10" stroke="#1F4E79" stroke-width="12"/></svg>
+  </div>
+  <div class="o card shadow" id="s8-vel" style="left:1190px;top:320px;width:640px;height:400px;rotate:2.5deg">
+    <div class="head">Ficha B</div>
+    <div class="anton red" style="font-size:110px">Velocidad</div>
+    <svg class="draw" id="s8-ck2" style="left:470px;top:250px" width="120" height="100" viewBox="0 0 120 100"><path d="M10 55 L45 88 L110 10" stroke="#C8372D" stroke-width="12"/></svg>
+  </div>
+  <svg class="draw" id="s8-hilo" style="left:700px;top:470px" width="520" height="140" viewBox="0 0 520 140">
+    <path d="M10 30 Q 130 120 260 70 Q 390 20 510 40" stroke="#C8372D" stroke-width="6"/>
+  </svg>
+  <div class="o paper shadow" id="s8-cpp" style="left:780px;top:560px;width:360px;height:250px;display:flex;align-items:center;justify-content:center">
+    <div class="anton ink" style="font-size:170px">C++</div>
+  </div>
+  <div class="o serif-i paper-c" id="s8-dos" style="left:200px;top:880px;width:1520px;font-size:62px;text-align:center">las dos cosas: velocidad <span class="mustard">y</span> organización</div>
+
+  <!-- Estación 2: C++98 -->
+  <div class="o paper shadow anton" id="s8-reglas" style="left:110px;top:1180px;padding:20px 40px 14px;font-size:110px;rotate:-1.5deg">Reglas comunes</div>
+  <div class="o card shadow" id="s8-iso" style="left:110px;top:1420px;width:920px;height:520px;rotate:1deg">
+    <div class="head">Estandarización</div>
+    <div class="line typed" id="s8-isoT1" style="font-size:40px">1998 · primer estándar ISO</div>
+    <div class="anton blue" id="s8-98" style="font-size:230px;margin-top:20px">C++98</div>
+  </div>
+  <div class="stamp" id="s8-isoS" style="left:1120px;top:1520px;rotate:-8deg;font-size:110px">ISO · 1998</div>
+  <div class="o mono paper-c typed" id="s8-mill" style="left:1120px;top:1760px;width:700px;font-size:38px;line-height:1.3">millones de personas, un mismo lenguaje</div>
+
+  <!-- Estación 3: próximo expediente -->
+  <div class="o folder shadow" id="s8-ep2" style="left:110px;top:2320px;width:1240px;height:760px;rotate:-1deg">
+    <div class="tab" style="left:50px">EXPEDIENTE N.º 02</div>
+    <div style="position:absolute;left:80px;top:90px;width:1080px">
+      <div class="mono meta typed" id="s8-prox">Próximo expediente</div>
+      <div class="anton ink" id="s8-fund" style="font-size:100px;margin-top:20px;white-space:nowrap">Fundamentos del lenguaje</div>
+      <div class="ul" id="s8-fundU" style="left:0;top:178px;width:700px"></div>
+      <div class="anton red typed" id="s8-std" style="font-size:120px;margin-top:86px">C++98 · C++03</div>
+    </div>
+  </div>
+  <div class="stamp" id="s8-abierto" style="left:760px;top:2900px;rotate:-7deg;font-size:86px">Caso abierto</div>
+  <div class="o serif-i paper-c" id="s8-nos" style="left:1380px;top:2900px;width:520px;font-size:64px">Nos vemos ahí.</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:-260px;top:2150px;width:500px;height:400px;rotate:-12deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="l" id="s8-fg1x"></div></div>
+</div>
+        <div class="top"><div class="lamp"></div><div class="vignette"></div><div class="grain"></div></div>
+<div class="o" id="s8-logo" style="left:1480px;top:150px;width:290px;height:326px"><img src="../assets/img/cpp_logo.svg" alt="Logo ISO C++" /></div>
+<div class="rotulo" id="s8-rot">Caso abierto <span class="dot">·</span> Próximo expediente: C++98</div>
+<div id="s8-fin"></div>
+      </div>
+      <script>
+        (function () {
+/* Kit "Expediente": cámara 2.5D, entradas de objetos y registro de SFX.
+   Reglas de movimiento: entradas expo.out, cámara power2.inOut, salidas power3.in (más cortas).
+   En modo headless (Node, build) no toca el DOM: solo registra los cues de sonido. */
+function hfKit(sceneId, C, CE, TEXTS) {
+  const HEADLESS = typeof document === "undefined";
+  const root = HEADLESS ? null : document.querySelector('[data-composition-id="' + sceneId + '"]');
+  const SFX = (globalThis.__sfx = globalThis.__sfx || []);
+  const P = sceneId + "-";
+  const g = HEADLESS ? null : globalThis.gsap;
+
+  function mulberry(seed) {
+    return function () {
+      seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+
+  const $ = (n) => (HEADLESS ? null : root.querySelector("#" + P + n));
+  const all = (n) => (HEADLESS ? [] : [root.querySelector("#" + P + n)].filter(Boolean));
+  function sfx(name, t, gain, extra) { if (name) SFX.push(Object.assign({ scene: sceneId, name: name, t: +t.toFixed(3), gain: gain == null ? 1 : gain }, extra || {})); }
+
+  /* ---------- preparación (solo DOM, determinista) ---------- */
+  if (!HEADLESS) {
+    // bordes rasgados
+    root.querySelectorAll("[data-torn]").forEach((el) => {
+      const sides = el.dataset.torn;
+      const w = el.offsetWidth, h = el.offsetHeight;
+      const r = mulberry(hash(el.id || sceneId + w + h));
+      const amp = parseFloat(el.dataset.amp || "9");
+      const pts = [];
+      const edge = (n, f) => { for (let i = 0; i <= n; i++) pts.push(f(i / n, r() * amp)); };
+      const n = (len) => Math.max(6, Math.round(len / 22));
+      edge(n(w), (u, j) => [u * w, sides.includes("t") ? j : 0]);
+      edge(n(h), (u, j) => [w - (sides.includes("r") ? j : 0), u * h]);
+      edge(n(w), (u, j) => [w - u * w, h - (sides.includes("b") ? j : 0)]);
+      edge(n(h), (u, j) => [sides.includes("l") ? j : 0, h - u * h]);
+      el.style.clipPath = "polygon(" + pts.map((p) => p[0].toFixed(1) + "px " + p[1].toFixed(1) + "px").join(",") + ")";
+    });
+    // texto mecanografiado: un span por carácter
+    root.querySelectorAll(".typed").forEach((el) => {
+      const walk = (node) => {
+        [...node.childNodes].forEach((ch) => {
+          if (ch.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            for (const c of ch.textContent) {
+              if (c === " " || c === "\n") { frag.appendChild(document.createTextNode(c)); continue; }
+              const s = document.createElement("span"); s.className = "ch"; s.textContent = c; frag.appendChild(s);
+            }
+            node.replaceChild(frag, ch);
+          } else if (ch.nodeType === 1 && !ch.classList.contains("mk")) walk(ch);
+        });
+      };
+      walk(el);
+    });
+    // longitudes de trazos SVG
+    root.querySelectorAll("svg.draw path, svg.draw line, svg.draw polyline, svg.draw circle, svg.draw rect").forEach((p) => {
+      const L = Math.ceil(p.getTotalLength ? p.getTotalLength() : 1000) + 2;
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.dataset.len = L;
+    });
+  }
+
+  /* ---------- cámara 2.5D ---------- */
+  const layers = HEADLESS ? [] : [...root.querySelectorAll(".layer")].map((el) => ({ el, p: parseFloat(el.dataset.p || "1") }));
+  function camVals(c, p) {
+    const z = Math.pow(c.z || 1, p);
+    const cx = 960 + (c.x - 960) * p, cy = 540 + (c.y - 540) * p;
+    return { x: 960 - cx * z, y: 540 - cy * z, scale: z };
+  }
+  let camCur = { x: 960, y: 540, z: 1 };
+  function camSet(c) { camCur = c; if (!HEADLESS) layers.forEach(({ el, p }) => g.set(el, camVals(c, p))); }
+  function cam(tl, t, c, dur, opt) {
+    dur = dur || 1.6; opt = opt || {};
+    const dist = Math.hypot(c.x - camCur.x, c.y - camCur.y) + Math.abs((c.z || 1) - (camCur.z || 1)) * 900;
+    if (opt.sfx !== false && dist > 500) sfx("whoosh", t + dur * 0.25, Math.min(0.5, 0.18 + dist / 6000));
+    const from = camCur; camCur = c;
+    if (HEADLESS) return;
+    layers.forEach(({ el, p }) => tl.fromTo(el, camVals(from, p), Object.assign(camVals(c, p), { duration: dur, ease: "power2.inOut", immediateRender: false }), t));
+  }
+
+  /* ---------- entradas (expo.out) ---------- */
+  function ini(n, v) { const e = $(n); if (e) g.set(e, v); return e; }
+  function drop(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.04, o.gain == null ? 0.8 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    const rot = o.rot == null ? 5 : o.rot;
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? -120 : o.dy, x: o.dx || 0, rotation: rot, scale: o.scale || 1.08 },
+      { opacity: 1, y: 0, x: 0, rotation: 0, scale: 1, duration: o.dur || 0.95, ease: "expo.out" }, t);
+  }
+  function slide(tl, n, t, o) {
+    o = o || {}; const d = o.from || "left";
+    sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.05, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 }); const D = o.dist || 1100;
+    const v = { left: { x: -D }, right: { x: D }, top: { y: -D }, bottom: { y: D } }[d];
+    tl.fromTo(e, Object.assign({ opacity: 1, rotation: o.rot == null ? (d === "left" ? -6 : 6) : o.rot }, v),
+      { opacity: 1, x: 0, y: 0, rotation: 0, duration: o.dur || 1.1, ease: "expo.out" }, t);
+  }
+  function slam(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "sello" : o.sfx, t + 0.06, o.gain == null ? 0.9 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 2.3 }, { opacity: o.op || 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, t);
+  }
+  function pop(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 0.86 }, { opacity: 1, scale: 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function rise(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? 46 : o.dy }, { opacity: 1, y: 0, duration: o.dur || 0.85, ease: "expo.out" }, t);
+  }
+  function fade(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0 }, { opacity: o.op || 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function type(tl, n, t, o) {
+    o = o || {}; const cps = o.cps || 17;
+    const txt = HEADLESS ? (TEXTS[P + n] || "") : $(n).textContent;
+    const chars = txt.replace(/\s/g, "").length;
+    if (o.sfx !== false) sfx("tecleo", t, o.gain == null ? 0.55 : o.gain, { dur: +(txt.length / cps).toFixed(2) });
+    if (HEADLESS) return chars;
+    const e = $(n); g.set(e, { opacity: 1 });
+    let i = 0; const spans = e.querySelectorAll("span.ch");
+    // posición por carácter incluyendo espacios para ritmo natural
+    let k = 0;
+    for (const c of txt) { if (!/\s/.test(c)) { const s = spans[i++]; if (s) tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, t + k / cps); } k++; }
+    return chars;
+  }
+  function mark(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = $(n); const mk = e.querySelector(".mk") || e;
+    tl.fromTo(mk, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.55, ease: "expo.out" }, t);
+  }
+  function line(tl, n, t, o) { // subrayado .ul
+    o = o || {}; if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.6, ease: "expo.out" }, t);
+  }
+  function draw(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n); g.set(e, { opacity: 1 });
+    const paths = e.querySelectorAll("path, line, polyline, circle, rect");
+    const st = o.stagger == null ? 0.12 : o.stagger;
+    paths.forEach((p, i) => tl.fromTo(p, { strokeDashoffset: +p.dataset.len }, { strokeDashoffset: 0, duration: o.dur || 0.9, ease: "expo.out" }, t + i * st));
+  }
+  function tape(tl, n, t, o) {
+    o = o || {}; sfx("cinta", t, o.gain == null ? 0.55 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0.9, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "expo.out" }, t);
+  }
+  function open(tl, n, t, o) { // tapa de carpeta que se abre (bisagra izquierda)
+    o = o || {}; sfx("carpeta", t, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { rotationY: 0, opacity: 1 }, { rotationY: -172, duration: o.dur || 1.0, ease: "expo.out", transformPerspective: 2400 }, t);
+    tl.fromTo(e, { opacity: 1 }, { opacity: 0, duration: 0.01 }, t + (o.dur || 1.0) * 0.45);
+  }
+  /* ---------- salidas (power3.in, más cortas) ---------- */
+  function out(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.to(e, { opacity: 0, y: o.dy == null ? -36 : o.dy, x: o.dx || 0, duration: o.dur || 0.35, ease: "power3.in" }, t);
+  }
+  /* ---------- ambiente ---------- */
+  function grain(tl, dur) {
+    if (HEADLESS) return; const e = root.querySelector(".grain"); if (!e) return;
+    const steps = Math.max(1, Math.floor(dur * 12));
+    tl.fromTo(e, { backgroundPosition: "0px 0px" }, { backgroundPosition: steps * 211 + "px " + steps * 157 + "px", duration: dur, ease: "steps(" + steps + ")" }, 0);
+  }
+  return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
+}
+
+          const C = [1.1, 6.518, 10.271, 12.675, 17.179, 21.332, 23.782, 26.776, 29.639, 34.136]; const CE = [6.188, 9.941, 11.925, 16.849, 21.002, 23.032, 26.446, 29.533, 33.806, 35.127]; const D = 36.4333;
+          const K = hfKit("s8", C, CE, {});
+          const tl = gsap.timeline({ paused: true });
+
+  K.camSet({ x: 960, y: 560, z: 1.06 });
+  K.cam(tl, 0, { x: 960, y: 560, z: 1 }, 2.4, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "org", C[0] + 0.2, { rot: -7 });
+  K.drop(tl, "vel", C[0] + 0.7, { rot: 6 });
+  K.drop(tl, "cpp", C[1] - 0.1, { rot: 4, sfx: "sello", gain: 0.6 });
+  K.draw(tl, "hilo", C[1] + 0.6, { dur: 1.0 });
+  K.rise(tl, "dos", C[1] + 1.6);
+  K.draw(tl, "ck2", C[2] + 0.1);
+  K.draw(tl, "ck1", C[2] + 0.8);
+  // C++98
+  K.out(tl, "rot", C[3] - 0.7, { dur: 0.3 });
+  K.cam(tl, C[3] - 0.6, { x: 960, y: 1620, z: 1 }, 1.5);
+  K.drop(tl, "reglas", C[3] + 1.4, { rot: -4 });
+  K.drop(tl, "iso", C[4] - 0.2, { rot: 4 });
+  K.type(tl, "isoT1", C[4] + 0.6, { cps: 18 });
+  K.slam(tl, "isoS", C[4] + 2.6);
+  K.pop(tl, "98", C[5] - 0.1, { from: 1.3, dur: 0.6 });
+  K.type(tl, "mill", C[5] + 0.9, { cps: 22 });
+  // Próximo expediente
+  K.cam(tl, C[6] - 0.6, { x: 960, y: 2700, z: 1 }, 1.5);
+  K.slide(tl, "ep2", C[6] - 0.4, { from: "bottom", dist: 900, rot: 3, sfx: "carpeta" });
+  K.type(tl, "prox", C[6] + 0.8, { cps: 20 });
+  K.rise(tl, "fund", C[7]);
+  K.line(tl, "fundU", C[7] + 0.8);
+  K.type(tl, "std", C[8] + 0.3, { cps: 9 });
+  K.pop(tl, "logo", C[8] + 2.2, { dur: 0.9 });
+  K.slam(tl, "abierto", C[9] - 0.6);
+  K.rise(tl, "nos", C[9]);
+  // cierre: fundido a tinta (solo en la escena final)
+  if (!K.HEADLESS) tl.fromTo(K.$("fin"), { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power3.in" }, D - 1.0);
+
+          K.grain(tl, D);
+          window.__timelines["s8"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 04_tipos.cpp -o 04_tipos
+[compilación: código 0]
+$ ./04_tipos
+3 3 3.5
+02
+[ejecución: código 0]

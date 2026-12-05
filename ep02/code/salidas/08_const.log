@@ -1,0 +1,6 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 08_const.cpp -o 08_const
+08_const.cpp: In function ‘int main()’:
+08_const.cpp:3:12: error: assignment of read-only variable ‘limite’
+    3 |     limite = 20;
+      |     ~~~~~~~^~~~
+[compilación: código 1]

@@ -1,0 +1,1 @@
+Según isocpp.org, los usuarios de C++ se cuentan por millones, y su comité de estandarización reúne a unas doscientas personas.

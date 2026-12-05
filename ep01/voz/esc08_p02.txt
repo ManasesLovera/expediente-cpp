@@ -1,0 +1,1 @@
+Pero un lenguaje que usan millones de personas necesita reglas comunes. En 1998 llegó el primer estándar ISO: C++98.

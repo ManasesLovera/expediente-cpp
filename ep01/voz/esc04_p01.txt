@@ -1,0 +1,1 @@
+En Bell Labs le tocó un problema concreto: analizar cómo distribuir el núcleo de UNIX a través de una red, y cómo dividirlo en módulos.

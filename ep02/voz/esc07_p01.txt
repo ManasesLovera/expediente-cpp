@@ -1,0 +1,1 @@
+Ahora vamos a hablar de la STL, la biblioteca estándar de plantillas. Veremos sus tres piezas, contenedores, iteradores y algoritmos, y por qué cambiaron la forma de programar en C++.

@@ -1,0 +1,135 @@
+<style>
+  #s3-tipos .chip { font-size: 72px; }
+  #s3-out .res, #s3-sout .res { font-size: 46px; }
+  #s3-amb .log { font-size: 27px; line-height: 35px; }
+  [data-composition-id="s3"] .flujo { font-size: 58px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:18000px"></div>
+  <div class="o" style="left:4400px;top:840px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:120deg"></div>
+  <div class="o" style="left:7900px;top:-160px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-5deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. Tipos estáticos -->
+  <div class="o paper shadow anton" id="s3-tt" style="left:140px;top:90px;padding:16px 36px 8px;font-size:108px;rotate:-1.5deg">Tipos estáticos</div>
+  <div class="o mono b paper-c typed" id="s3-antes" style="left:160px;top:300px;width:1500px;font-size:40px">el compilador conoce cada tipo antes de ejecutar</div>
+  <div class="chip mono shadow blue" id="s3-int" style="left:180px;top:450px;rotate:-4deg">int</div>
+  <div class="o note" id="s3-intN" style="left:200px;top:570px;width:360px">enteros</div>
+  <div class="chip mono shadow blue" id="s3-dbl" style="left:640px;top:470px;rotate:3deg">double</div>
+  <div class="o note" id="s3-dblN" style="left:660px;top:590px;width:360px">decimales</div>
+  <div class="chip mono shadow blue" id="s3-bool" style="left:1150px;top:440px;rotate:-2deg">bool</div>
+  <div class="o note" id="s3-boolN" style="left:1170px;top:560px;width:460px">verdadero o falso</div>
+  <div class="o paper shadow" id="s3-elige" style="left:520px;top:760px;padding:22px 40px 12px;rotate:1.5deg"><span class="serif-i" style="font-size:62px">elige la operación correcta…</span></div>
+
+  <!-- B. División entera y control de flujo -->
+  <div class="o sheet shadow" id="s3-code" style="left:2100px;top:80px;width:1060px;height:640px;rotate:-1deg">
+    <div class="mono meta">04_tipos.cpp</div>
+    <div class="code" data-src="04_tipos.cpp" data-mark="5:s3-m5:red,7:s3-m7:blue,8:s3-m8,9:s3-m9"></div>
+  </div>
+  <div class="o slip out shadow" id="s3-out" style="left:3240px;top:80px;width:520px;height:210px;rotate:2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="04_tipos.log" data-lines="4-5"></div>
+  </div>
+  <div class="o big" id="s3-div1" style="left:3250px;top:460px;font-size:120px">7 / 2 <span class="red">→ 3</span></div>
+  <div class="o big" id="s3-div2" style="left:3250px;top:620px;font-size:120px">7 / 2.0 <span class="mustard">→ 3.5</span></div>
+  <div class="stamp" id="s3-ent" style="left:3300px;top:320px;rotate:-8deg;font-size:56px">División entera</div>
+  <div class="chip mono shadow" id="s3-if" style="left:2160px;top:810px;rotate:-3deg">if</div>
+  <div class="chip mono shadow" id="s3-for" style="left:2420px;top:830px;rotate:2deg">for</div>
+  <div class="chip mono shadow" id="s3-while" style="left:2710px;top:800px;rotate:-2deg">while</div>
+  <div class="chip mono shadow" id="s3-switch" style="left:3080px;top:830px;rotate:3deg">switch</div>
+  <div class="o mono b paper-c" id="s3-deC" style="left:3500px;top:840px;font-size:40px">heredados de C</div>
+
+  <!-- C. Sobrecarga -->
+  <div class="o paper shadow anton" id="s3-sob" style="left:4300px;top:80px;padding:16px 36px 8px;font-size:120px;rotate:1deg">Sobrecarga</div>
+  <div class="o mono b paper-c" id="s3-sobN" style="left:4320px;top:290px;width:1500px;font-size:38px">mismo nombre, parámetros distintos · C no lo permitía</div>
+  <div class="o sheet shadow" id="s3-scode" style="left:4300px;top:380px;width:1200px;height:470px;rotate:-1deg">
+    <div class="mono meta">05_sobrecarga.cpp</div>
+    <div class="code sm" data-src="05_sobrecarga.cpp" data-mark="3:s3-a1:blue,4:s3-a2"></div>
+  </div>
+  <div class="o slip out shadow" id="s3-sout" style="left:5560px;top:520px;width:380px;height:180px;rotate:3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="05_sobrecarga.log" data-lines="4-4"></div>
+  </div>
+  <svg class="draw" id="s3-circ" style="left:5600px;top:110px" width="260" height="260" viewBox="0 0 260 260">
+    <circle cx="130" cy="130" r="100" stroke="#E0A526" stroke-width="8"/>
+    <path d="M130 130 H230" stroke="#E0A526" stroke-width="6"/>
+  </svg>
+  <svg class="draw" id="s3-rect" style="left:5560px;top:760px" width="340" height="220" viewBox="0 0 340 220">
+    <rect x="20" y="20" width="300" height="180" stroke="#EDE3CF" stroke-width="8"/>
+  </svg>
+
+  <!-- D. Ambigüedad -->
+  <div class="o sheet shadow" id="s3-acode" style="left:6340px;top:90px;width:1000px;height:360px;rotate:1deg">
+    <div class="mono meta">06_ambigua.cpp</div>
+    <div class="code" data-src="06_ambigua.cpp" data-mark="1:s3-l1:blue,2:s3-l2:blue,5:s3-l5:red"></div>
+  </div>
+  <div class="o slip shadow" id="s3-amb" style="left:6340px;top:520px;width:1460px;height:300px;rotate:-.8deg">
+    <div class="lab">g++ · error</div>
+    <div class="log" data-log="06_ambigua.log" data-lines="3-3"></div>
+    <div class="log" data-log="06_ambigua.log" data-lines="7-7"></div>
+    <div class="log" data-log="06_ambigua.log" data-lines="10-10"></div>
+  </div>
+  <div class="o big" id="s3-q" style="left:7440px;top:150px;font-size:110px;line-height:1.05">¿long<br/>o <span class="mustard">double</span>?</div>
+  <div class="stamp" id="s3-ambS" style="left:7180px;top:820px;rotate:-7deg;font-size:76px">Ambigua</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:3900px;top:880px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s3-fg1"></div></div>
+  <div class="tape" style="left:6200px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s3-rot">Tipos <span class="dot">·</span> operadores <span class="dot">·</span> funciones</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "tt", C[0] - 0.2, { rot: -5 });
+  K.type(tl, "antes", C[1] + 0.2, { cps: 24 });
+  K.drop(tl, "int", C[2] - 0.1, { rot: -8, gain: 0.5 });
+  K.rise(tl, "intN", C[2] + 0.3);
+  K.drop(tl, "dbl", C[3] - 0.1, { rot: 7, gain: 0.5 });
+  K.rise(tl, "dblN", C[3] + 0.3);
+  K.drop(tl, "bool", C[4] - 0.1, { rot: -6, gain: 0.5 });
+  K.rise(tl, "boolN", C[4] + 0.3);
+  K.drop(tl, "elige", C[5], { rot: 4 });
+  // División entera
+  K.out(tl, "rot", C[7] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[7] - 0.7, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "code", C[7] - 0.2, { rot: -4 });
+  K.mark(tl, "m5", C[8] + 0.3, { dur: 0.7 });
+  K.drop(tl, "out", C[9] - 0.2, { rot: 6 });
+  K.slam(tl, "ent", C[11]);
+  K.rise(tl, "div1", C[10]);
+  K.rise(tl, "div2", C[13] + 0.2);
+  K.mark(tl, "m7", C[14] - 0.2);
+  K.drop(tl, "if", C[18] - 0.1, { rot: -6, gain: 0.4 });
+  K.drop(tl, "for", C[19] - 0.1, { rot: 5, gain: 0.4 });
+  K.drop(tl, "while", C[20] - 0.1, { rot: -5, gain: 0.4 });
+  K.drop(tl, "switch", C[20] + 0.6, { rot: 6, gain: 0.4 });
+  K.rise(tl, "deC", C[20] + 1.2);
+  K.mark(tl, "m8", C[22]);
+  K.mark(tl, "m9", C[23]);
+  // Sobrecarga
+  K.cam(tl, C[25] - 0.6, { x: 5120, y: 540, z: 1 }, 1.6);
+  K.drop(tl, "sob", C[26] + 0.2, { rot: 5 });
+  K.rise(tl, "sobN", C[27] + 0.2);
+  K.drop(tl, "scode", C[28], { rot: -4 });
+  K.mark(tl, "a1", C[29]);
+  K.draw(tl, "circ", C[29] + 0.5, { dur: 1.0 });
+  K.mark(tl, "a2", C[30]);
+  K.draw(tl, "rect", C[31] - 0.2, { dur: 0.9 });
+  K.drop(tl, "sout", C[32], { rot: 6 });
+  // Ambigüedad
+  K.cam(tl, C[33] - 0.6, { x: 7080, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "acode", C[33] + 0.2, { rot: 4 });
+  K.mark(tl, "l1", C[34] + 0.2);
+  K.mark(tl, "l2", C[34] + 1.4);
+  K.mark(tl, "l5", C[35] + 0.2);
+  K.rise(tl, "q", C[36] + 0.2);
+  K.slide(tl, "amb", C[38] - 0.4, { from: "bottom", dist: 700, rot: -2 });
+  K.slam(tl, "ambS", C[39]);
+</script>

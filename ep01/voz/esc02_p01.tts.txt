@@ -1,0 +1,1 @@
+Para entender ce más más, primero hay que abrir dos carpetas. La primera es ce. Lo creó Dénis Ríchi en los Laboratorios Bell, a partir del lenguaje be de Ken Tómson, entre mil novecientos setenta y uno y mil novecientos setenta y tres. En el verano de mil novecientos setenta y tres, el núcleo de iúnix se reescribió en ce. Ce era rápido, cercano a la máquina y portable.

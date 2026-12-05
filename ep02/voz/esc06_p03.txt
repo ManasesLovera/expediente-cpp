@@ -1,0 +1,1 @@
+Las excepciones separan el camino normal del camino de error. La función lanza con throw, y quien la llamó atrapa con try y catch, aunque esté varios niveles más arriba. Dividir entre cero ya no devuelve un valor raro: avisa con un mensaje claro.

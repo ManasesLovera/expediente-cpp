@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 03_enlace.cpp -o 03_enlace
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/ccR8crok.o: in function `main':
+03_enlace.cpp:(.text+0xe): undefined reference to `doble(int)'
+collect2: error: ld returned 1 exit status
+[compilación: código 1]

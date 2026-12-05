@@ -1,0 +1,1 @@
+Con todas las piezas sobre la mesa, toca ver cómo se volvieron oficiales. Vamos a hablar de C++98, el primer estándar ISO del lenguaje, y de C++03, su corrección.

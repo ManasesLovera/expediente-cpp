@@ -1,0 +1,1 @@
+Ahora juntemos piezas: constructores, destructores y excepciones. El problema es viejo. Abres un archivo, algo falla a mitad de camino, y la línea que lo cerraba nunca se ejecuta.

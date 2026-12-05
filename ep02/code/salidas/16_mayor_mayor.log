@@ -1,0 +1,7 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 16_mayor_mayor.cpp -o 16_mayor_mayor
+16_mayor_mayor.cpp: In function ‘int main()’:
+16_mayor_mayor.cpp:4:32: error: ‘>>’ should be ‘> >’ within a nested template argument list
+    4 |     std::vector<std::vector<int>> tabla;
+      |                                ^~
+      |                                > >
+[compilación: código 1]

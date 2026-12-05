@@ -1,0 +1,1 @@
+El programa más pequeño que vale la pena cabe en una ficha. Incluye ai óu estrím, envía un saludo a estándar si áut, la salida estándar, y devuelve cero. Lo compilamos con ge más más, en modo ce más más noventa y ocho, con todas las advertencias activadas. Así compilamos cada ejemplo de este episodio.

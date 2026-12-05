@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 11_sin_virtual.cpp -o 11_sin_virtual
+[compilación: código 0]
+$ ./11_sin_virtual
+0
+[ejecución: código 0]

@@ -1,0 +1,1 @@
+Ahora vamos a hablar de las clases: constructores, destructores, herencia y funciones virtuales. Son la pieza que dio origen a ce más más, y veremos qué problema resuelve cada una.

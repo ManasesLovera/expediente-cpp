@@ -1,0 +1,1 @@
+La segunda carpeta es Símula sesenta y siete. Símula introdujo algo que ce no tenía: las clases. Con ellas podías modelar un sistema como un conjunto de objetos con su propio comportamiento. De Símula, ce más más heredaría las clases, las clases derivadas y las funciones virtuales.

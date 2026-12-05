@@ -1,0 +1,1 @@
+Ce más más noventa y ocho fijó el lenguaje y su biblioteca: néimspeises, excepciones, témpleits, el tipo búl, los nuevos operadores de conversión y la identificación de tipos en tiempo de ejecución. En la biblioteca entraron string, los flujos de entrada y salida, y los contenedores, iteradores y algoritmos de la es te ele.

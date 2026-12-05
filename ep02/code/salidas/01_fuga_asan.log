@@ -1,0 +1,17 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic -g -fsanitize=address 01_fuga.cpp -o 01_fuga
+[compilación: código 0]
+$ ./01_fuga
+
+=================================================================
+==2271904==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 4000 byte(s) in 1 object(s) allocated from:
+    #0 0x7f4c7bf2c8cf in operator new[](unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:111
+    #1 0x5e1be321b23e in procesa() /home/mlovera/Videos/Expediente CPP/ep02/code/01_fuga.cpp:4
+    #2 0x5e1be321b2bf in main /home/mlovera/Videos/Expediente CPP/ep02/code/01_fuga.cpp:10
+    #3 0x7f4c7b62a600 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:59
+    #4 0x7f4c7b62a717 in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5e1be321b164 in _start (/home/mlovera/Videos/Expediente CPP/ep02/code/bin/01_fuga_asan+0x1164) (BuildId: 4448c3a8d3b839ba7e6f7253f9526ce7edb1cead)
+
+SUMMARY: AddressSanitizer: 4000 byte(s) leaked in 1 allocation(s).
+[ejecución: código 1]

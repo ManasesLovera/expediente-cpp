@@ -1,0 +1,13 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 06_ambigua.cpp -o 06_ambigua
+06_ambigua.cpp: In function ‘int main()’:
+06_ambigua.cpp:5:12: error: call of overloaded ‘imprime(int)’ is ambiguous
+    5 |     imprime(5);   // 5 es int: ¿long o double?
+      |     ~~~~~~~^~~
+06_ambigua.cpp:5:12: note: there are 2 candidates
+06_ambigua.cpp:1:6: note: candidate 1: ‘void imprime(long int)’
+    1 | void imprime(long x);
+      |      ^~~~~~~
+06_ambigua.cpp:2:6: note: candidate 2: ‘void imprime(double)’
+    2 | void imprime(double x);
+      |      ^~~~~~~
+[compilación: código 1]

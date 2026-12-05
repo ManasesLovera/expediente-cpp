@@ -1,0 +1,1 @@
+Ce más más añadió las referencias: un segundo nombre para una variable que ya existe. Si una función recibe una referencia, trabaja con el original, no con una copia. Así, suma uno puede cambiar la x de méin.

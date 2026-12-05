@@ -1,0 +1,1 @@
+C++98 fijó el lenguaje y su biblioteca: namespaces, excepciones, templates, el tipo bool, los nuevos operadores de conversión y la identificación de tipos en tiempo de ejecución. En la biblioteca entraron string, los flujos de entrada y salida, y los contenedores, iteradores y algoritmos de la STL.

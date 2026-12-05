@@ -1,0 +1,1 @@
+Este programa compila sin un solo aviso. Se ejecuta, imprime cuarenta y dos y termina con éxito. Y aun así, tiene un error: pidió memoria y nunca la devolvió. En ce más más, cada pieza del lenguaje existe porque alguien tropezó con un problema como este. Hoy abrimos la caja de piezas.

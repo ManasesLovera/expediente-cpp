@@ -1,0 +1,115 @@
+@font-face { font-family: "Anton"; src: url("../assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-VF.ttf") format("truetype"); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-Italic-VF.ttf") format("truetype"); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #1B1A17; color: #1B1A17; font-family: "Courier Prime", monospace; }
+.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.desk { position: absolute; left: -2400px; top: -1600px; width: 9600px; height: 6000px;
+  background: url("../assets/tex/mesa.jpg") 0 0 / 2400px 1500px repeat; }
+.o { position: absolute; box-sizing: border-box; }
+.shadow { filter: drop-shadow(0 16px 20px rgba(12, 11, 10, 0.55)) drop-shadow(0 2px 3px rgba(12, 11, 10, 0.45)); }
+.shadow-lo { filter: drop-shadow(0 6px 8px rgba(12, 11, 10, 0.45)); }
+
+/* Papeles */
+.paper { background: url("../assets/tex/papel_1.jpg") center / cover; color: #1B1A17; }
+.paper.p2 { background-image: url("../assets/tex/papel_2.jpg"); }
+.paper.p3 { background-image: url("../assets/tex/papel_3.jpg"); }
+.paper.claro { background-image: url("../assets/tex/papel_claro.jpg"); }
+.manila { background: url("../assets/tex/manila.jpg") center / cover; color: #1B1A17; }
+.pad { padding: 56px 64px; }
+.card { background:
+    linear-gradient(#C8372D, #C8372D) 0 96px / 100% 3px no-repeat,
+    repeating-linear-gradient(to bottom, rgba(31, 78, 121, 0) 0 50px, rgba(31, 78, 121, 0.32) 50px 52px) 0 98px / 100% 100% no-repeat,
+    url("../assets/tex/papel_claro.jpg") center / cover;
+  padding: 26px 40px 30px; color: #1B1A17; }
+.card .head { font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.06em; text-transform: uppercase; height: 66px; }
+.card .line { font-size: 31px; line-height: 52px; }
+
+/* Carpeta */
+.folder { background: url("../assets/tex/manila.jpg") center / cover; border-radius: 6px; }
+.folder .tab { position: absolute; top: -58px; height: 62px; padding: 8px 30px 0; border-radius: 10px 10px 0 0;
+  background: url("../assets/tex/manila.jpg") 0 0 / 600px 400px; font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.08em; }
+.folder .cover { position: absolute; inset: 0; background: url("../assets/tex/manila.jpg") 30% 40% / cover;
+  transform-origin: 0 50%; border-radius: 6px; box-shadow: inset 0 0 0 2px rgba(27, 26, 23, 0.12); }
+
+/* Tipografía */
+.anton { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.01em; }
+.serif { font-family: "Playfair Display", serif; }
+.serif-i { font-family: "Playfair Display", serif; font-style: italic; }
+.mono { font-family: "Courier Prime", monospace; }
+.b { font-weight: 700; }
+.ink { color: #1B1A17; } .red { color: #C8372D; } .blue { color: #1F4E79; } .mustard { color: #E0A526; } .paper-c { color: #EDE3CF; }
+.small { font-size: 22px; } .meta { font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; }
+.credit { font-family: "Courier Prime"; font-size: 20px; color: rgba(237, 227, 207, 0.88); line-height: 1.25; }
+.typed span.ch { opacity: 0; }
+
+/* Sello */
+.stamp { position: absolute; color: #C8372D; border: 7px solid currentColor; border-radius: 8px; padding: 6px 26px 10px;
+  font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 64px; line-height: 1.05; letter-spacing: 0.04em; white-space: nowrap;
+  -webkit-mask-image: url("../assets/tex/tinta.png"); mask-image: url("../assets/tex/tinta.png");
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; mix-blend-mode: multiply; }
+.stamp.blue { color: #1F4E79; }
+.stamp.round { border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+.stamp .sub { display: block; font-family: "Courier Prime"; font-weight: 700; font-size: 24px; letter-spacing: 0.12em; }
+
+/* Cinta adhesiva */
+.tape { position: absolute; height: 48px; background: rgba(224, 165, 38, 0.55); mix-blend-mode: multiply;
+  clip-path: polygon(0 8%, 3% 0, 6% 10%, 9% 0, 100% 0, 97% 12%, 100% 26%, 97% 40%, 100% 55%, 97% 70%, 100% 86%, 97% 100%, 0 100%, 3% 88%, 0 72%, 3% 58%, 0 44%, 3% 30%); }
+
+/* Marcador / subrayado */
+.hl { position: relative; display: inline-block; isolation: isolate; }
+.hl > .mk { position: absolute; left: -8px; right: -8px; top: 18%; bottom: 4%; background: rgba(224, 165, 38, 0.75);
+  transform-origin: 0 50%; mix-blend-mode: multiply; border-radius: 3px 8px 4px 9px; }
+.hl.solid > .mk { mix-blend-mode: normal; }
+.hl.solid > span:not(.mk) { position: relative; }
+.hl.red > .mk { background: rgba(200, 55, 45, 0.35); }
+.hl.blue > .mk { background: rgba(31, 78, 121, 0.28); }
+.ul { position: absolute; height: 8px; background: #C8372D; border-radius: 4px; transform-origin: 0 50%; }
+.ul.blue { background: #1F4E79; } .ul.mustard { background: #E0A526; }
+
+/* Fotos recortadas */
+.photo { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 18px 18px 0; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo .cap { padding: 12px 4px 14px; font-family: "Courier Prime"; font-size: 24px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Código */
+.code { font-family: "Courier Prime", monospace; font-size: 30px; line-height: 42px; white-space: pre; color: #1B1A17; }
+.code .k { color: #1F4E79; font-weight: 700; } .code .c { color: #6d6458; font-style: italic; } .code .n { color: #C8372D; }
+
+/* SVG dibujado a mano */
+svg.draw { position: absolute; overflow: visible; }
+svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Capas de acabado */
+.lamp { position: absolute; inset: 0; background: radial-gradient(circle at 28% 18%, rgba(224, 165, 38, 0.16), rgba(224, 165, 38, 0) 60%); mix-blend-mode: screen; }
+.vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, rgba(12, 11, 10, 0) 58%, rgba(12, 11, 10, 0.55) 100%); }
+.grain { position: absolute; left: -512px; top: -512px; width: 2944px; height: 2104px; background: url("../assets/tex/grano.png") 0 0 / 512px 512px repeat;
+  mix-blend-mode: overlay; opacity: 0.55; }
+.top { position: absolute; inset: 0; }
+.rotulo { position: absolute; left: 64px; bottom: 54px; padding: 10px 22px 8px; background: #1B1A17; color: #EDE3CF;
+  font-family: "Courier Prime"; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; }
+.rotulo .dot { color: #C8372D; }
+
+/* ---- ep02: hojas de código, salidas del compilador y piezas ---- */
+.sheet { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 34px 44px 40px; color: #1B1A17; }
+.sheet .meta { color: #1F4E79; font-weight: 700; margin-bottom: 14px; }
+.code.sm { font-size: 27px; line-height: 38px; }
+.code .hl > .mk { top: 8%; bottom: 0; }
+.log { font-family: "Courier Prime", monospace; font-size: 23px; line-height: 31px; white-space: pre-wrap; word-break: break-word; color: #1B1A17; }
+.slip { background: url("../assets/tex/papel_3.jpg") center / cover; padding: 22px 30px 26px; }
+.slip .lab { font-family: "Courier Prime"; font-weight: 700; font-size: 22px; letter-spacing: 0.12em; text-transform: uppercase; color: #C8372D; margin-bottom: 8px; }
+.slip.out .lab { color: #1F4E79; }
+.slip .res { font-family: "Courier Prime"; font-weight: 700; font-size: 44px; line-height: 1.15; white-space: pre; }
+.chip { position: absolute; padding: 14px 26px 10px; background: url("../assets/tex/papel_1.jpg") center / cover; font-family: "Anton", sans-serif;
+  text-transform: uppercase; font-size: 64px; line-height: 1; white-space: nowrap; }
+.chip.mono { font-family: "Courier Prime", monospace; font-weight: 700; text-transform: none; font-size: 48px; }
+.note { font-family: "Courier Prime"; font-weight: 700; color: #EDE3CF; font-size: 36px; line-height: 1.3; }
+.big { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; color: #EDE3CF; }
+/* ep02: los objetos colocados más allá de 1920 px no deben encogerse (texto partido palabra a palabra) */
+.layer > .o, .layer > .chip, .layer > .stamp { width: max-content; }
+.sheet .meta, .slip .lab { font-size: 28px; }
+.log { font-size: 27px; line-height: 35px; }
+.paper .meta + .anton, .paper.claro .meta + .anton { margin-top: 14px; }

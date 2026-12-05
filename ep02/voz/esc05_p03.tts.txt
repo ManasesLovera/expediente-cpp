@@ -1,0 +1,1 @@
+Un constructor prepara el objeto cuando nace: aquí, el cuadrado recibe la medida de su lado. Un destructor se ejecuta cuando el objeto muere, de forma automática. Los destructores estuvieron entre las primeras piezas de ci uiz clásses, en mil novecientos ochenta.

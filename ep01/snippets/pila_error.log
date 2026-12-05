@@ -1,0 +1,7 @@
+pila_error.cpp: In function ‘int main()’:
+pila_error.cpp:13:7: error: ‘int Pila::tope’ is private within this context
+   13 |     p.tope = 99;   // intento de tocar los datos desde afuera
+      |       ^~~~
+pila_error.cpp:5:9: note: declared private here
+    5 |     int tope = 0;
+      |         ^~~~

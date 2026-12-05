@@ -1,0 +1,1 @@
+La segunda carpeta es Simula 67. Simula introdujo algo que C no tenía: las clases. Con ellas podías modelar un sistema como un conjunto de objetos con su propio comportamiento. De Simula, C++ heredaría las clases, las clases derivadas y las funciones virtuales.

@@ -1,0 +1,1 @@
+El error típico es la ambigüedad. Si existen imprime con long e imprime con double, y llamas imprime con un cinco, que es int, ninguna opción gana. El compilador se niega: la llamada es ambigua.

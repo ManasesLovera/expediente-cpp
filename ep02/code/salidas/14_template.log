@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 14_template.cpp -o 14_template
+[compilación: código 0]
+$ ./14_template
+7 2.5 eva
+[ejecución: código 0]

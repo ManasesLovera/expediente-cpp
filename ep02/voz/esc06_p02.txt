@@ -1,0 +1,1 @@
+Los programas grandes mezclan código de muchos autores, y los nombres chocan. Los namespaces ponen apellido a los nombres. Toda la biblioteca estándar vive en std. Si escribes cout a secas, el compilador no lo encuentra, y hasta te sugiere el nombre completo: std::cout.

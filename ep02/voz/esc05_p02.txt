@@ -1,0 +1,1 @@
+Las clases son la razón por la que C++ nació: juntan los datos con las funciones que los manejan, y deciden qué es público y qué es privado.

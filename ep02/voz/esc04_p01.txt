@@ -1,0 +1,1 @@
+Llegamos a la memoria. Vamos a ver qué son los arrays, los punteros y las referencias, para qué sirve const, y cómo se pide y se devuelve memoria con new y delete.

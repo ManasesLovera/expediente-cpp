@@ -1,0 +1,1 @@
+Durante el doctorado escribió un simulador de sistemas distribuidos en Simula. El lenguaje le encantó: el código estaba bien organizado y el compilador detectaba errores de tipo. Pero la implementación era otra historia. Los tiempos de enlace eran malos, y más del ochenta por ciento del tiempo de ejecución se iba en el recolector de basura.

@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 17_raii.cpp -o 17_raii
+[compilación: código 0]
+$ ./17_raii
+cerrado
+[ejecución: código 0]

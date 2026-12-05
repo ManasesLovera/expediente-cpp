@@ -1,0 +1,1 @@
+Con C++98 en la mano, los programadores trabajaron durante años. Y también acumularon quejas.

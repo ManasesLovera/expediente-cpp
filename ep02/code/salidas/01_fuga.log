@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 01_fuga.cpp -o 01_fuga
+[compilación: código 0]
+$ ./01_fuga
+42
+[ejecución: código 0]

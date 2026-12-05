@@ -1,0 +1,11 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 09_delete.cpp -o 09_delete
+09_delete.cpp: In function ‘int main()’:
+09_delete.cpp:3:12: warning: ‘void operator delete(void*)’ called on pointer returned from a mismatched allocation function [-Wmismatched-new-delete]
+    3 |     delete v;   // deberia ser delete[]
+      |            ^
+09_delete.cpp:2:23: note: returned from ‘void* operator new [](long unsigned int)’
+    2 |     int* v = new int[3];
+      |                       ^
+[compilación: código 0]
+$ ./09_delete
+[ejecución: código 0]

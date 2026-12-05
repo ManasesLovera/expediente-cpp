@@ -1,0 +1,1 @@
+Ahora vamos a hablar de tipos, operadores y funciones: las piezas con las que se escribe cada línea. Veremos qué problema resuelve tener tipos, y qué es la sobrecarga.

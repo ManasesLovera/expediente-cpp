@@ -1,0 +1,1 @@
+El programa más pequeño que vale la pena cabe en una ficha. Incluye iostream, envía un saludo a std::cout, la salida estándar, y devuelve cero. Lo compilamos con g++, en modo C++98, con todas las advertencias activadas. Así compilamos cada ejemplo de este episodio.

@@ -1,0 +1,13 @@
+Ganancias: voz 1.4 dB, música -5.3 dB
+    Threshold: -24.5 LUFS
+
+  Loudness range:
+    LRA:         5.2 LU
+    Threshold: -34.5 LUFS
+    LRA low:   -17.2 LUFS
+    LRA high:  -12.0 LUFS
+
+  True peak:
+    Peak:       -1.5 dBFS
+[out#0/null @ 0x5aac69368780] video:0KiB audio:118994KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:10:34.63 bitrate=N/A speed= 176x elapsed=0:00:03.60

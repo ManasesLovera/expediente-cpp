@@ -1,0 +1,118 @@
+OK esc01_p01.wav 21.47s
+OK esc02_p01.wav 10.40s
+OK esc02_p02.wav 22.07s
+OK esc02_p03.wav 22.73s
+OK esc02_p04.wav 19.87s
+OK esc03_p01.wav 19.27s
+OK esc03_p02.wav 33.33s
+OK esc03_p03.wav 22.33s
+OK esc03_p04.wav 15.33s
+OK esc04_p01.wav 15.53s
+OK esc04_p02.wav 15.33s
+OK esc04_p03.wav 14.80s
+OK esc04_p04.wav 29.20s
+OK esc05_p01.wav 9.47s
+OK esc05_p02.wav 19.33s
+OK esc05_p03.wav 15.60s
+OK esc05_p04.wav 21.87s
+OK esc06_p01.wav 19.47s
+OK esc06_p02.wav 15.73s
+OK esc06_p03.wav 15.60s
+OK esc06_p04.wav 14.40s
+OK esc07_p01.wav 13.20s
+OK esc07_p02.wav 26.27s
+OK esc07_p03.wav 17.27s
+OK esc08_p01.wav 14.20s
+OK esc08_p02.wav 25.40s
+OK esc08_p03.wav 15.40s
+OK esc09_p01.wav 30.60s
+OK esc09_p02.wav 24.53s
+OK esc09_p03.wav 26.00s
+OK esc10_p01.wav 7.40s
+OK esc10_p02.wav 28.67s
+OK esc10_p03.wav 11.60s
+{
+  "esc01": {
+    "total": 21.467,
+    "parrafos": [
+      21.467
+    ]
+  },
+  "esc02": {
+    "total": 76.717,
+    "parrafos": [
+      10.4,
+      22.067,
+      22.733,
+      19.867
+    ]
+  },
+  "esc03": {
+    "total": 91.917,
+    "parrafos": [
+      19.267,
+      33.333,
+      22.333,
+      15.333
+    ]
+  },
+  "esc04": {
+    "total": 76.517,
+    "parrafos": [
+      15.533,
+      15.333,
+      14.8,
+      29.2
+    ]
+  },
+  "esc05": {
+    "total": 67.917,
+    "parrafos": [
+      9.467,
+      19.333,
+      15.6,
+      21.867
+    ]
+  },
+  "esc06": {
+    "total": 66.85,
+    "parrafos": [
+      19.467,
+      15.733,
+      15.6,
+      14.4
+    ]
+  },
+  "esc07": {
+    "total": 57.833,
+    "parrafos": [
+      13.2,
+      26.267,
+      17.267
+    ]
+  },
+  "esc08": {
+    "total": 56.1,
+    "parrafos": [
+      14.2,
+      25.4,
+      15.4
+    ]
+  },
+  "esc09": {
+    "total": 82.233,
+    "parrafos": [
+      30.6,
+      24.533,
+      26.0
+    ]
+  },
+  "esc10": {
+    "total": 48.767,
+    "parrafos": [
+      7.4,
+      28.667,
+      11.6
+    ]
+  }
+}

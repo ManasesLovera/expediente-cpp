@@ -1,0 +1,124 @@
+<style>
+  [data-composition-id="s4"] .cel { position: absolute; width: 170px; height: 130px; background: url("../assets/tex/papel_claro.jpg") center / cover;
+    border: 4px solid #1B1A17; display: flex; align-items: center; justify-content: center; font-family: "Courier Prime"; font-weight: 700; font-size: 56px; }
+  [data-composition-id="s4"] .dir { position: absolute; font-family: "Courier Prime"; font-size: 24px; color: rgba(237, 227, 207, .85); }
+  #s4-mout .res { font-size: 52px; }
+  #s4-cerr .log, #s4-derr .log { font-size: 27px; line-height: 35px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:18000px"></div>
+  <div class="o" style="left:2400px;top:-200px;width:480px;height:480px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6"></div>
+  <div class="o" style="left:6100px;top:1040px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:4deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. Arrays y punteros -->
+  <div class="o paper shadow anton" id="s4-tt" style="left:140px;top:80px;padding:16px 36px 8px;font-size:100px;rotate:-1.5deg">Control de la memoria</div>
+  <div class="o mono b paper-c" id="s4-arrT" style="left:160px;top:300px;font-size:40px">array: elementos del mismo tipo, uno junto a otro</div>
+  <div class="o" id="s4-arr" style="left:180px;top:390px;width:900px;height:200px">
+    <div class="cel" style="left:0;top:0">7</div><div class="cel" style="left:166px;top:0">19</div>
+    <div class="cel" style="left:332px;top:0">42</div><div class="cel" style="left:498px;top:0">3</div>
+    <div class="dir" style="left:20px;top:142px">v[0]</div><div class="dir" style="left:186px;top:142px">v[1]</div>
+    <div class="dir" style="left:352px;top:142px">v[2]</div><div class="dir" style="left:518px;top:142px">v[3]</div>
+  </div>
+  <div class="o card shadow" id="s4-ptr" style="left:1080px;top:380px;width:640px;height:300px;rotate:2deg">
+    <div class="head">Puntero p</div>
+    <div class="line mono" style="font-size:34px">guarda una dirección</div>
+    <div class="anton red" style="font-size:96px;margin-top:6px">*p → valor</div>
+  </div>
+  <svg class="draw" id="s4-flecha" style="left:560px;top:600px" width="700" height="220" viewBox="0 0 700 220">
+    <path d="M640 30 C 600 180, 300 200, 40 40 M70 30 L38 38 L50 70" stroke="#E0A526" stroke-width="8"/>
+  </svg>
+
+  <!-- B. Referencias -->
+  <div class="o sheet shadow" id="s4-mem" style="left:2080px;top:80px;width:1100px;height:690px;rotate:-1deg">
+    <div class="mono meta">07_memoria.cpp</div>
+    <div class="code sm" data-src="07_memoria.cpp" data-mark="3:s4-r3:blue,7:s4-r7,8:s4-r8:blue"></div>
+  </div>
+  <div class="o card shadow" id="s4-ref" style="left:3260px;top:90px;width:620px;height:300px;rotate:2deg">
+    <div class="head">Referencia int&amp;</div>
+    <div class="line mono" style="font-size:34px">otro nombre para x</div>
+    <div class="anton blue" style="font-size:84px">no es copia</div>
+  </div>
+  <div class="o slip out shadow" id="s4-mout" style="left:3330px;top:470px;width:380px;height:190px;rotate:-3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="07_memoria.log" data-lines="4-4"></div>
+  </div>
+
+  <!-- C. const -->
+  <div class="o sheet shadow" id="s4-cst" style="left:4280px;top:110px;width:760px;height:290px;rotate:1.5deg">
+    <div class="mono meta">08_const.cpp</div>
+    <div class="code" data-src="08_const.cpp" data-mark="2:s4-c2:blue,3:s4-c3:red"></div>
+  </div>
+  <div class="o slip shadow" id="s4-cerr" style="left:4260px;top:470px;width:1200px;height:150px;rotate:-1deg">
+    <div class="lab">g++ · error</div>
+    <div class="log" data-log="08_const.log" data-lines="3-3"></div>
+  </div>
+  <div class="o paper shadow" id="s4-prom" style="left:4500px;top:700px;padding:22px 40px 12px;rotate:-2deg"><span class="serif-i" style="font-size:62px">una promesa que el compilador hace cumplir</span></div>
+  <div class="stamp" id="s4-sl" style="left:5160px;top:200px;rotate:8deg;font-size:62px">Solo lectura</div>
+
+  <!-- D. new / delete -->
+  <div class="o paper shadow anton" id="s4-nd" style="left:6260px;top:70px;padding:16px 36px 8px;font-size:120px;rotate:1deg">new <span class="red">/</span> delete</div>
+  <div class="o card shadow" id="s4-regla" style="left:6260px;top:300px;width:760px;height:330px;rotate:-1.5deg">
+    <div class="head">La regla</div>
+    <div class="anton ink" style="font-size:78px">new[] → delete[]</div>
+    <div class="anton ink" style="font-size:78px;margin-top:8px">new → delete</div>
+  </div>
+  <div class="o sheet shadow" id="s4-del" style="left:7060px;top:90px;width:860px;height:300px;rotate:2deg">
+    <div class="mono meta">09_delete.cpp</div>
+    <div class="code" data-src="09_delete.cpp" data-mark="2:s4-d2:blue,3:s4-d3:red"></div>
+  </div>
+  <div class="o slip shadow" id="s4-derr" style="left:6260px;top:690px;width:1580px;height:200px;rotate:.6deg">
+    <div class="lab">g++ · warning (y compila igual)</div>
+    <div class="log" data-log="09_delete.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp" id="s4-ub" style="left:7160px;top:440px;rotate:-6deg;font-size:52px">Comportamiento<br/>indefinido</div>
+  <div class="stamp" id="s4-fuga" style="left:6900px;top:900px;rotate:5deg;font-size:62px">Fuga de memoria</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:880px;width:520px;height:420px;rotate:-12deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="tl" id="s4-fg1"></div></div>
+  <div class="tape" style="left:5900px;top:-50px;width:260px;rotate:-20deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s4-rot">Puntero = dirección <span class="dot">·</span> referencia = otro nombre</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "tt", C[0] - 0.2, { rot: -5 });
+  K.rise(tl, "arrT", C[2] - 0.1);
+  K.drop(tl, "arr", C[2] + 0.4, { rot: 2, dy: -60 });
+  K.drop(tl, "ptr", C[4] - 0.1, { rot: 6 });
+  K.draw(tl, "flecha", C[5] + 0.2, { dur: 1.0 });
+  // Referencias
+  K.out(tl, "rot", C[6] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[6] - 0.7, { x: 2980, y: 500, z: 1 }, 1.5);
+  K.drop(tl, "mem", C[6] - 0.2, { rot: -4 });
+  K.drop(tl, "ref", C[7], { rot: 5 });
+  K.mark(tl, "r3", C[8]);
+  K.mark(tl, "r7", C[9] + 0.2);
+  K.mark(tl, "r8", C[11] + 0.2);
+  K.drop(tl, "mout", C[12] + 0.6, { rot: -6 });
+  // const
+  K.cam(tl, C[13] - 0.6, { x: 4860, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "cst", C[13] + 0.2, { rot: 5 });
+  K.mark(tl, "c2", C[13] + 1.4);
+  K.mark(tl, "c3", C[14] + 0.6);
+  K.slide(tl, "cerr", C[15], { from: "bottom", dist: 600, rot: -2 });
+  K.slam(tl, "sl", C[16] + 0.2);
+  K.drop(tl, "prom", C[17], { rot: -4 });
+  // new / delete
+  K.cam(tl, C[18] - 0.6, { x: 7060, y: 540, z: 1 }, 1.6);
+  K.drop(tl, "nd", C[19] - 0.4, { rot: 5 });
+  K.drop(tl, "regla", C[21], { rot: -5 });
+  K.slam(tl, "ub", C[26]);
+  K.drop(tl, "del", C[26] + 1.0, { rot: 6 });
+  K.mark(tl, "d2", C[26] + 1.8);
+  K.mark(tl, "d3", C[26] + 2.4);
+  K.slide(tl, "derr", C[27] - 0.1, { from: "bottom", dist: 600, rot: 2 });
+  K.slam(tl, "fuga", C[30]);
+</script>

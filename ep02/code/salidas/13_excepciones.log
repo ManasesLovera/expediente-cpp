@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 13_excepciones.cpp -o 13_excepciones
+[compilación: código 0]
+$ ./13_excepciones
+error: division por cero
+[ejecución: código 0]

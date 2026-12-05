@@ -1,0 +1,1 @@
+Para terminar su trabajo, reescribió el simulador en be ce pe ele. Esta vez el programa corrió lo bastante rápido, pero escribirlo y depurarlo fue, en sus palabras, horrible.

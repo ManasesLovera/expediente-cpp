@@ -1,0 +1,1 @@
+Esta clase Archivo abre en el constructor y cierra en el destructor. Main no llama a ninguna función para cerrar, y aun así, al terminar, el programa imprime cerrado. Esta técnica es la base del C++ moderno.

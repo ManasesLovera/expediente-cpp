@@ -1,0 +1,14 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 14b_template_error.cpp -o 14b_template_error
+14b_template_error.cpp: In function ‘int main()’:
+14b_template_error.cpp:5:17: error: no matching function for call to ‘mayor(int, double)’
+    5 |     return mayor(3, 2.5);   // ¿T es int o double?
+      |            ~~~~~^~~~~~~~
+14b_template_error.cpp:5:17: note: there is 1 candidate
+14b_template_error.cpp:2:3: note: candidate 1: ‘template<class T> T mayor(T, T)’
+    2 | T mayor(T a, T b) { return a < b ? b : a; }
+      |   ^~~~~
+14b_template_error.cpp:2:3: note: template argument deduction/substitution failed:
+14b_template_error.cpp:5:17: note:   deduced conflicting types for parameter ‘T’ (‘int’ and ‘double’)
+    5 |     return mayor(3, 2.5);   // ¿T es int o double?
+      |            ~~~~~^~~~~~~~
+[compilación: código 1]

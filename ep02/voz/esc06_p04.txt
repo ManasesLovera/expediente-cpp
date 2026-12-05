@@ -1,0 +1,1 @@
+Y los templates resuelven otro problema: escribir la misma función una vez por tipo. Mayor, con T, sirve para enteros, decimales y cadenas. El compilador genera cada versión cuando la necesita.

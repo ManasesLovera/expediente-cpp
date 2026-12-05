@@ -1,0 +1,1 @@
+Esa separación tiene una consecuencia. Aquí declaramos una función doble, pero nunca la definimos. El compilador confía en la promesa y no se queja. Quien protesta es el enlazador: referencia indefinida a doble. Cuando veas ese mensaje, no busques un error de sintaxis: falta una definición.

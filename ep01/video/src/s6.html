@@ -1,0 +1,182 @@
+<style>
+  [data-composition-id="s6"] .tabc { padding: 18px 36px 14px; font-size: 64px; }
+  [data-composition-id="s6"] .wst { font-size: 54px; }
+  [data-composition-id="s6"] .qes { font-size: 58px; line-height: 1.2; }
+  [data-composition-id="s6"] .qen { font-size: 28px; line-height: 1.35; color: #3a3631; }
+  [data-composition-id="s6"] .code { font-size: 28px; line-height: 40px; }
+  [data-composition-id="s6"] .hdr { padding: 20px 40px 14px; font-size: 96px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk"></div>
+  <div class="o" style="left:1500px;top:2300px;width:480px;height:480px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.7"></div>
+  <div class="o shadow-lo" style="left:-300px;top:900px;width:640px;height:860px;rotate:7deg"><div class="paper p3" style="position:absolute;inset:0" data-torn="r" id="s6-bg1"></div></div>
+  <div class="o" style="left:3300px;top:2600px;width:600px;height:24px;background:#E0A526;border-radius:3px;rotate:-12deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- Estación 0 -->
+  <div class="o anton paper-c" id="s6-q" style="left:120px;top:150px;font-size:170px">¿Por qué funcionó?</div>
+  <div class="o folder shadow anton tabc" id="s6-tab1" style="left:140px;top:560px;width:540px;height:300px;rotate:-3deg">1 · Compatibilidad</div>
+  <div class="o folder shadow anton tabc" id="s6-tab2" style="left:720px;top:580px;width:520px;height:300px;rotate:1.5deg">2 · Rendimiento</div>
+  <div class="o folder shadow anton tabc" id="s6-tab3" style="left:1280px;top:560px;width:520px;height:300px;rotate:3deg">3 · Abstracción</div>
+
+  <!-- Estación 1: compatibilidad -->
+  <div class="o paper shadow anton hdr" id="s6-h1" style="left:100px;top:1110px;rotate:-1deg">1 · Compatibilidad con <span class="red">C</span></div>
+  <div class="o paper shadow" style="left:70px;top:1272px;width:1830px;height:160px;rotate:-.4deg" data-torn="lr" id="s6-band"></div>
+  <div class="stamp blue wst" id="s6-w1" style="left:110px;top:1300px;rotate:-4deg">Flexibilidad</div>
+  <div class="stamp blue wst" id="s6-w2" style="left:560px;top:1310px;rotate:3deg">Eficiencia</div>
+  <div class="stamp blue wst" id="s6-w3" style="left:960px;top:1296px;rotate:-2deg">Disponibilidad</div>
+  <div class="stamp blue wst" id="s6-w4" style="left:1460px;top:1312px;rotate:5deg">Portabilidad</div>
+  <div class="o shadow" id="s6-qc1" style="left:100px;top:1470px;width:1140px;height:560px;rotate:-.8deg">
+    <div class="paper claro pad" style="position:absolute;inset:0" data-torn="b" id="s6-qc1P">
+      <div class="mono meta red">Para Stroustrup (traducción):</div>
+      <div class="serif-i qes" style="margin-top:18px">«Una <span class="hl" id="s6-qm1"><span class="mk"></span>decisión clave de diseño</span>, no un truco de marketing».</div>
+      <div class="mono qen" id="s6-qen1" style="margin-top:24px">“a key language design decision rather than a marketing gimmick”</div>
+      <div class="mono b" id="s6-qat1" style="font-size:26px;margin-top:14px">— Bjarne Stroustrup, FAQ · stroustrup.com</div>
+    </div>
+  </div>
+  <div class="o card shadow" id="s6-reu" style="left:1300px;top:1490px;width:540px;height:440px;rotate:2deg">
+    <div class="head">Reutilizar</div>
+    <div class="line typed" id="s6-r1" style="font-size:36px">✓ su código C</div>
+    <div class="line typed" id="s6-r2" style="font-size:36px">✓ sus herramientas</div>
+  </div>
+
+  <!-- Estación 2: rendimiento -->
+  <div class="o paper shadow anton hdr" id="s6-h2" style="left:100px;top:2250px;rotate:1deg">2 · Rendimiento</div>
+  <div class="o shadow" id="s6-qc2" style="left:100px;top:2440px;width:1120px;height:600px;rotate:.8deg">
+    <div class="paper claro pad" style="position:absolute;inset:0" data-torn="t" id="s6-qc2P">
+      <div class="mono meta red">Su regla (traducción):</div>
+      <div class="serif-i qes" style="margin-top:18px">«Una característica no solo debe ser útil: también debe ser <span class="hl" id="s6-qm2"><span class="mk"></span>asequible</span>».</div>
+      <div class="mono qen" id="s6-qen2" style="margin-top:24px">“a facility must not just be useful, it must be affordable”</div>
+      <div class="mono b" id="s6-qat2" style="font-size:26px;margin-top:14px">— Bjarne Stroustrup, FAQ · stroustrup.com</div>
+    </div>
+  </div>
+  <div class="o card shadow" id="s6-bal" style="left:1290px;top:2430px;width:560px;height:520px;rotate:-2deg">
+    <div class="head">Balanza</div>
+    <svg class="draw" id="s6-balD" style="left:40px;top:120px" width="480" height="300" viewBox="0 0 480 300">
+      <path d="M240 20 V250 M150 270 H330 M60 70 H420" stroke="#1B1A17" stroke-width="7"/>
+      <path d="M60 70 L20 170 H100 Z M420 70 L380 170 H460 Z" stroke="#1F4E79" stroke-width="5"/>
+    </svg>
+    <div class="o mono b blue" id="s6-bal1" style="left:56px;top:300px;font-size:30px">útil</div>
+    <div class="o mono b red" id="s6-bal2" style="left:350px;top:300px;font-size:30px">costo</div>
+  </div>
+
+  <!-- Estación 3: abstracción -->
+  <div class="o paper shadow anton hdr" id="s6-h3" style="left:100px;top:3120px;rotate:-1deg">3 · Abstracción</div>
+  <div class="o shadow" id="s6-pc" style="left:80px;top:3300px;width:1180px;height:700px;rotate:-.6deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:36px 46px" data-torn="b" id="s6-pcP">
+      <div class="mono meta">pila.c · gcc 15.2 · salida: 42</div>
+      <div class="code" style="margin-top:14px"><span class="k">#include</span> &lt;stdio.h&gt;
+
+<span class="hl red" id="s6-cm1"><span class="mk"></span><span class="k">struct</span> Pila { <span class="k">int</span> datos[16]; <span class="k">int</span> tope; };</span>
+
+<span class="k">void</span> push(<span class="k">struct</span> Pila *p, <span class="k">int</span> v) { p-&gt;datos[p-&gt;tope++] = v; }
+<span class="k">int</span>  pop (<span class="k">struct</span> Pila *p)        { <span class="k">return</span> p-&gt;datos[--p-&gt;tope]; }
+
+<span class="k">int</span> main(<span class="k">void</span>) {
+    <span class="k">struct</span> Pila p = { {0}, 0 };   <span class="hl red" id="s6-cm2"><span class="mk"></span><span class="c">&#47;* nadie impide: p.tope = 99; *&#47;</span></span>
+    push(&amp;p, 42);
+    printf("%d\n", pop(&amp;p));
+    <span class="k">return</span> 0;
+}</div>
+    </div>
+  </div>
+  <div class="o anton red" id="s6-vista" style="left:1320px;top:3330px;width:560px;font-size:96px">Datos a la vista</div>
+  <div class="o mono paper-c typed" id="s6-rompe" style="left:1320px;top:3560px;width:540px;font-size:38px;line-height:1.3">cualquiera puede romperlos</div>
+
+  <div class="o shadow" id="s6-pp" style="left:1980px;top:3280px;width:1230px;height:820px;rotate:.6deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:36px 46px" data-torn="t" id="s6-ppP">
+      <div class="mono meta">pila.cpp · g++ 15.2 · salida: 42</div>
+      <div class="code" style="margin-top:14px"><span class="k">#include</span> &lt;cstdio&gt;
+
+<span class="k">class</span> Pila {
+    <span class="k">int</span> datos[16];
+    <span class="hl blue" id="s6-pm1"><span class="mk"></span><span class="k">int</span> tope = 0;</span>                 <span class="c">// privado: solo la clase lo toca</span>
+<span class="k">public</span>:
+    <span class="k">void</span> push(<span class="k">int</span> v) { datos[tope++] = v; }
+    <span class="k">int</span>  pop()       { <span class="k">return</span> datos[--tope]; }
+};
+
+<span class="k">int</span> main() {
+    Pila p;
+    p.push(42);
+    std::printf("%d\n", p.pop());
+    <span class="k">return</span> 0;
+}</div>
+    </div>
+  </div>
+  <div class="o anton blue" id="s6-prot" style="left:3280px;top:3320px;width:620px;font-size:92px;color:#EDE3CF">La clase protege sus datos</div>
+  <div class="o shadow" id="s6-err" style="left:1980px;top:4150px;width:1230px;height:230px;rotate:-.8deg">
+    <div class="paper p2" style="position:absolute;inset:0;padding:30px 40px" data-torn="lr" id="s6-errP">
+      <div class="mono meta">g++ pila_error.cpp · intento: p.tope = 99;</div>
+      <div class="mono b red typed" id="s6-errT" style="font-size:25px;margin-top:16px">pila_error.cpp:13:7: error: ‘int Pila::tope’ is private within this context</div>
+    </div>
+  </div>
+  <div class="stamp" id="s6-det" style="left:2700px;top:4290px;rotate:-6deg;font-size:84px">Detenido</div>
+  <div class="o anton paper-c" id="s6-mis" style="left:160px;top:4450px;font-size:150px">Mismo rendimiento,</div>
+  <div class="o anton mustard" id="s6-mej" style="left:2000px;top:4450px;font-size:150px">mejor organización.</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:1000px;width:520px;height:400px;rotate:-14deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="l" id="s6-fg1"></div></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s6-rot">Compatibilidad <span class="dot">·</span> Rendimiento <span class="dot">·</span> Abstracción</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 560, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 2.2, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.rise(tl, "q", C[0] - 0.1);
+  K.drop(tl, "tab1", C[1] - 0.1, { rot: -7, gain: 0.5 });
+  K.drop(tl, "tab2", C[1] + 0.3, { rot: 5, gain: 0.5 });
+  K.drop(tl, "tab3", C[1] + 0.7, { rot: 8, gain: 0.5 });
+  // 1 · Compatibilidad
+  K.out(tl, "rot", C[2] - 0.2, { dur: 0.3 });
+  K.cam(tl, C[2] - 0.1, { x: 960, y: 1600, z: 0.98 }, 1.5);
+  K.drop(tl, "h1", C[2] + 0.5, { rot: -4 });
+  K.slam(tl, "w1", C[3] + 2.0, { gain: 0.6 });
+  K.slam(tl, "w2", C[4] + 0.2, { gain: 0.6 });
+  K.slam(tl, "w3", C[5] + 0.2, { gain: 0.6 });
+  K.slam(tl, "w4", C[5] + 1.5, { gain: 0.6 });
+  K.drop(tl, "qc1", C[6] - 0.1, { rot: -3 });
+  K.mark(tl, "qm1", C[7] + 2.0, { dur: 0.7 });
+  K.fade(tl, "qen1", C[8]);
+  K.fade(tl, "qat1", C[8] + 0.6);
+  K.drop(tl, "reu", C[9] - 0.1, { rot: 6 });
+  K.type(tl, "r1", C[9] + 1.0, { cps: 16 });
+  K.type(tl, "r2", C[9] + 2.4, { cps: 16 });
+  // 2 · Rendimiento
+  K.cam(tl, C[10] - 0.5, { x: 960, y: 2660, z: 1 }, 1.4);
+  K.drop(tl, "h2", C[10] + 0.2, { rot: 4 });
+  K.drop(tl, "qc2", C[12] - 0.2, { rot: 3 });
+  K.mark(tl, "qm2", C[13] + 0.6, { dur: 0.7 });
+  K.drop(tl, "bal", C[12] + 1.4, { rot: -6 });
+  K.draw(tl, "balD", C[12] + 1.9, { dur: 0.8, stagger: 0.2 });
+  K.rise(tl, "bal1", C[12] + 2.6);
+  K.rise(tl, "bal2", C[13] + 0.2);
+  K.fade(tl, "qen2", C[13] + 1.4);
+  K.fade(tl, "qat2", C[13] + 1.9);
+  // 3 · Abstracción: pila en C
+  K.cam(tl, C[14] - 0.5, { x: 960, y: 3640, z: 1 }, 1.5);
+  K.drop(tl, "h3", C[14] + 0.3, { rot: -4 });
+  K.drop(tl, "pc", C[16] - 0.3, { rot: -3 });
+  K.mark(tl, "cm1", C[17]);
+  K.mark(tl, "cm2", C[17] + 1.2);
+  K.rise(tl, "vista", C[17] + 0.4);
+  K.type(tl, "rompe", C[17] + 1.6, { cps: 20 });
+  // pila en C++
+  K.cam(tl, C[18] - 0.4, { x: 2860, y: 3760, z: 0.96 }, 1.5);
+  K.drop(tl, "pp", C[18] - 0.2, { rot: 3 });
+  K.mark(tl, "pm1", C[19]);
+  K.rise(tl, "prot", C[19] + 0.4);
+  K.drop(tl, "err", C[20], { rot: -3 });
+  K.type(tl, "errT", C[20] + 0.6, { cps: 30 });
+  K.slam(tl, "det", C[21] + 0.1);
+  // Vista de conjunto
+  K.cam(tl, C[22] - 0.6, { x: 1960, y: 3900, z: 0.5 }, 1.6);
+  K.rise(tl, "mis", C[22] + 0.2);
+  K.rise(tl, "mej", C[23]);
+</script>

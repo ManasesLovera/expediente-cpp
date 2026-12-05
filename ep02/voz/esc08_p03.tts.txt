@@ -1,0 +1,1 @@
+La respuesta de ce más más tiene un nombre poco elegante, como admite el propio Stróvstrup: erre a i i, la adquisición de un recurso es su inicialización. El constructor adquiere el recurso, y el destructor lo libera. Como el destructor se ejecuta siempre que el objeto sale de su ámbito, incluso si hay una excepción, el recurso no se pierde.

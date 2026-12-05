@@ -1,0 +1,1 @@
+Y los témpleits resuelven otro problema: escribir la misma función una vez por tipo. Mayor, con te, sirve para enteros, decimales y cadenas. El compilador genera cada versión cuando la necesita.

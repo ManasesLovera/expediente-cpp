@@ -1,0 +1,1 @@
+En abril de mil novecientos setenta y nueve empezó a trabajar en lo que llamó ci uiz clásses, ce con clases. No partió de cero: tomó ce y le añadió ideas de Símula. Para octubre de mil novecientos setenta y nueve ya tenía un preprocesador, llamado ce pre, que agregaba clases al estilo Símula al lenguaje ce.

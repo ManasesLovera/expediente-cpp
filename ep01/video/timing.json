@@ -1,0 +1,864 @@
+{
+ "fps": 30,
+ "escenas": [
+  {
+   "n": 1,
+   "inicio": 0.0,
+   "dur": 22.7333,
+   "voz_ini": 0.6,
+   "voz_fin": 21.401,
+   "clausulas": [
+    {
+     "texto": "Imagina que tienes que elegir.",
+     "ini": 0.6,
+     "fin": 2.229,
+     "parrafo": 1
+    },
+    {
+     "texto": "Un lenguaje que te deja organizar las ideas con claridad,",
+     "ini": 2.559,
+     "fin": 5.765,
+     "parrafo": 1
+    },
+    {
+     "texto": "pero que es lento.",
+     "ini": 6.095,
+     "fin": 7.118,
+     "parrafo": 1
+    },
+    {
+     "texto": "U otro que vuela,",
+     "ini": 7.448,
+     "fin": 8.482,
+     "parrafo": 1
+    },
+    {
+     "texto": "pero que te obliga a escribir código difícil de mantener.",
+     "ini": 8.812,
+     "fin": 11.818,
+     "parrafo": 1
+    },
+    {
+     "texto": "En 1979,",
+     "ini": 12.148,
+     "fin": 15.868,
+     "parrafo": 1
+    },
+    {
+     "texto": "un joven investigador se negó a elegir.",
+     "ini": 16.198,
+     "fin": 17.37,
+     "parrafo": 1
+    },
+    {
+     "texto": "Este es el expediente de C++.",
+     "ini": 17.7,
+     "fin": 21.401,
+     "parrafo": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 22.7333,
+   "dur": 49.4667,
+   "voz_ini": 1.1,
+   "voz_fin": 48.151,
+   "clausulas": [
+    {
+     "texto": "Para entender C++,",
+     "ini": 1.1,
+     "fin": 2.878,
+     "parrafo": 1
+    },
+    {
+     "texto": "primero hay que abrir dos carpetas.",
+     "ini": 3.208,
+     "fin": 5.347,
+     "parrafo": 1
+    },
+    {
+     "texto": "La primera es C.",
+     "ini": 5.677,
+     "fin": 7.053,
+     "parrafo": 1
+    },
+    {
+     "texto": "Lo creó Dennis Ritchie en los Laboratorios Bell,",
+     "ini": 7.383,
+     "fin": 10.24,
+     "parrafo": 1
+    },
+    {
+     "texto": "a partir del lenguaje B de Ken Thompson,",
+     "ini": 10.57,
+     "fin": 11.429,
+     "parrafo": 1
+    },
+    {
+     "texto": "entre 1971 y 1973.",
+     "ini": 11.429,
+     "fin": 15.62,
+     "parrafo": 1
+    },
+    {
+     "texto": "En el verano de 1973,",
+     "ini": 15.62,
+     "fin": 17.447,
+     "parrafo": 1
+    },
+    {
+     "texto": "el núcleo de UNIX se reescribió en C.",
+     "ini": 17.777,
+     "fin": 20.555,
+     "parrafo": 1
+    },
+    {
+     "texto": "C era rápido,",
+     "ini": 20.884,
+     "fin": 21.889,
+     "parrafo": 1
+    },
+    {
+     "texto": "cercano a la máquina y portable.",
+     "ini": 22.112,
+     "fin": 23.889,
+     "parrafo": 1
+    },
+    {
+     "texto": "La segunda carpeta es Simula 67.",
+     "ini": 24.639,
+     "fin": 27.404,
+     "parrafo": 2
+    },
+    {
+     "texto": "Simula introdujo algo que C no tenía:",
+     "ini": 27.734,
+     "fin": 30.184,
+     "parrafo": 2
+    },
+    {
+     "texto": "las clases.",
+     "ini": 30.514,
+     "fin": 31.396,
+     "parrafo": 2
+    },
+    {
+     "texto": "Con ellas podías modelar un sistema como un conjunto de objetos con su propio comportamiento.",
+     "ini": 31.726,
+     "fin": 37.131,
+     "parrafo": 2
+    },
+    {
+     "texto": "De Simula,",
+     "ini": 37.461,
+     "fin": 38.267,
+     "parrafo": 2
+    },
+    {
+     "texto": "C++ heredaría las clases,",
+     "ini": 38.47,
+     "fin": 40.663,
+     "parrafo": 2
+    },
+    {
+     "texto": "las clases derivadas y las funciones virtuales.",
+     "ini": 40.993,
+     "fin": 43.745,
+     "parrafo": 2
+    },
+    {
+     "texto": "Dos herramientas brillantes,",
+     "ini": 44.495,
+     "fin": 46.287,
+     "parrafo": 3
+    },
+    {
+     "texto": "cada una con un lado débil.",
+     "ini": 46.617,
+     "fin": 48.151,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 72.2,
+   "dur": 72.2,
+   "voz_ini": 1.1,
+   "voz_fin": 70.88,
+   "clausulas": [
+    {
+     "texto": "Bjarne Stroustrup nació en Aarhus,",
+     "ini": 1.1,
+     "fin": 2.623,
+     "parrafo": 1
+    },
+    {
+     "texto": "Dinamarca,",
+     "ini": 2.936,
+     "fin": 4.536,
+     "parrafo": 1
+    },
+    {
+     "texto": "en 1950.",
+     "ini": 4.866,
+     "fin": 5.789,
+     "parrafo": 1
+    },
+    {
+     "texto": "Estudió matemáticas y ciencias de la computación en la Universidad de Aarhus,",
+     "ini": 6.091,
+     "fin": 13.455,
+     "parrafo": 1
+    },
+    {
+     "texto": "y en 1979 obtuvo su doctorado en Ciencias de la Computación en la Universidad de Cambridge,",
+     "ini": 13.785,
+     "fin": 21.493,
+     "parrafo": 1
+    },
+    {
+     "texto": "en Inglaterra.",
+     "ini": 21.771,
+     "fin": 22.704,
+     "parrafo": 1
+    },
+    {
+     "texto": "Durante el doctorado escribió un simulador de sistemas distribuidos en Simula.",
+     "ini": 23.454,
+     "fin": 27.846,
+     "parrafo": 2
+    },
+    {
+     "texto": "El lenguaje le encantó:",
+     "ini": 28.176,
+     "fin": 29.477,
+     "parrafo": 2
+    },
+    {
+     "texto": "el código estaba bien organizado y el compilador detectaba errores de tipo.",
+     "ini": 29.807,
+     "fin": 34.666,
+     "parrafo": 2
+    },
+    {
+     "texto": "Pero la implementación era otra historia.",
+     "ini": 34.996,
+     "fin": 37.555,
+     "parrafo": 2
+    },
+    {
+     "texto": "Los tiempos de enlace eran malos,",
+     "ini": 37.885,
+     "fin": 40.093,
+     "parrafo": 2
+    },
+    {
+     "texto": "y más del ochenta por ciento del tiempo de ejecución se iba en el recolector de basura.",
+     "ini": 40.423,
+     "fin": 46.289,
+     "parrafo": 2
+    },
+    {
+     "texto": "Para terminar su trabajo,",
+     "ini": 47.039,
+     "fin": 48.426,
+     "parrafo": 3
+    },
+    {
+     "texto": "reescribió el simulador en BCPL.",
+     "ini": 48.756,
+     "fin": 51.606,
+     "parrafo": 3
+    },
+    {
+     "texto": "Esta vez el programa corrió lo bastante rápido,",
+     "ini": 51.936,
+     "fin": 54.723,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero escribirlo y depurarlo fue,",
+     "ini": 55.053,
+     "fin": 57.114,
+     "parrafo": 3
+    },
+    {
+     "texto": "en sus palabras,",
+     "ini": 57.444,
+     "fin": 58.562,
+     "parrafo": 3
+    },
+    {
+     "texto": "horrible.",
+     "ini": 58.673,
+     "fin": 59.293,
+     "parrafo": 3
+    },
+    {
+     "texto": "Ese mismo año,",
+     "ini": 60.043,
+     "fin": 61.099,
+     "parrafo": 4
+    },
+    {
+     "texto": "1979,",
+     "ini": 61.429,
+     "fin": 63.281,
+     "parrafo": 4
+    },
+    {
+     "texto": "se mudó a Nueva Jersey para unirse al Centro de Investigación en Ciencias de la Computación de los Laboratorios Bell.",
+     "ini": 63.611,
+     "fin": 70.88,
+     "parrafo": 4
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 144.4,
+   "dur": 34.9,
+   "voz_ini": 1.1,
+   "voz_fin": 33.597,
+   "clausulas": [
+    {
+     "texto": "En Bell Labs le tocó un problema concreto:",
+     "ini": 1.1,
+     "fin": 3.836,
+     "parrafo": 1
+    },
+    {
+     "texto": "analizar cómo distribuir el núcleo de UNIX a través de una red,",
+     "ini": 4.166,
+     "fin": 8.388,
+     "parrafo": 1
+    },
+    {
+     "texto": "y cómo dividirlo en módulos.",
+     "ini": 8.718,
+     "fin": 10.688,
+     "parrafo": 1
+    },
+    {
+     "texto": "Y ahí volvió el dilema.",
+     "ini": 11.438,
+     "fin": 12.698,
+     "parrafo": 2
+    },
+    {
+     "texto": "Quería la organización de Simula,",
+     "ini": 13.028,
+     "fin": 14.815,
+     "parrafo": 2
+    },
+    {
+     "texto": "con clases y verificación estricta de tipos.",
+     "ini": 15.145,
+     "fin": 17.961,
+     "parrafo": 2
+    },
+    {
+     "texto": "Pero también quería la velocidad de BCPL,",
+     "ini": 18.291,
+     "fin": 21.404,
+     "parrafo": 2
+    },
+    {
+     "texto": "una conexión sencilla con otros lenguajes y facilidad para llevar el programa a otras máquinas.",
+     "ini": 21.734,
+     "fin": 27.691,
+     "parrafo": 2
+    },
+    {
+     "texto": "Ninguna herramienta de su época le daba todo eso junto.",
+     "ini": 28.441,
+     "fin": 31.615,
+     "parrafo": 3
+    },
+    {
+     "texto": "Así que decidió construirla.",
+     "ini": 31.945,
+     "fin": 33.597,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 179.3,
+   "dur": 86.6333,
+   "voz_ini": 1.1,
+   "voz_fin": 85.312,
+   "clausulas": [
+    {
+     "texto": "En abril de 1979 empezó a trabajar en lo que llamó \"C with Classes\",",
+     "ini": 1.1,
+     "fin": 7.87,
+     "parrafo": 1
+    },
+    {
+     "texto": "C con clases.",
+     "ini": 8.2,
+     "fin": 9.159,
+     "parrafo": 1
+    },
+    {
+     "texto": "No partió de cero:",
+     "ini": 9.489,
+     "fin": 10.564,
+     "parrafo": 1
+    },
+    {
+     "texto": "tomó C y le añadió ideas de Simula.",
+     "ini": 10.894,
+     "fin": 13.523,
+     "parrafo": 1
+    },
+    {
+     "texto": "Para octubre de 1979 ya tenía un preprocesador,",
+     "ini": 13.853,
+     "fin": 18.485,
+     "parrafo": 1
+    },
+    {
+     "texto": "llamado Cpre,",
+     "ini": 18.807,
+     "fin": 19.768,
+     "parrafo": 1
+    },
+    {
+     "texto": "que agregaba clases al estilo Simula al lenguaje C.",
+     "ini": 20.098,
+     "fin": 23.825,
+     "parrafo": 1
+    },
+    {
+     "texto": "Él mismo lo resumió así:",
+     "ini": 24.575,
+     "fin": 26.281,
+     "parrafo": 2
+    },
+    {
+     "texto": "quería escribir programas de sistemas eficientes,",
+     "ini": 26.611,
+     "fin": 29.603,
+     "parrafo": 2
+    },
+    {
+     "texto": "en los estilos que fomentaba Simula 67.",
+     "ini": 29.933,
+     "fin": 33.126,
+     "parrafo": 2
+    },
+    {
+     "texto": "El lenguaje creció.",
+     "ini": 33.876,
+     "fin": 35.08,
+     "parrafo": 3
+    },
+    {
+     "texto": "Durante un tiempo se pensó en llamarlo C84,",
+     "ini": 35.41,
+     "fin": 39.075,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero en el verano de 1983 Rick Mascitti propuso otro nombre:",
+     "ini": 39.405,
+     "fin": 46.739,
+     "parrafo": 3
+    },
+    {
+     "texto": "C++.",
+     "ini": 47.069,
+     "fin": 47.71,
+     "parrafo": 3
+    },
+    {
+     "texto": "En C,",
+     "ini": 48.04,
+     "fin": 48.592,
+     "parrafo": 3
+    },
+    {
+     "texto": "el operador \"más más\" incrementa una variable en uno.",
+     "ini": 48.592,
+     "fin": 51.499,
+     "parrafo": 3
+    },
+    {
+     "texto": "C++ era,",
+     "ini": 51.829,
+     "fin": 53.332,
+     "parrafo": 3
+    },
+    {
+     "texto": "literalmente,",
+     "ini": 53.662,
+     "fin": 54.692,
+     "parrafo": 3
+    },
+    {
+     "texto": "el siguiente paso de C.",
+     "ini": 55.022,
+     "fin": 56.819,
+     "parrafo": 3
+    },
+    {
+     "texto": "Para compilarlo nació Cfront.",
+     "ini": 57.569,
+     "fin": 59.752,
+     "parrafo": 4
+    },
+    {
+     "texto": "Lo curioso es que Cfront estaba escrito en el propio C++,",
+     "ini": 60.082,
+     "fin": 64.899,
+     "parrafo": 4
+    },
+    {
+     "texto": "y para arrancarlo se usó un traductor de \"C with Classes\" a C.",
+     "ini": 65.229,
+     "fin": 69.717,
+     "parrafo": 4
+    },
+    {
+     "texto": "En agosto de 1983,",
+     "ini": 70.047,
+     "fin": 72.551,
+     "parrafo": 4
+    },
+    {
+     "texto": "C++ ya se usaba dentro de AT&T,",
+     "ini": 72.881,
+     "fin": 76.196,
+     "parrafo": 4
+    },
+    {
+     "texto": "y en octubre de 1985 salió la primera implementación comercial,",
+     "ini": 76.526,
+     "fin": 81.391,
+     "parrafo": 4
+    },
+    {
+     "texto": "junto con el libro \"The C++ Programming Language\".",
+     "ini": 81.721,
+     "fin": 85.312,
+     "parrafo": 4
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 265.9333,
+   "dur": 58.1667,
+   "voz_ini": 1.1,
+   "voz_fin": 56.842,
+   "clausulas": [
+    {
+     "texto": "¿Por qué funcionó?",
+     "ini": 1.1,
+     "fin": 2.009,
+     "parrafo": 1
+    },
+    {
+     "texto": "Primero,",
+     "ini": 2.339,
+     "fin": 2.94,
+     "parrafo": 1
+    },
+    {
+     "texto": "por la compatibilidad con C.",
+     "ini": 3.241,
+     "fin": 5.025,
+     "parrafo": 1
+    },
+    {
+     "texto": "Stroustrup eligió C por su flexibilidad,",
+     "ini": 5.355,
+     "fin": 8.467,
+     "parrafo": 1
+    },
+    {
+     "texto": "su eficiencia,",
+     "ini": 8.797,
+     "fin": 9.913,
+     "parrafo": 1
+    },
+    {
+     "texto": "su disponibilidad y su portabilidad.",
+     "ini": 10.243,
+     "fin": 12.809,
+     "parrafo": 1
+    },
+    {
+     "texto": "Para él,",
+     "ini": 13.139,
+     "fin": 13.728,
+     "parrafo": 1
+    },
+    {
+     "texto": "ser compatible con C fue una decisión clave de diseño,",
+     "ini": 14.058,
+     "fin": 17.94,
+     "parrafo": 1
+    },
+    {
+     "texto": "no un truco de marketing.",
+     "ini": 18.27,
+     "fin": 19.789,
+     "parrafo": 1
+    },
+    {
+     "texto": "Los programadores podían reutilizar su código y sus herramientas.",
+     "ini": 20.119,
+     "fin": 24.303,
+     "parrafo": 1
+    },
+    {
+     "texto": "Segundo,",
+     "ini": 25.053,
+     "fin": 25.731,
+     "parrafo": 2
+    },
+    {
+     "texto": "el rendimiento.",
+     "ini": 26.061,
+     "fin": 27.02,
+     "parrafo": 2
+    },
+    {
+     "texto": "Su regla era que una característica no solo debía ser útil:",
+     "ini": 27.35,
+     "fin": 31.646,
+     "parrafo": 2
+    },
+    {
+     "texto": "también debía ser asequible en costo.",
+     "ini": 31.976,
+     "fin": 34.461,
+     "parrafo": 2
+    },
+    {
+     "texto": "Y tercero,",
+     "ini": 35.211,
+     "fin": 35.892,
+     "parrafo": 3
+    },
+    {
+     "texto": "las abstracciones.",
+     "ini": 36.221,
+     "fin": 37.465,
+     "parrafo": 3
+    },
+    {
+     "texto": "Mira esta pila en C.",
+     "ini": 37.795,
+     "fin": 39.143,
+     "parrafo": 3
+    },
+    {
+     "texto": "Los datos están a la vista y cualquiera puede romperlos.",
+     "ini": 39.473,
+     "fin": 43.084,
+     "parrafo": 3
+    },
+    {
+     "texto": "Ahora mira la misma pila en C++.",
+     "ini": 43.414,
+     "fin": 46.593,
+     "parrafo": 3
+    },
+    {
+     "texto": "La clase protege sus datos,",
+     "ini": 46.923,
+     "fin": 48.68,
+     "parrafo": 3
+    },
+    {
+     "texto": "y si alguien intenta tocarlos desde afuera,",
+     "ini": 49.01,
+     "fin": 51.507,
+     "parrafo": 3
+    },
+    {
+     "texto": "el compilador lo detiene.",
+     "ini": 51.837,
+     "fin": 53.468,
+     "parrafo": 3
+    },
+    {
+     "texto": "Mismo rendimiento,",
+     "ini": 53.798,
+     "fin": 55.065,
+     "parrafo": 3
+    },
+    {
+     "texto": "mejor organización.",
+     "ini": 55.395,
+     "fin": 56.842,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 324.1,
+   "dur": 44.1333,
+   "voz_ini": 1.1,
+   "voz_fin": 42.809,
+   "clausulas": [
+    {
+     "texto": "¿Y hoy?",
+     "ini": 1.1,
+     "fin": 1.56,
+     "parrafo": 1
+    },
+    {
+     "texto": "Stroustrup mantiene una lista pública de aplicaciones escritas en C++,",
+     "ini": 1.89,
+     "fin": 7.264,
+     "parrafo": 1
+    },
+    {
+     "texto": "con la advertencia de que no garantiza que todas estén al día.",
+     "ini": 7.594,
+     "fin": 11.281,
+     "parrafo": 1
+    },
+    {
+     "texto": "En ella aparecen las principales aplicaciones de Adobe,",
+     "ini": 11.611,
+     "fin": 14.773,
+     "parrafo": 1
+    },
+    {
+     "texto": "como Photoshop e Illustrator;",
+     "ini": 15.103,
+     "fin": 17.457,
+     "parrafo": 1
+    },
+    {
+     "texto": "el navegador Chromium de Google;",
+     "ini": 17.787,
+     "fin": 19.621,
+     "parrafo": 1
+    },
+    {
+     "texto": "Firefox de Mozilla;",
+     "ini": 19.951,
+     "fin": 21.518,
+     "parrafo": 1
+    },
+    {
+     "texto": "el servidor de bases de datos MySQL;",
+     "ini": 21.848,
+     "fin": 24.539,
+     "parrafo": 1
+    },
+    {
+     "texto": "y el sistema de conducción autónoma de un rover de la NASA en Marte,",
+     "ini": 24.869,
+     "fin": 28.808,
+     "parrafo": 1
+    },
+    {
+     "texto": "desarrollado en JPL.",
+     "ini": 29.138,
+     "fin": 31.046,
+     "parrafo": 1
+    },
+    {
+     "texto": "Según isocpp.org,",
+     "ini": 31.796,
+     "fin": 34.167,
+     "parrafo": 2
+    },
+    {
+     "texto": "los usuarios de C++ se cuentan por millones,",
+     "ini": 34.497,
+     "fin": 37.9,
+     "parrafo": 2
+    },
+    {
+     "texto": "y su comité de estandarización reúne a unas doscientas personas.",
+     "ini": 38.23,
+     "fin": 42.809,
+     "parrafo": 2
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "inicio": 368.2333,
+   "dur": 36.4333,
+   "voz_ini": 1.1,
+   "voz_fin": 35.127,
+   "clausulas": [
+    {
+     "texto": "El dilema de 1979 no se resolvió eligiendo un bando.",
+     "ini": 1.1,
+     "fin": 6.188,
+     "parrafo": 1
+    },
+    {
+     "texto": "Se resolvió con un lenguaje que intentó darte las dos cosas:",
+     "ini": 6.518,
+     "fin": 9.941,
+     "parrafo": 1
+    },
+    {
+     "texto": "velocidad y organización.",
+     "ini": 10.271,
+     "fin": 11.925,
+     "parrafo": 1
+    },
+    {
+     "texto": "Pero un lenguaje que usan millones de personas necesita reglas comunes.",
+     "ini": 12.675,
+     "fin": 16.849,
+     "parrafo": 2
+    },
+    {
+     "texto": "En 1998 llegó el primer estándar ISO:",
+     "ini": 17.179,
+     "fin": 21.002,
+     "parrafo": 2
+    },
+    {
+     "texto": "C++98.",
+     "ini": 21.332,
+     "fin": 23.032,
+     "parrafo": 2
+    },
+    {
+     "texto": "En el próximo expediente abrimos esa carpeta:",
+     "ini": 23.782,
+     "fin": 26.446,
+     "parrafo": 3
+    },
+    {
+     "texto": "los fundamentos del lenguaje,",
+     "ini": 26.776,
+     "fin": 29.533,
+     "parrafo": 3
+    },
+    {
+     "texto": "C++98 y C++03.",
+     "ini": 29.639,
+     "fin": 33.806,
+     "parrafo": 3
+    },
+    {
+     "texto": "Nos vemos ahí.",
+     "ini": 34.136,
+     "fin": 35.127,
+     "parrafo": 3
+    }
+   ]
+  }
+ ],
+ "total": 404.6667
+}

@@ -1,0 +1,1 @@
+En abril de 1979 empezó a trabajar en lo que llamó "C with Classes", C con clases. No partió de cero: tomó C y le añadió ideas de Simula. Para octubre de 1979 ya tenía un preprocesador, llamado Cpre, que agregaba clases al estilo Simula al lenguaje C.

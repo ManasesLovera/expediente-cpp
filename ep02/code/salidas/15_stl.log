@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 15_stl.cpp -o 15_stl
+[compilación: código 0]
+$ ./15_stl
+7 19 42 
+[ejecución: código 0]

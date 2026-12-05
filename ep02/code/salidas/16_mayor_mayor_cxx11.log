@@ -1,0 +1,2 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 16_mayor_mayor.cpp
+[compilación: código 0]

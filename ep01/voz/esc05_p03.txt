@@ -1,0 +1,1 @@
+El lenguaje creció. Durante un tiempo se pensó en llamarlo C84, pero en el verano de 1983 Rick Mascitti propuso otro nombre: C++. En C, el operador "más más" incrementa una variable en uno. C++ era, literalmente, el siguiente paso de C.

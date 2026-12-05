@@ -1,0 +1,1 @@
+Empecemos por lo más básico: la anatomía de un programa. Vamos a ver dónde empieza, qué es main, y qué pasa entre el código que escribes y el ejecutable que corres.

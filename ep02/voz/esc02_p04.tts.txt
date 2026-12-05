@@ -1,0 +1,1 @@
+Pero el texto que escribes no se ejecuta tal cual. Primero, el preprocesador resuelve las líneas con numeral, como inclúd, que pega el contenido de otros archivos. Luego, el compilador traduce cada archivo por separado a código objeto. Al final, el enlazador une todas esas piezas en un ejecutable.

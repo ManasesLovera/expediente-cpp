@@ -1,0 +1,424 @@
+1
+00:00:00,600 --> 00:00:02,379
+Imagina que tienes que elegir.
+
+2
+00:00:02,559 --> 00:00:07,268
+Un lenguaje que te deja organizar las
+ideas con claridad, pero que es lento.
+
+3
+00:00:07,448 --> 00:00:11,968
+U otro que vuela, pero que te obliga
+a escribir código difícil de mantener.
+
+4
+00:00:12,148 --> 00:00:17,520
+En 1979, un joven
+investigador se negó a elegir.
+
+5
+00:00:17,700 --> 00:00:21,551
+Este es el expediente de C++.
+
+6
+00:00:23,833 --> 00:00:28,230
+Para entender C++, primero
+hay que abrir dos carpetas.
+
+7
+00:00:28,410 --> 00:00:29,936
+La primera es C.
+
+8
+00:00:30,116 --> 00:00:33,123
+Lo creó Dennis Ritchie
+en los Laboratorios Bell,
+
+9
+00:00:33,303 --> 00:00:38,313
+a partir del lenguaje B de Ken
+Thompson, entre 1971 y 1973.
+
+10
+00:00:38,353 --> 00:00:43,438
+En el verano de 1973, el núcleo
+de UNIX se reescribió en C.
+
+11
+00:00:43,617 --> 00:00:46,772
+C era rápido, cercano a
+la máquina y portable.
+
+12
+00:00:47,372 --> 00:00:50,287
+La segunda carpeta es Simula 67.
+
+13
+00:00:50,467 --> 00:00:54,279
+Simula introdujo algo que
+C no tenía: las clases.
+
+14
+00:00:54,459 --> 00:01:00,014
+Con ellas podías modelar un sistema como un
+conjunto de objetos con su propio comportamiento.
+
+15
+00:01:00,194 --> 00:01:06,628
+De Simula, C++ heredaría las clases, las
+clases derivadas y las funciones virtuales.
+
+16
+00:01:07,228 --> 00:01:11,034
+Dos herramientas brillantes,
+cada una con un lado débil.
+
+17
+00:01:13,300 --> 00:01:18,139
+Bjarne Stroustrup nació en
+Aarhus, Dinamarca, en 1950.
+
+18
+00:01:18,291 --> 00:01:25,805
+Estudió matemáticas y ciencias de la
+computación en la Universidad de Aarhus,
+
+19
+00:01:25,985 --> 00:01:33,843
+y en 1979 obtuvo su doctorado en Ciencias de
+la Computación en la Universidad de Cambridge,
+
+20
+00:01:33,971 --> 00:01:35,171
+en Inglaterra.
+
+21
+00:01:35,654 --> 00:01:40,196
+Durante el doctorado escribió un simulador
+de sistemas distribuidos en Simula.
+
+22
+00:01:40,376 --> 00:01:41,827
+El lenguaje le encantó:
+
+23
+00:01:42,007 --> 00:01:47,016
+el código estaba bien organizado y el
+compilador detectaba errores de tipo.
+
+24
+00:01:47,196 --> 00:01:49,905
+Pero la implementación era otra historia.
+
+25
+00:01:50,085 --> 00:01:52,443
+Los tiempos de enlace eran malos,
+
+26
+00:01:52,623 --> 00:01:58,639
+y más del ochenta por ciento del tiempo de
+ejecución se iba en el recolector de basura.
+
+27
+00:01:59,239 --> 00:02:03,956
+Para terminar su trabajo,
+reescribió el simulador en BCPL.
+
+28
+00:02:04,136 --> 00:02:09,464
+Esta vez el programa corrió lo bastante
+rápido, pero escribirlo y depurarlo fue,
+
+29
+00:02:09,644 --> 00:02:11,643
+en sus palabras, horrible.
+
+30
+00:02:12,243 --> 00:02:15,631
+Ese mismo año, 1979,
+
+31
+00:02:15,811 --> 00:02:23,230
+se mudó a Nueva Jersey para unirse al Centro de Investigación
+en Ciencias de la Computación de los Laboratorios Bell.
+
+32
+00:02:25,500 --> 00:02:28,386
+En Bell Labs le tocó un problema concreto:
+
+33
+00:02:28,566 --> 00:02:32,938
+analizar cómo distribuir el núcleo
+de UNIX a través de una red,
+
+34
+00:02:33,118 --> 00:02:35,238
+y cómo dividirlo en módulos.
+
+35
+00:02:35,838 --> 00:02:37,248
+Y ahí volvió el dilema.
+
+36
+00:02:37,428 --> 00:02:42,511
+Quería la organización de Simula, con
+clases y verificación estricta de tipos.
+
+37
+00:02:42,691 --> 00:02:45,954
+Pero también quería la velocidad de BCPL,
+
+38
+00:02:46,134 --> 00:02:52,241
+una conexión sencilla con otros lenguajes y
+facilidad para llevar el programa a otras máquinas.
+
+39
+00:02:52,841 --> 00:02:56,165
+Ninguna herramienta de su
+época le daba todo eso junto.
+
+40
+00:02:56,345 --> 00:02:58,147
+Así que decidió construirla.
+
+41
+00:03:00,400 --> 00:03:08,609
+En abril de 1979 empezó a trabajar en lo
+que llamó "C with Classes", C con clases.
+
+42
+00:03:08,789 --> 00:03:12,973
+No partió de cero: tomó C y
+le añadió ideas de Simula.
+
+43
+00:03:13,153 --> 00:03:19,218
+Para octubre de 1979 ya tenía
+un preprocesador, llamado Cpre,
+
+44
+00:03:19,398 --> 00:03:23,275
+que agregaba clases al
+estilo Simula al lenguaje C.
+
+45
+00:03:23,875 --> 00:03:29,053
+Él mismo lo resumió así: quería escribir
+programas de sistemas eficientes,
+
+46
+00:03:29,233 --> 00:03:32,576
+en los estilos que fomentaba Simula 67.
+
+47
+00:03:33,176 --> 00:03:34,530
+El lenguaje creció.
+
+48
+00:03:34,710 --> 00:03:38,525
+Durante un tiempo se
+pensó en llamarlo C84,
+
+49
+00:03:38,705 --> 00:03:47,160
+pero en el verano de 1983 Rick
+Mascitti propuso otro nombre: C++.
+
+50
+00:03:47,340 --> 00:03:50,949
+En C, el operador "más más"
+incrementa una variable en uno.
+
+51
+00:03:51,129 --> 00:03:56,269
+C++ era, literalmente,
+el siguiente paso de C.
+
+52
+00:03:56,869 --> 00:03:59,202
+Para compilarlo nació Cfront.
+
+53
+00:03:59,382 --> 00:04:04,349
+Lo curioso es que Cfront estaba
+escrito en el propio C++,
+
+54
+00:04:04,529 --> 00:04:09,167
+y para arrancarlo se usó un
+traductor de "C with Classes" a C.
+
+55
+00:04:09,347 --> 00:04:15,646
+En agosto de 1983, C++ ya
+se usaba dentro de AT&T,
+
+56
+00:04:15,826 --> 00:04:20,841
+y en octubre de 1985 salió la
+primera implementación comercial,
+
+57
+00:04:21,021 --> 00:04:24,762
+junto con el libro "The
+C++ Programming Language".
+
+58
+00:04:27,033 --> 00:04:28,232
+¿Por qué funcionó?
+
+59
+00:04:28,272 --> 00:04:31,108
+Primero, por la compatibilidad con C.
+
+60
+00:04:31,288 --> 00:04:35,996
+Stroustrup eligió C por su
+flexibilidad, su eficiencia,
+
+61
+00:04:36,176 --> 00:04:38,892
+su disponibilidad y su portabilidad.
+
+62
+00:04:39,072 --> 00:04:44,023
+Para él, ser compatible con C
+fue una decisión clave de diseño,
+
+63
+00:04:44,203 --> 00:04:45,872
+no un truco de marketing.
+
+64
+00:04:46,052 --> 00:04:50,386
+Los programadores podían reutilizar
+su código y sus herramientas.
+
+65
+00:04:50,986 --> 00:04:53,103
+Segundo, el rendimiento.
+
+66
+00:04:53,283 --> 00:04:57,729
+Su regla era que una característica
+no solo debía ser útil:
+
+67
+00:04:57,909 --> 00:05:00,544
+también debía ser asequible en costo.
+
+68
+00:05:01,144 --> 00:05:03,548
+Y tercero, las abstracciones.
+
+69
+00:05:03,728 --> 00:05:05,226
+Mira esta pila en C.
+
+70
+00:05:05,406 --> 00:05:09,167
+Los datos están a la vista y
+cualquiera puede romperlos.
+
+71
+00:05:09,347 --> 00:05:12,676
+Ahora mira la misma pila en C++.
+
+72
+00:05:12,856 --> 00:05:17,590
+La clase protege sus datos, y si
+alguien intenta tocarlos desde afuera,
+
+73
+00:05:17,770 --> 00:05:19,551
+el compilador lo detiene.
+
+74
+00:05:19,731 --> 00:05:22,925
+Mismo rendimiento, mejor organización.
+
+75
+00:05:25,200 --> 00:05:25,950
+¿Y hoy?
+
+76
+00:05:25,990 --> 00:05:31,514
+Stroustrup mantiene una lista pública
+de aplicaciones escritas en C++,
+
+77
+00:05:31,694 --> 00:05:35,531
+con la advertencia de que no
+garantiza que todas estén al día.
+
+78
+00:05:35,711 --> 00:05:39,023
+En ella aparecen las principales
+aplicaciones de Adobe,
+
+79
+00:05:39,203 --> 00:05:45,768
+como Photoshop e Illustrator; el navegador
+Chromium de Google; Firefox de Mozilla;
+
+80
+00:05:45,948 --> 00:05:48,789
+el servidor de bases de datos MySQL;
+
+81
+00:05:48,969 --> 00:05:53,058
+y el sistema de conducción autónoma
+de un rover de la NASA en Marte,
+
+82
+00:05:53,238 --> 00:05:55,296
+desarrollado en JPL.
+
+83
+00:05:55,896 --> 00:06:02,150
+Según isocpp.org, los usuarios
+de C++ se cuentan por millones,
+
+84
+00:06:02,330 --> 00:06:07,059
+y su comité de estandarización
+reúne a unas doscientas personas.
+
+85
+00:06:09,333 --> 00:06:14,571
+El dilema de 1979 no se
+resolvió eligiendo un bando.
+
+86
+00:06:14,751 --> 00:06:18,324
+Se resolvió con un lenguaje que
+intentó darte las dos cosas:
+
+87
+00:06:18,504 --> 00:06:20,308
+velocidad y organización.
+
+88
+00:06:20,908 --> 00:06:25,232
+Pero un lenguaje que usan millones
+de personas necesita reglas comunes.
+
+89
+00:06:25,412 --> 00:06:31,415
+En 1998 llegó el primer
+estándar ISO: C++98.
+
+90
+00:06:32,015 --> 00:06:37,832
+En el próximo expediente abrimos esa
+carpeta: los fundamentos del lenguaje,
+
+91
+00:06:37,872 --> 00:06:42,189
+C++98 y C++03.
+
+92
+00:06:42,369 --> 00:06:43,569
+Nos vemos ahí.

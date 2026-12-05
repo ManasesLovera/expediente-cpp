@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /><title>Escena 6</title></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Anton"; src: url("../assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-VF.ttf") format("truetype"); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-Italic-VF.ttf") format("truetype"); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #1B1A17; color: #1B1A17; font-family: "Courier Prime", monospace; }
+.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.desk { position: absolute; left: -2400px; top: -1600px; width: 9600px; height: 6000px;
+  background: url("../assets/tex/mesa.jpg") 0 0 / 2400px 1500px repeat; }
+.o { position: absolute; box-sizing: border-box; }
+.shadow { filter: drop-shadow(0 16px 20px rgba(12, 11, 10, 0.55)) drop-shadow(0 2px 3px rgba(12, 11, 10, 0.45)); }
+.shadow-lo { filter: drop-shadow(0 6px 8px rgba(12, 11, 10, 0.45)); }
+
+/* Papeles */
+.paper { background: url("../assets/tex/papel_1.jpg") center / cover; color: #1B1A17; }
+.paper.p2 { background-image: url("../assets/tex/papel_2.jpg"); }
+.paper.p3 { background-image: url("../assets/tex/papel_3.jpg"); }
+.paper.claro { background-image: url("../assets/tex/papel_claro.jpg"); }
+.manila { background: url("../assets/tex/manila.jpg") center / cover; color: #1B1A17; }
+.pad { padding: 56px 64px; }
+.card { background:
+    linear-gradient(#C8372D, #C8372D) 0 96px / 100% 3px no-repeat,
+    repeating-linear-gradient(to bottom, rgba(31, 78, 121, 0) 0 50px, rgba(31, 78, 121, 0.32) 50px 52px) 0 98px / 100% 100% no-repeat,
+    url("../assets/tex/papel_claro.jpg") center / cover;
+  padding: 26px 40px 30px; color: #1B1A17; }
+.card .head { font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.06em; text-transform: uppercase; height: 66px; }
+.card .line { font-size: 31px; line-height: 52px; }
+
+/* Carpeta */
+.folder { background: url("../assets/tex/manila.jpg") center / cover; border-radius: 6px; }
+.folder .tab { position: absolute; top: -58px; height: 62px; padding: 8px 30px 0; border-radius: 10px 10px 0 0;
+  background: url("../assets/tex/manila.jpg") 0 0 / 600px 400px; font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.08em; }
+.folder .cover { position: absolute; inset: 0; background: url("../assets/tex/manila.jpg") 30% 40% / cover;
+  transform-origin: 0 50%; border-radius: 6px; box-shadow: inset 0 0 0 2px rgba(27, 26, 23, 0.12); }
+
+/* Tipografía */
+.anton { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.01em; }
+.serif { font-family: "Playfair Display", serif; }
+.serif-i { font-family: "Playfair Display", serif; font-style: italic; }
+.mono { font-family: "Courier Prime", monospace; }
+.b { font-weight: 700; }
+.ink { color: #1B1A17; } .red { color: #C8372D; } .blue { color: #1F4E79; } .mustard { color: #E0A526; } .paper-c { color: #EDE3CF; }
+.small { font-size: 22px; } .meta { font-size: 24px; letter-spacing: 0.08em; text-transform: uppercase; }
+.credit { font-family: "Courier Prime"; font-size: 20px; color: rgba(237, 227, 207, 0.88); line-height: 1.25; }
+.typed span.ch { opacity: 0; }
+
+/* Sello */
+.stamp { position: absolute; color: #C8372D; border: 7px solid currentColor; border-radius: 8px; padding: 6px 26px 10px;
+  font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 64px; line-height: 1.05; letter-spacing: 0.04em; white-space: nowrap;
+  -webkit-mask-image: url("../assets/tex/tinta.png"); mask-image: url("../assets/tex/tinta.png");
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; mix-blend-mode: multiply; }
+.stamp.blue { color: #1F4E79; }
+.stamp.round { border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+.stamp .sub { display: block; font-family: "Courier Prime"; font-weight: 700; font-size: 24px; letter-spacing: 0.12em; }
+
+/* Cinta adhesiva */
+.tape { position: absolute; height: 48px; background: rgba(224, 165, 38, 0.55); mix-blend-mode: multiply;
+  clip-path: polygon(0 8%, 3% 0, 6% 10%, 9% 0, 100% 0, 97% 12%, 100% 26%, 97% 40%, 100% 55%, 97% 70%, 100% 86%, 97% 100%, 0 100%, 3% 88%, 0 72%, 3% 58%, 0 44%, 3% 30%); }
+
+/* Marcador / subrayado */
+.hl { position: relative; display: inline-block; isolation: isolate; }
+.hl > .mk { position: absolute; left: -8px; right: -8px; top: 18%; bottom: 4%; background: rgba(224, 165, 38, 0.75);
+  transform-origin: 0 50%; mix-blend-mode: multiply; border-radius: 3px 8px 4px 9px; }
+.hl.solid > .mk { mix-blend-mode: normal; }
+.hl.solid > span:not(.mk) { position: relative; }
+.hl.red > .mk { background: rgba(200, 55, 45, 0.35); }
+.hl.blue > .mk { background: rgba(31, 78, 121, 0.28); }
+.ul { position: absolute; height: 8px; background: #C8372D; border-radius: 4px; transform-origin: 0 50%; }
+.ul.blue { background: #1F4E79; } .ul.mustard { background: #E0A526; }
+
+/* Fotos recortadas */
+.photo { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 18px 18px 0; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo .cap { padding: 12px 4px 14px; font-family: "Courier Prime"; font-size: 24px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Código */
+.code { font-family: "Courier Prime", monospace; font-size: 30px; line-height: 42px; white-space: pre; color: #1B1A17; }
+.code .k { color: #1F4E79; font-weight: 700; } .code .c { color: #6d6458; font-style: italic; } .code .n { color: #C8372D; }
+
+/* SVG dibujado a mano */
+svg.draw { position: absolute; overflow: visible; }
+svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Capas de acabado */
+.lamp { position: absolute; inset: 0; background: radial-gradient(circle at 28% 18%, rgba(224, 165, 38, 0.16), rgba(224, 165, 38, 0) 60%); mix-blend-mode: screen; }
+.vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, rgba(12, 11, 10, 0) 58%, rgba(12, 11, 10, 0.55) 100%); }
+.grain { position: absolute; left: -512px; top: -512px; width: 2944px; height: 2104px; background: url("../assets/tex/grano.png") 0 0 / 512px 512px repeat;
+  mix-blend-mode: overlay; opacity: 0.55; }
+.top { position: absolute; inset: 0; }
+.rotulo { position: absolute; left: 64px; bottom: 54px; padding: 10px 22px 8px; background: #1B1A17; color: #EDE3CF;
+  font-family: "Courier Prime"; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; }
+.rotulo .dot { color: #C8372D; }
+
+
+  [data-composition-id="s6"] .tabc { padding: 18px 36px 14px; font-size: 64px; }
+  [data-composition-id="s6"] .wst { font-size: 54px; }
+  [data-composition-id="s6"] .qes { font-size: 58px; line-height: 1.2; }
+  [data-composition-id="s6"] .qen { font-size: 28px; line-height: 1.35; color: #3a3631; }
+  [data-composition-id="s6"] .code { font-size: 28px; line-height: 40px; }
+  [data-composition-id="s6"] .hdr { padding: 20px 40px 14px; font-size: 96px; }
+
+      </style>
+      <div id="root" data-composition-id="s6" data-width="1920" data-height="1080" data-duration="58.1667">
+<div class="layer" data-p="0.6">
+  <div class="desk"></div>
+  <div class="o" style="left:1500px;top:2300px;width:480px;height:480px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.7"></div>
+  <div class="o shadow-lo" style="left:-300px;top:900px;width:640px;height:860px;rotate:7deg"><div class="paper p3" style="position:absolute;inset:0" data-torn="r" id="s6-bg1"></div></div>
+  <div class="o" style="left:3300px;top:2600px;width:600px;height:24px;background:#E0A526;border-radius:3px;rotate:-12deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- Estación 0 -->
+  <div class="o anton paper-c" id="s6-q" style="left:120px;top:150px;font-size:170px">¿Por qué funcionó?</div>
+  <div class="o folder shadow anton tabc" id="s6-tab1" style="left:140px;top:560px;width:540px;height:300px;rotate:-3deg">1 · Compatibilidad</div>
+  <div class="o folder shadow anton tabc" id="s6-tab2" style="left:720px;top:580px;width:520px;height:300px;rotate:1.5deg">2 · Rendimiento</div>
+  <div class="o folder shadow anton tabc" id="s6-tab3" style="left:1280px;top:560px;width:520px;height:300px;rotate:3deg">3 · Abstracción</div>
+
+  <!-- Estación 1: compatibilidad -->
+  <div class="o paper shadow anton hdr" id="s6-h1" style="left:100px;top:1110px;rotate:-1deg">1 · Compatibilidad con <span class="red">C</span></div>
+  <div class="o paper shadow" style="left:70px;top:1272px;width:1830px;height:160px;rotate:-.4deg" data-torn="lr" id="s6-band"></div>
+  <div class="stamp blue wst" id="s6-w1" style="left:110px;top:1300px;rotate:-4deg">Flexibilidad</div>
+  <div class="stamp blue wst" id="s6-w2" style="left:560px;top:1310px;rotate:3deg">Eficiencia</div>
+  <div class="stamp blue wst" id="s6-w3" style="left:960px;top:1296px;rotate:-2deg">Disponibilidad</div>
+  <div class="stamp blue wst" id="s6-w4" style="left:1460px;top:1312px;rotate:5deg">Portabilidad</div>
+  <div class="o shadow" id="s6-qc1" style="left:100px;top:1470px;width:1140px;height:560px;rotate:-.8deg">
+    <div class="paper claro pad" style="position:absolute;inset:0" data-torn="b" id="s6-qc1P">
+      <div class="mono meta red">Para Stroustrup (traducción):</div>
+      <div class="serif-i qes" style="margin-top:18px">«Una <span class="hl" id="s6-qm1"><span class="mk"></span>decisión clave de diseño</span>, no un truco de marketing».</div>
+      <div class="mono qen" id="s6-qen1" style="margin-top:24px">“a key language design decision rather than a marketing gimmick”</div>
+      <div class="mono b" id="s6-qat1" style="font-size:26px;margin-top:14px">— Bjarne Stroustrup, FAQ · stroustrup.com</div>
+    </div>
+  </div>
+  <div class="o card shadow" id="s6-reu" style="left:1300px;top:1490px;width:540px;height:440px;rotate:2deg">
+    <div class="head">Reutilizar</div>
+    <div class="line typed" id="s6-r1" style="font-size:36px">✓ su código C</div>
+    <div class="line typed" id="s6-r2" style="font-size:36px">✓ sus herramientas</div>
+  </div>
+
+  <!-- Estación 2: rendimiento -->
+  <div class="o paper shadow anton hdr" id="s6-h2" style="left:100px;top:2250px;rotate:1deg">2 · Rendimiento</div>
+  <div class="o shadow" id="s6-qc2" style="left:100px;top:2440px;width:1120px;height:600px;rotate:.8deg">
+    <div class="paper claro pad" style="position:absolute;inset:0" data-torn="t" id="s6-qc2P">
+      <div class="mono meta red">Su regla (traducción):</div>
+      <div class="serif-i qes" style="margin-top:18px">«Una característica no solo debe ser útil: también debe ser <span class="hl" id="s6-qm2"><span class="mk"></span>asequible</span>».</div>
+      <div class="mono qen" id="s6-qen2" style="margin-top:24px">“a facility must not just be useful, it must be affordable”</div>
+      <div class="mono b" id="s6-qat2" style="font-size:26px;margin-top:14px">— Bjarne Stroustrup, FAQ · stroustrup.com</div>
+    </div>
+  </div>
+  <div class="o card shadow" id="s6-bal" style="left:1290px;top:2430px;width:560px;height:520px;rotate:-2deg">
+    <div class="head">Balanza</div>
+    <svg class="draw" id="s6-balD" style="left:40px;top:120px" width="480" height="300" viewBox="0 0 480 300">
+      <path d="M240 20 V250 M150 270 H330 M60 70 H420" stroke="#1B1A17" stroke-width="7"/>
+      <path d="M60 70 L20 170 H100 Z M420 70 L380 170 H460 Z" stroke="#1F4E79" stroke-width="5"/>
+    </svg>
+    <div class="o mono b blue" id="s6-bal1" style="left:56px;top:300px;font-size:30px">útil</div>
+    <div class="o mono b red" id="s6-bal2" style="left:350px;top:300px;font-size:30px">costo</div>
+  </div>
+
+  <!-- Estación 3: abstracción -->
+  <div class="o paper shadow anton hdr" id="s6-h3" style="left:100px;top:3120px;rotate:-1deg">3 · Abstracción</div>
+  <div class="o shadow" id="s6-pc" style="left:80px;top:3300px;width:1180px;height:700px;rotate:-.6deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:36px 46px" data-torn="b" id="s6-pcP">
+      <div class="mono meta">pila.c · gcc 15.2 · salida: 42</div>
+      <div class="code" style="margin-top:14px"><span class="k">#include</span> &lt;stdio.h&gt;
+
+<span class="hl red" id="s6-cm1"><span class="mk"></span><span class="k">struct</span> Pila { <span class="k">int</span> datos[16]; <span class="k">int</span> tope; };</span>
+
+<span class="k">void</span> push(<span class="k">struct</span> Pila *p, <span class="k">int</span> v) { p-&gt;datos[p-&gt;tope++] = v; }
+<span class="k">int</span>  pop (<span class="k">struct</span> Pila *p)        { <span class="k">return</span> p-&gt;datos[--p-&gt;tope]; }
+
+<span class="k">int</span> main(<span class="k">void</span>) {
+    <span class="k">struct</span> Pila p = { {0}, 0 };   <span class="hl red" id="s6-cm2"><span class="mk"></span><span class="c">&#47;* nadie impide: p.tope = 99; *&#47;</span></span>
+    push(&amp;p, 42);
+    printf("%d\n", pop(&amp;p));
+    <span class="k">return</span> 0;
+}</div>
+    </div>
+  </div>
+  <div class="o anton red" id="s6-vista" style="left:1320px;top:3330px;width:560px;font-size:96px">Datos a la vista</div>
+  <div class="o mono paper-c typed" id="s6-rompe" style="left:1320px;top:3560px;width:540px;font-size:38px;line-height:1.3">cualquiera puede romperlos</div>
+
+  <div class="o shadow" id="s6-pp" style="left:1980px;top:3280px;width:1230px;height:820px;rotate:.6deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:36px 46px" data-torn="t" id="s6-ppP">
+      <div class="mono meta">pila.cpp · g++ 15.2 · salida: 42</div>
+      <div class="code" style="margin-top:14px"><span class="k">#include</span> &lt;cstdio&gt;
+
+<span class="k">class</span> Pila {
+    <span class="k">int</span> datos[16];
+    <span class="hl blue" id="s6-pm1"><span class="mk"></span><span class="k">int</span> tope = 0;</span>                 <span class="c">// privado: solo la clase lo toca</span>
+<span class="k">public</span>:
+    <span class="k">void</span> push(<span class="k">int</span> v) { datos[tope++] = v; }
+    <span class="k">int</span>  pop()       { <span class="k">return</span> datos[--tope]; }
+};
+
+<span class="k">int</span> main() {
+    Pila p;
+    p.push(42);
+    std::printf("%d\n", p.pop());
+    <span class="k">return</span> 0;
+}</div>
+    </div>
+  </div>
+  <div class="o anton blue" id="s6-prot" style="left:3280px;top:3320px;width:620px;font-size:92px;color:#EDE3CF">La clase protege sus datos</div>
+  <div class="o shadow" id="s6-err" style="left:1980px;top:4150px;width:1230px;height:230px;rotate:-.8deg">
+    <div class="paper p2" style="position:absolute;inset:0;padding:30px 40px" data-torn="lr" id="s6-errP">
+      <div class="mono meta">g++ pila_error.cpp · intento: p.tope = 99;</div>
+      <div class="mono b red typed" id="s6-errT" style="font-size:25px;margin-top:16px">pila_error.cpp:13:7: error: ‘int Pila::tope’ is private within this context</div>
+    </div>
+  </div>
+  <div class="stamp" id="s6-det" style="left:2700px;top:4290px;rotate:-6deg;font-size:84px">Detenido</div>
+  <div class="o anton paper-c" id="s6-mis" style="left:160px;top:4450px;font-size:150px">Mismo rendimiento,</div>
+  <div class="o anton mustard" id="s6-mej" style="left:2000px;top:4450px;font-size:150px">mejor organización.</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:1000px;width:520px;height:400px;rotate:-14deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="l" id="s6-fg1"></div></div>
+</div>
+        <div class="top"><div class="lamp"></div><div class="vignette"></div><div class="grain"></div></div>
+<div class="rotulo" id="s6-rot">Compatibilidad <span class="dot">·</span> Rendimiento <span class="dot">·</span> Abstracción</div>
+      </div>
+      <script>
+        (function () {
+/* Kit "Expediente": cámara 2.5D, entradas de objetos y registro de SFX.
+   Reglas de movimiento: entradas expo.out, cámara power2.inOut, salidas power3.in (más cortas).
+   En modo headless (Node, build) no toca el DOM: solo registra los cues de sonido. */
+function hfKit(sceneId, C, CE, TEXTS) {
+  const HEADLESS = typeof document === "undefined";
+  const root = HEADLESS ? null : document.querySelector('[data-composition-id="' + sceneId + '"]');
+  const SFX = (globalThis.__sfx = globalThis.__sfx || []);
+  const P = sceneId + "-";
+  const g = HEADLESS ? null : globalThis.gsap;
+
+  function mulberry(seed) {
+    return function () {
+      seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+
+  const $ = (n) => (HEADLESS ? null : root.querySelector("#" + P + n));
+  const all = (n) => (HEADLESS ? [] : [root.querySelector("#" + P + n)].filter(Boolean));
+  function sfx(name, t, gain, extra) { if (name) SFX.push(Object.assign({ scene: sceneId, name: name, t: +t.toFixed(3), gain: gain == null ? 1 : gain }, extra || {})); }
+
+  /* ---------- preparación (solo DOM, determinista) ---------- */
+  if (!HEADLESS) {
+    // bordes rasgados
+    root.querySelectorAll("[data-torn]").forEach((el) => {
+      const sides = el.dataset.torn;
+      const w = el.offsetWidth, h = el.offsetHeight;
+      const r = mulberry(hash(el.id || sceneId + w + h));
+      const amp = parseFloat(el.dataset.amp || "9");
+      const pts = [];
+      const edge = (n, f) => { for (let i = 0; i <= n; i++) pts.push(f(i / n, r() * amp)); };
+      const n = (len) => Math.max(6, Math.round(len / 22));
+      edge(n(w), (u, j) => [u * w, sides.includes("t") ? j : 0]);
+      edge(n(h), (u, j) => [w - (sides.includes("r") ? j : 0), u * h]);
+      edge(n(w), (u, j) => [w - u * w, h - (sides.includes("b") ? j : 0)]);
+      edge(n(h), (u, j) => [sides.includes("l") ? j : 0, h - u * h]);
+      el.style.clipPath = "polygon(" + pts.map((p) => p[0].toFixed(1) + "px " + p[1].toFixed(1) + "px").join(",") + ")";
+    });
+    // texto mecanografiado: un span por carácter
+    root.querySelectorAll(".typed").forEach((el) => {
+      const walk = (node) => {
+        [...node.childNodes].forEach((ch) => {
+          if (ch.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            for (const c of ch.textContent) {
+              if (c === " " || c === "\n") { frag.appendChild(document.createTextNode(c)); continue; }
+              const s = document.createElement("span"); s.className = "ch"; s.textContent = c; frag.appendChild(s);
+            }
+            node.replaceChild(frag, ch);
+          } else if (ch.nodeType === 1 && !ch.classList.contains("mk")) walk(ch);
+        });
+      };
+      walk(el);
+    });
+    // longitudes de trazos SVG
+    root.querySelectorAll("svg.draw path, svg.draw line, svg.draw polyline, svg.draw circle, svg.draw rect").forEach((p) => {
+      const L = Math.ceil(p.getTotalLength ? p.getTotalLength() : 1000) + 2;
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.dataset.len = L;
+    });
+  }
+
+  /* ---------- cámara 2.5D ---------- */
+  const layers = HEADLESS ? [] : [...root.querySelectorAll(".layer")].map((el) => ({ el, p: parseFloat(el.dataset.p || "1") }));
+  function camVals(c, p) {
+    const z = Math.pow(c.z || 1, p);
+    const cx = 960 + (c.x - 960) * p, cy = 540 + (c.y - 540) * p;
+    return { x: 960 - cx * z, y: 540 - cy * z, scale: z };
+  }
+  let camCur = { x: 960, y: 540, z: 1 };
+  function camSet(c) { camCur = c; if (!HEADLESS) layers.forEach(({ el, p }) => g.set(el, camVals(c, p))); }
+  function cam(tl, t, c, dur, opt) {
+    dur = dur || 1.6; opt = opt || {};
+    const dist = Math.hypot(c.x - camCur.x, c.y - camCur.y) + Math.abs((c.z || 1) - (camCur.z || 1)) * 900;
+    if (opt.sfx !== false && dist > 500) sfx("whoosh", t + dur * 0.25, Math.min(0.5, 0.18 + dist / 6000));
+    const from = camCur; camCur = c;
+    if (HEADLESS) return;
+    layers.forEach(({ el, p }) => tl.fromTo(el, camVals(from, p), Object.assign(camVals(c, p), { duration: dur, ease: "power2.inOut", immediateRender: false }), t));
+  }
+
+  /* ---------- entradas (expo.out) ---------- */
+  function ini(n, v) { const e = $(n); if (e) g.set(e, v); return e; }
+  function drop(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.04, o.gain == null ? 0.8 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    const rot = o.rot == null ? 5 : o.rot;
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? -120 : o.dy, x: o.dx || 0, rotation: rot, scale: o.scale || 1.08 },
+      { opacity: 1, y: 0, x: 0, rotation: 0, scale: 1, duration: o.dur || 0.95, ease: "expo.out" }, t);
+  }
+  function slide(tl, n, t, o) {
+    o = o || {}; const d = o.from || "left";
+    sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.05, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 }); const D = o.dist || 1100;
+    const v = { left: { x: -D }, right: { x: D }, top: { y: -D }, bottom: { y: D } }[d];
+    tl.fromTo(e, Object.assign({ opacity: 1, rotation: o.rot == null ? (d === "left" ? -6 : 6) : o.rot }, v),
+      { opacity: 1, x: 0, y: 0, rotation: 0, duration: o.dur || 1.1, ease: "expo.out" }, t);
+  }
+  function slam(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "sello" : o.sfx, t + 0.06, o.gain == null ? 0.9 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 2.3 }, { opacity: o.op || 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, t);
+  }
+  function pop(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 0.86 }, { opacity: 1, scale: 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function rise(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? 46 : o.dy }, { opacity: 1, y: 0, duration: o.dur || 0.85, ease: "expo.out" }, t);
+  }
+  function fade(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0 }, { opacity: o.op || 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function type(tl, n, t, o) {
+    o = o || {}; const cps = o.cps || 17;
+    const txt = HEADLESS ? (TEXTS[P + n] || "") : $(n).textContent;
+    const chars = txt.replace(/\s/g, "").length;
+    if (o.sfx !== false) sfx("tecleo", t, o.gain == null ? 0.55 : o.gain, { dur: +(txt.length / cps).toFixed(2) });
+    if (HEADLESS) return chars;
+    const e = $(n); g.set(e, { opacity: 1 });
+    let i = 0; const spans = e.querySelectorAll("span.ch");
+    // posición por carácter incluyendo espacios para ritmo natural
+    let k = 0;
+    for (const c of txt) { if (!/\s/.test(c)) { const s = spans[i++]; if (s) tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, t + k / cps); } k++; }
+    return chars;
+  }
+  function mark(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = $(n); const mk = e.querySelector(".mk") || e;
+    tl.fromTo(mk, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.55, ease: "expo.out" }, t);
+  }
+  function line(tl, n, t, o) { // subrayado .ul
+    o = o || {}; if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.6, ease: "expo.out" }, t);
+  }
+  function draw(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n); g.set(e, { opacity: 1 });
+    const paths = e.querySelectorAll("path, line, polyline, circle, rect");
+    const st = o.stagger == null ? 0.12 : o.stagger;
+    paths.forEach((p, i) => tl.fromTo(p, { strokeDashoffset: +p.dataset.len }, { strokeDashoffset: 0, duration: o.dur || 0.9, ease: "expo.out" }, t + i * st));
+  }
+  function tape(tl, n, t, o) {
+    o = o || {}; sfx("cinta", t, o.gain == null ? 0.55 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0.9, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "expo.out" }, t);
+  }
+  function open(tl, n, t, o) { // tapa de carpeta que se abre (bisagra izquierda)
+    o = o || {}; sfx("carpeta", t, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { rotationY: 0, opacity: 1 }, { rotationY: -172, duration: o.dur || 1.0, ease: "expo.out", transformPerspective: 2400 }, t);
+    tl.fromTo(e, { opacity: 1 }, { opacity: 0, duration: 0.01 }, t + (o.dur || 1.0) * 0.45);
+  }
+  /* ---------- salidas (power3.in, más cortas) ---------- */
+  function out(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.to(e, { opacity: 0, y: o.dy == null ? -36 : o.dy, x: o.dx || 0, duration: o.dur || 0.35, ease: "power3.in" }, t);
+  }
+  /* ---------- ambiente ---------- */
+  function grain(tl, dur) {
+    if (HEADLESS) return; const e = root.querySelector(".grain"); if (!e) return;
+    const steps = Math.max(1, Math.floor(dur * 12));
+    tl.fromTo(e, { backgroundPosition: "0px 0px" }, { backgroundPosition: steps * 211 + "px " + steps * 157 + "px", duration: dur, ease: "steps(" + steps + ")" }, 0);
+  }
+  return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
+}
+
+          const C = [1.1, 2.339, 3.241, 5.355, 8.797, 10.243, 13.139, 14.058, 18.27, 20.119, 25.053, 26.061, 27.35, 31.976, 35.211, 36.221, 37.795, 39.473, 43.414, 46.923, 49.01, 51.837, 53.798, 55.395]; const CE = [2.009, 2.94, 5.025, 8.467, 9.913, 12.809, 13.728, 17.94, 19.789, 24.303, 25.731, 27.02, 31.646, 34.461, 35.892, 37.465, 39.143, 43.084, 46.593, 48.68, 51.507, 53.468, 55.065, 56.842]; const D = 58.1667;
+          const K = hfKit("s6", C, CE, {});
+          const tl = gsap.timeline({ paused: true });
+
+  K.camSet({ x: 960, y: 560, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 2.2, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.rise(tl, "q", C[0] - 0.1);
+  K.drop(tl, "tab1", C[1] - 0.1, { rot: -7, gain: 0.5 });
+  K.drop(tl, "tab2", C[1] + 0.3, { rot: 5, gain: 0.5 });
+  K.drop(tl, "tab3", C[1] + 0.7, { rot: 8, gain: 0.5 });
+  // 1 · Compatibilidad
+  K.out(tl, "rot", C[2] - 0.2, { dur: 0.3 });
+  K.cam(tl, C[2] - 0.1, { x: 960, y: 1600, z: 0.98 }, 1.5);
+  K.drop(tl, "h1", C[2] + 0.5, { rot: -4 });
+  K.slam(tl, "w1", C[3] + 2.0, { gain: 0.6 });
+  K.slam(tl, "w2", C[4] + 0.2, { gain: 0.6 });
+  K.slam(tl, "w3", C[5] + 0.2, { gain: 0.6 });
+  K.slam(tl, "w4", C[5] + 1.5, { gain: 0.6 });
+  K.drop(tl, "qc1", C[6] - 0.1, { rot: -3 });
+  K.mark(tl, "qm1", C[7] + 2.0, { dur: 0.7 });
+  K.fade(tl, "qen1", C[8]);
+  K.fade(tl, "qat1", C[8] + 0.6);
+  K.drop(tl, "reu", C[9] - 0.1, { rot: 6 });
+  K.type(tl, "r1", C[9] + 1.0, { cps: 16 });
+  K.type(tl, "r2", C[9] + 2.4, { cps: 16 });
+  // 2 · Rendimiento
+  K.cam(tl, C[10] - 0.5, { x: 960, y: 2660, z: 1 }, 1.4);
+  K.drop(tl, "h2", C[10] + 0.2, { rot: 4 });
+  K.drop(tl, "qc2", C[12] - 0.2, { rot: 3 });
+  K.mark(tl, "qm2", C[13] + 0.6, { dur: 0.7 });
+  K.drop(tl, "bal", C[12] + 1.4, { rot: -6 });
+  K.draw(tl, "balD", C[12] + 1.9, { dur: 0.8, stagger: 0.2 });
+  K.rise(tl, "bal1", C[12] + 2.6);
+  K.rise(tl, "bal2", C[13] + 0.2);
+  K.fade(tl, "qen2", C[13] + 1.4);
+  K.fade(tl, "qat2", C[13] + 1.9);
+  // 3 · Abstracción: pila en C
+  K.cam(tl, C[14] - 0.5, { x: 960, y: 3640, z: 1 }, 1.5);
+  K.drop(tl, "h3", C[14] + 0.3, { rot: -4 });
+  K.drop(tl, "pc", C[16] - 0.3, { rot: -3 });
+  K.mark(tl, "cm1", C[17]);
+  K.mark(tl, "cm2", C[17] + 1.2);
+  K.rise(tl, "vista", C[17] + 0.4);
+  K.type(tl, "rompe", C[17] + 1.6, { cps: 20 });
+  // pila en C++
+  K.cam(tl, C[18] - 0.4, { x: 2860, y: 3760, z: 0.96 }, 1.5);
+  K.drop(tl, "pp", C[18] - 0.2, { rot: 3 });
+  K.mark(tl, "pm1", C[19]);
+  K.rise(tl, "prot", C[19] + 0.4);
+  K.drop(tl, "err", C[20], { rot: -3 });
+  K.type(tl, "errT", C[20] + 0.6, { cps: 30 });
+  K.slam(tl, "det", C[21] + 0.1);
+  // Vista de conjunto
+  K.cam(tl, C[22] - 0.6, { x: 1960, y: 3900, z: 0.5 }, 1.6);
+  K.rise(tl, "mis", C[22] + 0.2);
+  K.rise(tl, "mej", C[23]);
+
+          K.grain(tl, D);
+          window.__timelines["s6"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

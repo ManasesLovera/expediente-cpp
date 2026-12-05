@@ -1,0 +1,1 @@
+Aquí el vector recibe cuarenta y dos, siete y diecinueve, sort los ordena, y un iterador los recorre: siete, diecinueve, cuarenta y dos. Funciona, pero fíjate en el tipo del iterador. Es largo. Recuérdalo: volverá.

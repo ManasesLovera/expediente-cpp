@@ -1,0 +1,122 @@
+<style>
+  #s2-cmd .log { font-size: 27px; line-height: 35px; }
+  #s2-out .res { font-size: 46px; }
+  [data-composition-id="s2"] .etapa { padding: 26px 34px 22px; width: 470px; height: 300px; }
+  [data-composition-id="s2"] .etapa .anton { font-size: 72px; }
+  [data-composition-id="s2"] .etapa .mono { font-size: 27px; line-height: 1.3; margin-top: 12px; }
+  #s2-err .log { font-size: 27px; line-height: 35px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:16000px"></div>
+  <div class="o" style="left:2900px;top:820px;width:440px;height:440px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.65"></div>
+  <div class="o" style="left:5600px;top:-160px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:8deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. main -->
+  <div class="o paper shadow anton" id="s2-main" style="left:120px;top:90px;padding:18px 40px 10px;font-size:150px;rotate:-2deg">main<span class="red">()</span></div>
+  <div class="o mono b paper-c" id="s2-ent" style="left:150px;top:330px;width:600px;font-size:38px;line-height:1.3">punto de entrada de todo programa</div>
+  <div class="o card shadow" id="s2-ret" style="left:130px;top:520px;width:640px;height:330px;rotate:1.5deg">
+    <div class="head">Sin return al final</div>
+    <div class="line mono" style="font-size:36px">equivale a</div>
+    <div class="anton blue" style="font-size:110px;margin-top:8px">return 0;</div>
+  </div>
+  <div class="o sheet shadow" id="s2-hola" style="left:880px;top:110px;width:930px;height:420px;rotate:1deg">
+    <div class="mono meta">02_hola.cpp</div>
+    <div class="code" data-src="02_hola.cpp" data-mark="1:s2-m1:blue,4:s2-m4,5:s2-m5:blue"></div>
+  </div>
+  <div class="o slip shadow" id="s2-cmd" style="left:870px;top:600px;width:960px;height:150px;rotate:-1deg">
+    <div class="lab" style="color:#1F4E79">Así compilamos cada ejemplo</div>
+    <div class="log" data-log="02_hola.log" data-lines="1-1"></div>
+  </div>
+  <div class="o slip out shadow" id="s2-out" style="left:1120px;top:790px;width:600px;height:180px;rotate:2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="02_hola.log" data-lines="4-4"></div>
+  </div>
+  <div class="stamp blue" id="s2-c98" style="left:1540px;top:520px;rotate:8deg;font-size:56px">-std=c++98</div>
+
+  <!-- B. De texto a ejecutable -->
+  <div class="o paper shadow anton" id="s2-tt" style="left:2120px;top:90px;padding:16px 36px 8px;font-size:92px;rotate:-1deg">Del texto al ejecutable</div>
+  <div class="o paper claro shadow etapa" id="s2-e1" style="left:2120px;top:330px;rotate:-2deg">
+    <div class="mono meta red">1 · Preprocesador</div>
+    <div class="anton ink">#include</div>
+    <div class="mono">pega el contenido de otros archivos</div>
+  </div>
+  <div class="o paper claro shadow etapa" id="s2-e2" style="left:2730px;top:330px;rotate:1.5deg">
+    <div class="mono meta red">2 · Compilador</div>
+    <div class="anton ink">.cpp → .o</div>
+    <div class="mono">cada archivo por separado, a código objeto</div>
+  </div>
+  <div class="o paper claro shadow etapa" id="s2-e3" style="left:3340px;top:330px;rotate:-1deg">
+    <div class="mono meta red">3 · Enlazador</div>
+    <div class="anton ink">.o + .o → exe</div>
+    <div class="mono">une las piezas en un ejecutable</div>
+  </div>
+  <svg class="draw" id="s2-arr" style="left:2580px;top:440px" width="1200" height="80" viewBox="0 0 1200 80">
+    <path d="M10 40 H130 M108 20 L134 40 L108 60" stroke="#E0A526" stroke-width="9"/>
+    <path d="M620 40 H740 M718 20 L744 40 L718 60" stroke="#E0A526" stroke-width="9"/>
+  </svg>
+  <div class="o big" id="s2-sep" style="left:2140px;top:740px;font-size:120px">compilar ≠ enlazar</div>
+
+  <!-- C. Error de enlace -->
+  <div class="o sheet shadow" id="s2-enl" style="left:4100px;top:90px;width:900px;height:340px;rotate:-1.5deg">
+    <div class="mono meta">03_enlace.cpp</div>
+    <div class="code" data-src="03_enlace.cpp" data-mark="1:s2-d1:red,4:s2-d4:blue"></div>
+  </div>
+  <div class="o card shadow" id="s2-prom" style="left:5080px;top:110px;width:760px;height:280px;rotate:2deg">
+    <div class="head">Compilador</div>
+    <div class="line mono" style="font-size:36px">confía en la promesa:</div>
+    <div class="anton blue" style="font-size:84px">sin errores</div>
+  </div>
+  <div class="o slip shadow" id="s2-err" style="left:4100px;top:500px;width:1720px;height:230px;rotate:.8deg">
+    <div class="lab">Enlazador · ld</div>
+    <div class="log" data-log="03_enlace.log" data-lines="2-4" id="s2-errT"></div>
+  </div>
+  <div class="ul" id="s2-errM" style="left:4150px;top:630px;width:980px;height:7px;rotate:.8deg"></div>
+  <div class="o paper shadow" id="s2-falta" style="left:4560px;top:790px;padding:22px 44px 12px;rotate:-2deg"><span class="anton red" style="font-size:110px">Falta una definición</span></div>
+  <div class="stamp" id="s2-nosint" style="left:5480px;top:740px;rotate:9deg;font-size:52px">No es sintaxis</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1800px;top:900px;width:520px;height:420px;rotate:-10deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="tl" id="s2-fg1"></div></div>
+  <div class="tape" style="left:3900px;top:-40px;width:260px;rotate:-24deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s2-rot">main <span class="dot">·</span> preprocesador → compilador → enlazador</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "main", C[0] - 0.2, { rot: -6 });
+  K.type(tl, "ent", C[0] + 1.4, { cps: 22 });
+  K.drop(tl, "ret", C[1], { rot: 5 });
+  K.drop(tl, "hola", C[4] - 0.1, { rot: 4 });
+  K.mark(tl, "m1", C[5]);
+  K.mark(tl, "m4", C[6]);
+  K.mark(tl, "m5", C[8]);
+  K.slide(tl, "cmd", C[9] - 0.1, { from: "bottom", dist: 600, rot: -3 });
+  K.slam(tl, "c98", C[10] + 0.1);
+  K.drop(tl, "out", C[12] - 0.2, { rot: 5 });
+  // Del texto al ejecutable
+  K.out(tl, "rot", C[13] - 0.6, { dur: 0.3 });
+  K.cam(tl, C[13] - 0.5, { x: 2960, y: 540, z: 1 }, 1.6);
+  K.drop(tl, "tt", C[13] + 0.6, { rot: -4 });
+  K.drop(tl, "e1", C[15], { rot: -6 });
+  K.draw(tl, "arr", C[19] - 0.3, { dur: 0.6, stagger: 2.4 });
+  K.drop(tl, "e2", C[19] - 0.1, { rot: 5 });
+  K.drop(tl, "e3", C[21] - 0.1, { rot: -5 });
+  K.rise(tl, "sep", C[22]);
+  // Error de enlace
+  K.cam(tl, C[23] - 0.8, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "enl", C[23] - 0.1, { rot: -5 });
+  K.mark(tl, "d1", C[23] + 1.0);
+  K.mark(tl, "d4", C[24] + 0.3);
+  K.drop(tl, "prom", C[25] - 0.1, { rot: 6 });
+  K.slide(tl, "err", C[26], { from: "bottom", dist: 700, rot: 2 });
+  K.line(tl, "errM", C[27]);
+  K.drop(tl, "falta", C[28] + 0.4, { rot: -5 });
+  K.slam(tl, "nosint", C[29] + 0.3);
+</script>

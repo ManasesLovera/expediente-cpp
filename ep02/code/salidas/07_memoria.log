@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 07_memoria.cpp -o 07_memoria
+[compilación: código 0]
+$ ./07_memoria
+42
+[ejecución: código 0]

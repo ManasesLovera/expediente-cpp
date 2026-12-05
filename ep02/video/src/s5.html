@@ -1,0 +1,128 @@
+<style>
+  #s5-cls .code { font-size: 26px; line-height: 36px; }
+  #s5-out .res, #s5-sout .res { font-size: 64px; }
+  #s5-clase .anton { font-size: 96px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:16000px"></div>
+  <div class="o" style="left:3300px;top:860px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:40deg"></div>
+  <div class="o" style="left:5000px;top:-140px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-7deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. Qué es una clase -->
+  <div class="o folder shadow" id="s5-clase" style="left:180px;top:160px;width:1100px;height:720px;rotate:-1deg">
+    <div class="tab" style="left:50px;width:420px">CLASE · FIGURA</div>
+    <div style="position:absolute;left:70px;top:70px;width:960px">
+      <div class="anton ink" id="s5-dat">datos</div>
+      <div class="anton red" id="s5-mas" style="font-size:120px;line-height:.9">+</div>
+      <div class="anton ink" id="s5-fun">funciones que los manejan</div>
+      <div class="ul" id="s5-u" style="left:0;top:330px;width:880px"></div>
+    </div>
+  </div>
+  <div class="stamp blue" id="s5-pub" style="left:400px;top:640px;rotate:-6deg;font-size:62px">public</div>
+  <div class="stamp" id="s5-priv" style="left:820px;top:650px;rotate:5deg;font-size:62px">private</div>
+  <div class="o serif-i paper-c" id="s5-nacio" style="left:1340px;top:280px;width:520px;font-size:58px;line-height:1.15">la razón por la que C++ nació</div>
+
+  <!-- B. 10_clases.cpp -->
+  <div class="o sheet shadow" id="s5-cls" style="left:2080px;top:70px;width:900px;height:930px;rotate:-.8deg">
+    <div class="mono meta">10_clases.cpp</div>
+    <div class="code" data-src="10_clases.cpp" data-mark="5:s5-dt:red,12:s5-ct"></div>
+  </div>
+  <div class="o card shadow" id="s5-ctor" style="left:3060px;top:90px;width:760px;height:250px;rotate:2deg">
+    <div class="head">Constructor</div>
+    <div class="line mono" style="font-size:34px">prepara el objeto al nacer</div>
+  </div>
+  <div class="o card shadow" id="s5-dtor" style="left:3070px;top:370px;width:760px;height:250px;rotate:-1.5deg">
+    <div class="head">Destructor · ~Figura()</div>
+    <div class="line mono" style="font-size:34px">se ejecuta solo al morir</div>
+  </div>
+  <div class="o paper shadow" id="s5-1980" style="left:3120px;top:660px;width:700px;padding:22px 34px 18px;rotate:1deg">
+    <div class="mono meta red">C with Classes</div>
+    <div class="anton ink" style="font-size:120px">1980</div>
+    <div class="mono" style="font-size:28px">entre sus primeras piezas</div>
+  </div>
+
+  <!-- C. Herencia y virtual -->
+  <div class="o paper shadow anton" id="s5-esuna" style="left:4280px;top:90px;padding:16px 36px 8px;font-size:100px;rotate:-1deg">Un cuadrado <span class="red">es una</span> figura</div>
+  <div class="o paper claro shadow" id="s5-fig" style="left:4300px;top:330px;width:420px;height:180px;padding:26px 34px;rotate:-2deg"><div class="anton blue" style="font-size:80px">Figura</div></div>
+  <div class="o paper claro shadow" id="s5-cua" style="left:4300px;top:700px;width:420px;height:180px;padding:26px 34px;rotate:1.5deg"><div class="anton ink" style="font-size:80px">Cuadrado</div></div>
+  <svg class="draw" id="s5-hl" style="left:4460px;top:510px" width="120" height="190" viewBox="0 0 120 190">
+    <path d="M60 185 V20 M30 50 L60 14 L90 50" stroke="#E0A526" stroke-width="9"/>
+  </svg>
+  <div class="o card shadow" id="s5-poli" style="left:4900px;top:330px;width:900px;height:330px;rotate:1.5deg">
+    <div class="head">Polimorfismo · virtual</div>
+    <div class="line mono" style="font-size:34px">Figura* f = new Cuadrado(3);</div>
+    <div class="line mono" style="font-size:34px">f-&gt;area() llama al del cuadrado</div>
+  </div>
+  <div class="o slip out shadow" id="s5-out" style="left:5000px;top:720px;width:320px;height:200px;rotate:-3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="10_clases.log" data-lines="4-4"></div>
+  </div>
+
+  <!-- D. Sin virtual -->
+  <div class="o sheet shadow" id="s5-sin" style="left:6280px;top:80px;width:1060px;height:600px;rotate:1deg">
+    <div class="mono meta">11_sin_virtual.cpp</div>
+    <div class="code sm" data-src="11_sin_virtual.cpp" data-mark="4:s5-s4:red,12:s5-s12:blue,13:s5-s13"></div>
+  </div>
+  <div class="o slip out shadow" id="s5-sout" style="left:7420px;top:160px;width:320px;height:200px;rotate:3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="11_sin_virtual.log" data-lines="4-4"></div>
+  </div>
+  <div class="stamp" id="s5-sinS" style="left:7380px;top:420px;rotate:-8deg;font-size:62px">Olvidó virtual</div>
+  <div class="o mono b paper-c" id="s5-tipo" style="left:6300px;top:740px;width:1000px;font-size:38px;line-height:1.3">decide el tipo de la referencia, no el objeto</div>
+  <div class="o card shadow" id="s5-regla" style="left:6330px;top:860px;width:1440px;height:200px;rotate:-1deg">
+    <div class="head">Regla · borrar a través de la base</div>
+    <div class="line mono" style="font-size:34px">el destructor de la base también es virtual</div>
+  </div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:-260px;width:520px;height:420px;rotate:14deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="bl" id="s5-fg1"></div></div>
+  <div class="tape" style="left:6000px;top:1000px;width:260px;rotate:-18deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s5-rot">Constructor <span class="dot">·</span> destructor <span class="dot">·</span> herencia <span class="dot">·</span> virtual</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "clase", C[0] - 0.3, { rot: -4 });
+  K.rise(tl, "nacio", C[0] + 1.0);
+  K.rise(tl, "dat", C[1]);
+  K.pop(tl, "mas", C[1] + 0.6);
+  K.rise(tl, "fun", C[1] + 1.1);
+  K.line(tl, "u", C[1] + 1.8);
+  K.slam(tl, "pub", C[2] + 0.6);
+  K.slam(tl, "priv", C[2] + 1.3);
+  // Constructor y destructor
+  K.out(tl, "rot", C[3] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[3] - 0.7, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "cls", C[3] - 0.2, { rot: -3 });
+  K.drop(tl, "ctor", C[3] + 0.8, { rot: 5 });
+  K.mark(tl, "ct", C[5]);
+  K.drop(tl, "dtor", C[6], { rot: -5 });
+  K.mark(tl, "dt", C[6] + 0.8);
+  K.drop(tl, "1980", C[8] + 0.4, { rot: 4 });
+  // Herencia y polimorfismo
+  K.cam(tl, C[10] - 0.6, { x: 5100, y: 540, z: 1 }, 1.6);
+  K.drop(tl, "fig", C[10] + 0.1, { rot: -5 });
+  K.drop(tl, "cua", C[11], { rot: 5 });
+  K.draw(tl, "hl", C[11] + 0.6, { dur: 0.7 });
+  K.drop(tl, "esuna", C[12] - 0.2, { rot: -4 });
+  K.drop(tl, "poli", C[13], { rot: 4 });
+  K.drop(tl, "out", C[15] + 1.4, { rot: -6 });
+  // Sin virtual
+  K.cam(tl, C[16] - 0.6, { x: 7040, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "sin", C[16] + 0.1, { rot: 4 });
+  K.mark(tl, "s4", C[17]);
+  K.rise(tl, "tipo", C[18]);
+  K.mark(tl, "s12", C[20]);
+  K.mark(tl, "s13", C[20] + 1.0);
+  K.drop(tl, "sout", C[21], { rot: 6 });
+  K.slam(tl, "sinS", C[21] + 1.0);
+  K.slide(tl, "regla", C[22] + 0.2, { from: "bottom", dist: 600, rot: -2 });
+</script>

@@ -1,0 +1,1 @@
+Ce más más es un lenguaje con tipos estáticos. Cada variable tiene un tipo que el compilador conoce antes de ejecutar nada: int para enteros, dábol para decimales, búl para verdadero o falso. Por eso el compilador elige la operación correcta, y por eso puede sorprenderte.

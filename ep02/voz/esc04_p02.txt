@@ -1,0 +1,1 @@
+Aquí está el corazón de C++: el control directo de la memoria. Un array es una fila de elementos del mismo tipo, uno junto a otro. Un puntero guarda una dirección: con el asterisco llegas al valor que vive ahí.

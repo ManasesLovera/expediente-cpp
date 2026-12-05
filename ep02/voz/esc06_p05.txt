@@ -1,0 +1,1 @@
+Pero la deducción es estricta. Si llamas a mayor con un tres y un dos punto cinco, el compilador deduce dos tipos distintos para T, int y double, y no elige por ti: no hay función que coincida.

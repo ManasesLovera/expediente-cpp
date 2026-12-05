@@ -1,0 +1,11 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 12_namespace.cpp -o 12_namespace
+12_namespace.cpp: In function ‘int main()’:
+12_namespace.cpp:4:5: error: ‘cout’ was not declared in this scope; did you mean ‘std::cout’?
+    4 |     cout << "hola\n";
+      |     ^~~~
+      |     std::cout
+In file included from 12_namespace.cpp:1:
+/usr/include/c++/15/iostream:65:18: note: ‘std::cout’ declared here
+   65 |   extern ostream cout;          ///< Linked to standard output
+      |                  ^~~~
+[compilación: código 1]

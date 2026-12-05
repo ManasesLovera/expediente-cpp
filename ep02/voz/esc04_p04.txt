@@ -1,0 +1,1 @@
+Para proteger lo que no debe cambiar existe const. Si declaras un límite constante e intentas reasignarlo, el compilador lo detiene: asignación de una variable de solo lectura. Es una promesa que el compilador hace cumplir.

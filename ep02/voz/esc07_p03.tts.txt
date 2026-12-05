@@ -1,0 +1,1 @@
+Su idea es separar tres cosas. Los contenedores guardan datos, como vector. Los algoritmos trabajan sobre ellos, como sórt. Y los iteradores hacen de puente: marcan el principio y el final de un rango. Por eso un mismo sórt sirve para muchos contenedores. Además de vector, la biblioteca trae líst, dék, set y máp, y decenas de algoritmos, como fáind, cópi o cáunt.

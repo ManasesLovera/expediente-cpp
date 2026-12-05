@@ -1,0 +1,1 @@
+Para compilarlo nació Cfront. Lo curioso es que Cfront estaba escrito en el propio C++, y para arrancarlo se usó un traductor de "C with Classes" a C. En agosto de 1983, C++ ya se usaba dentro de AT&T, y en octubre de 1985 salió la primera implementación comercial, junto con el libro "The C++ Programming Language".

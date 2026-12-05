@@ -1,0 +1,1 @@
+Y ahí volvió el dilema. Quería la organización de Simula, con clases y verificación estricta de tipos. Pero también quería la velocidad de BCPL, una conexión sencilla con otros lenguajes y facilidad para llevar el programa a otras máquinas.

@@ -1,0 +1,156 @@
+<style>
+  #s3-ficha .line { font-size: 33px; }
+  #s3-ficha .lbl { font-weight: 700; color: #1F4E79; }
+  [data-composition-id="s3"] .col-h { font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: .12em; }
+  [data-composition-id="s3"] .item { font-size: 36px; line-height: 1.3; padding-left: 70px; position: relative; }
+  [data-composition-id="s3"] .item svg { position: absolute; left: 0; top: 2px; }
+  #s3-gcbar { width: 760px; height: 70px; border: 5px solid #1B1A17; position: relative; }
+  #s3-gcfill { position: absolute; left: 0; top: 0; bottom: 0; width: 82%; background: #C8372D; transform-origin: 0 50%; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk"></div>
+  <div class="o" style="left:-200px;top:1100px;width:480px;height:480px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.7"></div>
+  <div class="o shadow-lo" style="left:1700px;top:1300px;width:640px;height:880px;rotate:-9deg"><div class="paper p3" style="position:absolute;inset:0" data-torn="lt" id="s3-bg1"></div></div>
+  <div class="o" style="left:2200px;top:2000px;width:600px;height:24px;background:#E0A526;border-radius:3px;rotate:-20deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- Estación 1: ficha -->
+  <div class="o card shadow" id="s3-ficha" style="left:110px;top:110px;width:1130px;height:860px;rotate:-1deg">
+    <div class="head typed" id="s3-head">Ficha: Stroustrup, Bjarne</div>
+    <div class="line typed" id="s3-f1"><span class="lbl">NACIMIENTO:</span> Aarhus, Dinamarca</div>
+    <div class="line typed" id="s3-f2"><span class="lbl">AÑO:</span> 1950</div>
+    <div class="line typed" id="s3-f3"><span class="lbl">ESTUDIOS:</span> matemáticas y ciencias de la computación, Universidad de Aarhus</div>
+    <div class="line typed" id="s3-f4"><span class="lbl">DOCTORADO:</span> Ciencias de la Computación, Universidad de Cambridge, 1979</div>
+    <div class="line typed" id="s3-f5"><span class="lbl">PAÍS:</span> Inglaterra</div>
+  </div>
+  <div class="stamp" id="s3-phd" style="left:760px;top:760px;rotate:-10deg;font-size:80px">Ph.D. 1979</div>
+  <div class="o photo shadow" id="s3-bs" style="left:1290px;top:110px;width:520px;rotate:3deg">
+    <img src="../assets/img/stroustrup.jpg" alt="Bjarne Stroustrup" />
+    <div class="cap">Bjarne Stroustrup</div>
+  </div>
+  <div class="o credit" data-layout-ignore id="s3-bscred" style="left:1300px;top:560px;width:520px">Foto: Julia Kryuchkova · CC BY-SA 2.5</div>
+  <div class="tape" id="s3-t1" style="left:1450px;top:92px;width:200px;rotate:5deg"></div>
+  <div class="o photo shadow" id="s3-aar" style="left:1300px;top:640px;width:420px;rotate:-4deg">
+    <img src="../assets/img/aarhus.jpg" alt="Universidad de Aarhus" />
+    <div class="cap" style="font-size:22px">Universidad de Aarhus</div>
+  </div>
+  <div class="o photo shadow" id="s3-cam" style="left:1735px;top:660px;width:420px;rotate:3deg">
+    <img src="../assets/img/cambridge.jpg" alt="Cambridge, Inglaterra" />
+    <div class="cap" style="font-size:22px">Cambridge, Inglaterra</div>
+  </div>
+  <div class="o credit" data-layout-ignore id="s3-aarcred" style="left:1300px;top:975px;width:440px">Aarhus: Ciara Ní Riain · CC BY 4.0</div>
+  <div class="o credit" data-layout-ignore id="s3-camcred" style="left:1735px;top:960px;width:440px">Cambridge: Dmitry Tonkonog · CC BY-SA 3.0</div>
+
+  <!-- Estación 2: notas del doctorado -->
+  <div class="o shadow" id="s3-notas" style="left:110px;top:1170px;width:1700px;height:920px;rotate:.6deg">
+    <div class="paper p2 pad" style="position:absolute;inset:0" data-torn="lrb" id="s3-notasP">
+      <div class="anton ink" style="font-size:96px">Notas del doctorado</div>
+      <div class="mono typed" id="s3-sim" style="font-size:36px;margin-top:14px">Simulador de sistemas distribuidos · escrito en Simula</div>
+      <div style="display:flex;gap:80px;margin-top:46px">
+        <div style="width:700px">
+          <div class="col-h blue" id="s3-favor">EL LENGUAJE</div>
+          <div class="item" id="s3-i1" style="margin-top:22px"><svg class="draw" id="s3-ck1" width="50" height="44" viewBox="0 0 50 44"><path d="M4 24 L18 38 L46 6" stroke="#1F4E79" stroke-width="7"/></svg>código bien organizado</div>
+          <div class="item" id="s3-i2" style="margin-top:18px"><svg class="draw" id="s3-ck2" width="50" height="44" viewBox="0 0 50 44"><path d="M4 24 L18 38 L46 6" stroke="#1F4E79" stroke-width="7"/></svg>el compilador detectaba errores de tipo</div>
+        </div>
+        <div style="width:760px">
+          <div class="col-h red" id="s3-contra">LA IMPLEMENTACIÓN</div>
+          <div class="item" id="s3-i3" style="margin-top:22px"><svg class="draw" id="s3-x1" width="44" height="44" viewBox="0 0 44 44"><path d="M6 6 L38 38 M38 6 L6 38" stroke="#C8372D" stroke-width="7"/></svg>tiempos de enlace: malos</div>
+          <div class="mono" id="s3-gclbl" style="font-size:30px;margin-top:30px">tiempo de ejecución</div>
+          <div id="s3-gcbar" style="margin-top:10px"><div id="s3-gcfill"></div></div>
+          <div class="mono b red" id="s3-gcT" style="font-size:34px;margin-top:12px">más del 80 % · recolector de basura</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="stamp" id="s3-pero" style="left:1340px;top:1150px;rotate:7deg;font-size:72px">Pero…</div>
+
+  <!-- Estación 3: reescritura en BCPL -->
+  <div class="o shadow" id="s3-bcpl" style="left:150px;top:2290px;width:1620px;height:900px;rotate:-.8deg">
+    <div class="paper p3 pad" style="position:absolute;inset:0" data-torn="tl" id="s3-bcplP">
+      <div class="mono meta typed" id="s3-para">Para terminar su trabajo</div>
+      <div class="anton ink" id="s3-bcplT" style="font-size:150px">Reescrito en <span class="red">BCPL</span></div>
+      <div class="item" id="s3-i4" style="margin-top:30px"><svg class="draw" id="s3-ck3" width="50" height="44" viewBox="0 0 50 44"><path d="M4 24 L18 38 L46 6" stroke="#1F4E79" stroke-width="7"/></svg>el programa corrió lo bastante rápido</div>
+      <div class="item" id="s3-i5" style="margin-top:18px"><svg class="draw" id="s3-x2" width="44" height="44" viewBox="0 0 44 44"><path d="M6 6 L38 38 M38 6 L6 38" stroke="#C8372D" stroke-width="7"/></svg>escribirlo y depurarlo fue…</div>
+      <div class="serif-i red" id="s3-horr" style="font-size:150px;margin-top:6px;margin-left:220px">«horrible»</div>
+      <div class="mono" id="s3-horrS" style="font-size:26px;margin-left:230px">— en palabras de Stroustrup (HOPL-II)</div>
+    </div>
+  </div>
+
+  <!-- Estación 4: Bell Labs -->
+  <div class="o photo shadow" id="s3-bell" style="left:2080px;top:2330px;width:600px;rotate:2deg">
+    <img src="../assets/img/bell_labs.jpg" alt="Bell Telephone Laboratories, Murray Hill" />
+    <div class="cap" style="font-size:22px">Bell Telephone Laboratories, Murray Hill</div>
+  </div>
+  <div class="o credit" data-layout-ignore id="s3-bellcred" style="left:2090px;top:2830px;width:600px">Gottscho-Schleisner Collection, Library of Congress · dominio público</div>
+  <div class="o card shadow" id="s3-tras" style="left:2760px;top:2330px;width:960px;height:520px;rotate:-1.5deg">
+    <div class="head typed" id="s3-trasH">Traslado · 1979</div>
+    <div class="line typed" id="s3-tr1" style="font-size:36px">→ Nueva Jersey</div>
+    <div class="line typed" id="s3-tr2" style="font-size:36px">Laboratorios Bell:</div>
+    <div class="line typed" id="s3-tr3" style="font-size:36px">Centro de Investigación en</div>
+    <div class="line typed" id="s3-tr4" style="font-size:36px">Ciencias de la Computación</div>
+  </div>
+  <div class="stamp" id="s3-1979" style="left:3380px;top:2770px;rotate:-8deg;font-size:96px">1979</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:-160px;top:2000px;width:520px;height:400px;rotate:14deg;filter:blur(3px)"><div class="paper p2" style="position:absolute;inset:0" data-torn="r" id="s3-fg1"></div></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s3-rot">Ficha: Stroustrup, Bjarne <span class="dot">·</span> Aarhus 1950 <span class="dot">·</span> Cambridge, Ph.D. 1979</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 560, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 2.4, { sfx: false });
+  K.type(tl, "head", 0.25, { cps: 22 });
+  K.rise(tl, "rot", 0.6);
+  K.drop(tl, "bs", C[0], { rot: 8 });
+  K.tape(tl, "t1", C[0] + 0.5);
+  K.fade(tl, "bscred", C[0] + 0.8);
+  K.type(tl, "f1", C[0] + 0.3, { cps: 18 });
+  K.type(tl, "f2", C[2] - 0.2, { cps: 14 });
+  K.cam(tl, C[3] - 0.2, { x: 1110, y: 560, z: 0.9 }, 1.4, { sfx: false });
+  K.type(tl, "f3", C[3] + 0.4, { cps: 19 });
+  K.drop(tl, "aar", C[3] + 3.3, { rot: -9 });
+  K.fade(tl, "aarcred", C[3] + 3.7);
+  K.type(tl, "f4", C[4] + 0.6, { cps: 19 });
+  K.drop(tl, "cam", C[4] + 3.6, { rot: 9 });
+  K.fade(tl, "camcred", C[4] + 4.0);
+  K.slam(tl, "phd", C[4] + 5.6);
+  K.type(tl, "f5", C[5], { cps: 16 });
+  // Notas del doctorado
+  K.out(tl, "rot", C[6] - 0.9, { dur: 0.3 });
+  K.cam(tl, C[6] - 0.8, { x: 960, y: 1630, z: 1 }, 1.5);
+  K.type(tl, "sim", C[6] + 0.6, { cps: 18 });
+  K.rise(tl, "favor", C[7]);
+  K.rise(tl, "i1", C[8]); K.draw(tl, "ck1", C[8] + 0.3);
+  K.rise(tl, "i2", C[8] + 2.4); K.draw(tl, "ck2", C[8] + 2.7);
+  K.slam(tl, "pero", C[9] + 0.2);
+  K.rise(tl, "contra", C[9] + 1.4);
+  K.rise(tl, "i3", C[10]); K.draw(tl, "x1", C[10] + 0.3);
+  K.rise(tl, "gclbl", C[11]);
+  K.rise(tl, "gcbar", C[11] + 0.4);
+  K.line(tl, "gcfill", C[11] + 1.4, { dur: 2.2 });
+  K.rise(tl, "gcT", C[11] + 3.2);
+  // Reescritura en BCPL
+  K.cam(tl, C[12] - 0.6, { x: 960, y: 2740, z: 1 }, 1.5);
+  K.type(tl, "para", C[12] + 0.3, { cps: 22 });
+  K.rise(tl, "bcplT", C[13]);
+  K.rise(tl, "i4", C[14]); K.draw(tl, "ck3", C[14] + 0.3);
+  K.rise(tl, "i5", C[15]); K.draw(tl, "x2", C[15] + 0.3);
+  K.rise(tl, "horrS", C[16]);
+  K.pop(tl, "horr", C[17] - 0.05, { from: 1.25, dur: 0.7 });
+  // Bell Labs, 1979
+  K.cam(tl, C[18] - 0.5, { x: 2900, y: 2700, z: 1 }, 1.6);
+  K.drop(tl, "bell", C[18] + 0.4, { rot: -6 });
+  K.fade(tl, "bellcred", C[18] + 0.9);
+  K.drop(tl, "tras", C[19] - 0.2, { rot: 5 });
+  K.type(tl, "trasH", C[19] + 0.3, { cps: 20 });
+  K.type(tl, "tr1", C[20] + 1.0, { cps: 18 });
+  K.type(tl, "tr2", C[20] + 2.6, { cps: 20 });
+  K.type(tl, "tr3", C[20] + 3.8, { cps: 22 });
+  K.type(tl, "tr4", C[20] + 5.1, { cps: 22 });
+  K.slam(tl, "1979", C[20] + 6.4);
+</script>

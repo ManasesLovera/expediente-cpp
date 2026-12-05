@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /><title>Transiciones</title></head>
+  <body>
+    <template>
+      <style>
+      @font-face { font-family: "Anton"; src: url("../assets/fonts/Anton-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      
+      #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+      .scene { position: absolute; inset: 0; }
+      .trans { position: absolute; inset: 0; pointer-events: none; }
+      .ov { position: absolute; }
+      .shadow { filter: drop-shadow(0 30px 40px rgba(12, 11, 10, 0.6)); }
+      .ov-hoja { left: 0; top: -210px; width: 2600px; height: 1500px; background: url("../assets/tex/papel_2.jpg") center / cover; }
+      .ov-cafe { position: absolute; right: 520px; top: 380px; width: 520px; height: 520px; background: url("../assets/tex/cafe.png") center / contain no-repeat; }
+      .ov-recorte { left: 0; top: -340px; width: 2640px; height: 1760px; }
+      .ov-recorte-in { position: absolute; inset: 0; background: url("../assets/tex/papel_1.jpg") center / cover; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+      .ov-label { font-family: "Anton", sans-serif; font-size: 230px; color: #1B1A17; text-transform: uppercase; line-height: 1; rotate: 11deg; }
+      .ov-rule { width: 900px; height: 14px; background: #C8372D; margin-top: 24px; rotate: 11deg; border-radius: 7px; }
+      .ov-sello { left: -190px; top: 0; width: 2300px; height: 1500px; background: url("../assets/tex/papel_3.jpg") center / cover; }
+      .ov-stamp { position: absolute; left: 50%; top: 600px; translate: -50% -50%; rotate: -7deg; color: #C8372D; border: 12px solid currentColor;
+        border-radius: 14px; padding: 18px 54px 26px; font-family: "Anton", sans-serif; font-size: 150px; line-height: 1; letter-spacing: 0.04em; white-space: nowrap;
+        text-transform: uppercase; -webkit-mask-image: url("../assets/tex/tinta.png"); mask-image: url("../assets/tex/tinta.png"); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+      .ov-persp { perspective: 2600px; }
+      .ov-carpeta { left: -60px; top: -40px; width: 2040px; height: 1180px; background: url("../assets/tex/manila.jpg") center / cover; transform-origin: 0% 50%;
+        border-radius: 10px; box-shadow: 0 30px 60px rgba(12, 11, 10, 0.6); }
+      .ov-tab { position: absolute; left: 1220px; top: 120px; padding: 14px 34px; background: #EDE3CF; color: #1B1A17;
+        font-family: "Courier Prime", monospace; font-weight: 700; font-size: 34px; letter-spacing: 0.12em; text-transform: uppercase; }
+      .ov-carpeta-label { position: absolute; left: 180px; bottom: 200px; font-family: "Anton", sans-serif; font-size: 170px; color: #1B1A17; text-transform: uppercase; }
+      </style>
+      <div id="root" data-composition-id="trans" data-width="1920" data-height="1080" data-duration="404.6667">
+      <div id="tr1" class="trans"><div id="tr1-o" class="ov ov-recorte shadow"><div class="ov-recorte-in" data-torn="lr" data-amp="26"><div class="ov-label anton">Antes de C++</div><div class="ov-rule"></div></div></div></div>
+      <div id="tr2" class="trans"><div id="tr2-o" class="ov ov-hoja shadow"><div class="ov-cafe"></div></div></div>
+      <div id="tr3" class="trans"><div id="tr3-o" class="ov ov-sello shadow"><div id="tr3-s" class="stamp ov-stamp">Bell Labs · 1979</div></div></div>
+      <div id="tr4" class="trans ov-persp"><div id="tr4-o" class="ov ov-carpeta"><div class="ov-tab mono">EXPEDIENTE · C with Classes</div><div class="ov-carpeta-label anton">C with Classes</div></div></div>
+      <div id="tr5" class="trans"><div id="tr5-o" class="ov ov-hoja shadow"><div class="ov-cafe"></div></div></div>
+      <div id="tr6" class="trans"><div id="tr6-o" class="ov ov-recorte shadow"><div class="ov-recorte-in" data-torn="lr" data-amp="26"><div class="ov-label anton">Hoy</div><div class="ov-rule"></div></div></div></div>
+      <div id="tr7" class="trans"><div id="tr7-o" class="ov ov-sello shadow"><div id="tr7-s" class="stamp ov-stamp">Conclusión</div></div></div>
+      </div>
+      <script>
+        (function () {
+          var root = document.querySelector('[data-composition-id="trans"]');
+          root.querySelectorAll("[data-torn]").forEach(function (el, i) {
+            var w = el.offsetWidth || 2640, h = el.offsetHeight || 1760, amp = 26, pts = [], s = 1979 + i * 7;
+            function r() { s = (s * 16807) % 2147483647; return s / 2147483647; }
+            for (var k = 0; k <= 60; k++) pts.push([r() * amp, k / 60 * h]);
+            for (var k = 60; k >= 0; k--) pts.push([w - r() * amp, k / 60 * h]);
+            el.style.clipPath = "polygon(" + pts.map(function (p) { return p[0].toFixed(1) + "px " + p[1].toFixed(1) + "px"; }).join(",") + ")";
+          });
+          gsap.set(root.querySelectorAll(".ov"), { x: 3000 });
+          const tl = gsap.timeline({ paused: true });
+          tl.fromTo("#tr1-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 21.9933);
+      tl.to("#tr1-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 22.813299999999998);
+      tl.fromTo("#tr2-o", { x: 2400, rotation: 9 }, { x: -340, rotation: 2, duration: 0.7, ease: "expo.out" }, 71.48);
+      tl.to("#tr2-o", { x: -2950, rotation: -7, duration: 0.45, ease: "power3.in" }, 72.26);
+      tl.fromTo("#tr3-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 143.68);
+      tl.fromTo("#tr3-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 144.22);
+      tl.to("#tr3-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 145.20000000000002);
+      tl.fromTo("#tr4-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 178.57000000000002);
+      tl.fromTo("#tr4-o", { x: 0, rotationY: -96 }, { x: 0, rotationY: 0, duration: 0.7, ease: "expo.out" }, 178.58);
+      tl.to("#tr4-o", { opacity: 0, duration: 0.01 }, 180.31);
+      tl.to("#tr4-o", { rotationY: -96, duration: 0.45, ease: "power3.in" }, 179.85000000000002);
+      tl.fromTo("#tr5-o", { x: 2400, rotation: 9 }, { x: -340, rotation: 2, duration: 0.7, ease: "expo.out" }, 265.21329999999995);
+      tl.to("#tr5-o", { x: -2950, rotation: -7, duration: 0.45, ease: "power3.in" }, 265.9933);
+      tl.fromTo("#tr6-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 323.36);
+      tl.to("#tr6-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 324.18);
+      tl.fromTo("#tr7-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 367.51329999999996);
+      tl.fromTo("#tr7-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 368.0533);
+      tl.to("#tr7-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 369.0333);
+          window.__timelines["trans"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

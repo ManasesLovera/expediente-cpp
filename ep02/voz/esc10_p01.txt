@@ -1,0 +1,1 @@
+Para cerrar, revisemos lo que todavía dolía. Vamos a ver qué problemas dejó abiertos C++98, y por qué prepararon el terreno para C++11.

@@ -1,0 +1,1 @@
+Todo programa de C++ empieza en una función llamada main. Si main llega al final sin un return, es como si devolviera cero: todo salió bien.

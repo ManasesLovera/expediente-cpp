@@ -1,0 +1,1 @@
+Su idea es separar tres cosas. Los contenedores guardan datos, como vector. Los algoritmos trabajan sobre ellos, como sort. Y los iteradores hacen de puente: marcan el principio y el final de un rango. Por eso un mismo sort sirve para muchos contenedores. Además de vector, la biblioteca trae list, deque, set y map, y decenas de algoritmos, como find, copy o count.

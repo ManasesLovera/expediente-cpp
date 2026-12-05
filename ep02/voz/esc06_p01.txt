@@ -1,0 +1,1 @@
+Siguiente tema: tres herramientas para programas grandes. Vamos a ver los namespaces, las excepciones y los templates, y qué problema resuelve cada uno.

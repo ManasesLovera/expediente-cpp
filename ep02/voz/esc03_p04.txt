@@ -1,0 +1,1 @@
+Las funciones agrupan trabajo con un nombre. Y C++ permite algo que C no permitía: la sobrecarga. Dos funciones pueden llamarse igual si reciben parámetros distintos. Área con un radio calcula un círculo; área con base y altura, un rectángulo. El compilador elige según los argumentos.

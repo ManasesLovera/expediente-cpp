@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 02_hola.cpp -o 02_hola
+[compilación: código 0]
+$ ./02_hola
+Hola, expediente
+[ejecución: código 0]

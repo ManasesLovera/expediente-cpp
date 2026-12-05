@@ -1,0 +1,1 @@
+Cinco años después llegó C++03. No fue una versión con grandes novedades, sino una corrección técnica: arregló noventa y dos defectos del núcleo y ciento veinticinco de la biblioteca. Su aporte más visible fue definir la inicialización por valor. Para quien programaba, C++98 y C++03 eran prácticamente el mismo lenguaje.

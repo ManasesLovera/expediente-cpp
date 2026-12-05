@@ -1,0 +1,1 @@
+Todo programa de ce más más empieza en una función llamada méin. Si méin llega al final sin un ritérn, es como si devolviera cero: todo salió bien.

@@ -1,0 +1,1 @@
+Y tercero, las abstracciones. Mira esta pila en C. Los datos están a la vista y cualquiera puede romperlos. Ahora mira la misma pila en C++. La clase protege sus datos, y si alguien intenta tocarlos desde afuera, el compilador lo detiene. Mismo rendimiento, mejor organización.

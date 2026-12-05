@@ -1,0 +1,1 @@
+Y ahí volvió el dilema. Quería la organización de Símula, con clases y verificación estricta de tipos. Pero también quería la velocidad de be ce pe ele, una conexión sencilla con otros lenguajes y facilidad para llevar el programa a otras máquinas.

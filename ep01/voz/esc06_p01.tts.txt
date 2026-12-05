@@ -1,0 +1,1 @@
+¿Por qué funcionó? Primero, por la compatibilidad con ce. Stróvstrup eligió ce por su flexibilidad, su eficiencia, su disponibilidad y su portabilidad. Para él, ser compatible con ce fue una decisión clave de diseño, no un truco de marketing. Los programadores podían reutilizar su código y sus herramientas.

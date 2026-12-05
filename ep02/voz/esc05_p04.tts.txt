@@ -1,0 +1,1 @@
+Con la herencia, una clase derivada reutiliza y especializa a otra. Un cuadrado es una figura. Y con las funciones virtuales llega el polimorfismo: a través de un puntero a figura, el programa llama al área del cuadrado real y obtiene nueve.

@@ -1,0 +1,5 @@
+$ g++ -std=c++98 -Wall -Wextra -pedantic 10_clases.cpp -o 10_clases
+[compilación: código 0]
+$ ./10_clases
+9
+[ejecución: código 0]
