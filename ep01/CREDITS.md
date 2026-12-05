@@ -40,3 +40,14 @@ Metadatos completos en `../assets/img/_commons.json`.
 - Efectos de sonido (papel, hoja, sello, máquina de escribir, cinta, whoosh, carpeta): `ep01/tools/sfx.py`.
 - Voz: ZONOS3-Mini (instalación local), voz por defecto "Ximena" (`Ximena_es_F_1`), semilla 1979.
 - Animación y composición: HyperFrames 0.10.15 + GSAP 3.15.0 (copia local incluida en el paquete de HyperFrames).
+
+## Voz de la narración
+
+| Campo | Valor |
+| --- | --- |
+| Voz | Ximena (`Ximena_es_F_1 · default_43e790fc116fd62a`), voz por defecto del modelo |
+| Modelo | ZONOS3-Mini, backbone `backbone-ptq.gguf` (cuantizado) + `zac-keep2.gguf` + `spk-encoder.gguf` |
+| Proveedor | Zyphra (<https://huggingface.co/Zyphra/ZONOS3-Mini>), licencia MIT |
+| Ejecución | Local, solo CPU: servidor C++/ggml `zonos3-server` en `~/AI/ZONOS3-Mini/servers/ggml` (commit `a50e141`, 2026-11-17), puerto 1919 |
+| Parámetros | `language: "es"`, `seed: 1979`, un WAV por párrafo (`tools/narrar.py`) |
+| Servicios en la nube | Ninguno |

@@ -39,3 +39,14 @@ nuevas: los archivos de `video/assets/img/` son copias byte a byte de los del ep
 - Voz: ZONOS3-Mini (instalación local), voz por defecto **"Rodrigo"** (`Rodrigo_es_M_1`), semilla 1979.
 - Código y salidas del compilador: `code/` (GCC 15.2.0).
 - GSAP (`video/assets/js/gsap.min.js`), copia local del ep02.
+
+## Voz de la narración
+
+| Campo | Valor |
+| --- | --- |
+| Voz | Rodrigo (`Rodrigo_es_M_1 · default_87250baa043e5bba`), voz por defecto del modelo |
+| Modelo | ZONOS3-Mini, backbone `backbone-ptq.gguf` (cuantizado) + `zac-keep2.gguf` + `spk-encoder.gguf` |
+| Proveedor | Zyphra (<https://huggingface.co/Zyphra/ZONOS3-Mini>), licencia MIT |
+| Ejecución | Local, solo CPU: servidor C++/ggml `zonos3-server` en `~/AI/ZONOS3-Mini/servers/ggml` (commit `a50e141`, 2026-11-17), puerto 1919 |
+| Parámetros | `language: "es"`, `seed: 1979`, un WAV por párrafo (`tools/narrar.py`) |
+| Servicios en la nube | Ninguno |
