@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 09_namespace.cpp -o 09_namespace
+[compilación: código 0]
+$ ./09_namespace
+0.16
+[ejecución: código 0]

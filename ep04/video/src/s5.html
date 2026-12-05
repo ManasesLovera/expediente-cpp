@@ -1,0 +1,136 @@
+<style>
+  #s5-out .res, #s5-sout .res { font-size: 40px; line-height: 50px; }
+  #s5-vout .res { font-size: 30px; line-height: 40px; white-space: pre-wrap; }
+  #s5-txt { font-size: 40px; padding: 18px 28px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:16000px"></div>
+  <div class="o" style="left:3900px;top:880px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:30deg"></div>
+  <div class="o" style="left:6100px;top:-170px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:5deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. optional -->
+  <div class="o sheet shadow" id="s5-ocode" style="left:50px;top:40px;width:1310px;height:790px;rotate:-.8deg">
+    <div class="mono meta">12_optional.cpp · C++17</div>
+    <div class="code sm" data-src="12_optional.cpp" data-mark="5:s5-o5:blue,9:s5-o9:blue,16:s5-o16"></div>
+  </div>
+  <div class="chip mono shadow" id="s5-m1" style="left:1440px;top:80px;rotate:-6deg;font-size:56px">return -1;</div>
+  <div class="chip mono shadow" id="s5-z" style="left:1480px;top:210px;rotate:4deg;font-size:56px">return 0;</div>
+  <div class="stamp" id="s5-truco" style="left:1450px;top:330px;rotate:-8deg;font-size:56px">Trucos</div>
+  <div class="o note" id="s5-nada" style="left:1430px;top:470px;width:460px"><span class="mustard">nullopt</span> = nada</div>
+  <div class="o slip out shadow" id="s5-out" style="left:1430px;top:610px;width:440px;height:200px;rotate:2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="12_optional.log" data-lines="4-5"></div>
+  </div>
+
+  <!-- B. variant y any -->
+  <div class="o sheet shadow" id="s5-vcode" style="left:2030px;top:30px;width:980px;height:830px;rotate:.8deg">
+    <div class="mono meta">13_variant.cpp · C++17</div>
+    <div class="code sm" data-src="13_variant.cpp" data-mark="6:s5-v6:blue,14:s5-v14:red"></div>
+  </div>
+  <div class="o slip out shadow" id="s5-vout" style="left:3060px;top:60px;width:820px;height:200px;rotate:-1.5deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="13_variant.log" data-lines="4-5"></div>
+  </div>
+  <div class="stamp" id="s5-equiv" style="left:3120px;top:280px;rotate:-6deg;font-size:56px">Tipo equivocado</div>
+  <div class="o sheet shadow" id="s5-acode" style="left:3060px;top:400px;width:1060px;height:510px;rotate:-1deg">
+    <div class="mono meta">14_any.cpp · C++17</div>
+    <div class="code sm" data-src="14_any.cpp" data-mark="6:s5-a6:blue,9:s5-a9"></div>
+  </div>
+  <div class="o mono b paper-c" id="s5-poco" style="left:3080px;top:950px;font-size:34px">flexible, <span class="mustard">pero úsalo poco</span></div>
+
+  <!-- C. string_view -->
+  <div class="o sheet shadow" id="s5-scode" style="left:4260px;top:30px;width:1110px;height:830px;rotate:-.6deg">
+    <div class="mono meta">15_string_view.cpp · C++17</div>
+    <div class="code sm" data-src="15_string_view.cpp" data-mark="5:s5-s5:blue,15:s5-s15:blue,16:s5-s16:blue"></div>
+  </div>
+  <div class="o paper claro shadow mono b" id="s5-txt" style="left:5430px;top:110px;rotate:-1deg">"less ceremony in C++17"</div>
+  <svg class="draw" id="s5-ven" style="left:5410px;top:90px" width="740" height="130" viewBox="0 0 740 130">
+    <rect x="6" y="6" width="728" height="118" rx="10" stroke="#E0A526" stroke-width="10"/>
+  </svg>
+  <div class="o note" id="s5-venN" style="left:5440px;top:250px;width:700px">string_view: <span class="mustard">una ventana</span> que mira, no copia</div>
+  <div class="o slip out shadow" id="s5-sout" style="left:5460px;top:380px;width:260px;height:200px;rotate:3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="15_string_view.log" data-lines="4-5"></div>
+  </div>
+  <div class="stamp" id="s5-duena" style="left:5770px;top:430px;rotate:-6deg;font-size:52px">No es dueña</div>
+  <div class="o note" id="s5-dueno" style="left:5440px;top:640px;width:700px"><span class="mustard">dueño</span> = el responsable de guardar el texto en memoria y de liberarlo</div>
+
+  <!-- D. string_view colgante -->
+  <div class="o sheet shadow" id="s5-dcode" style="left:6360px;top:40px;width:940px;height:600px;rotate:.8deg">
+    <div class="mono meta">16_dangling.cpp · error común</div>
+    <div class="code sm" data-src="16_dangling.cpp" data-mark="5:s5-d5:blue,10:s5-d10:red,11:s5-d11:red"></div>
+  </div>
+  <div class="o slip out shadow" id="s5-ok" style="left:7360px;top:60px;width:840px;height:150px;rotate:-1.5deg">
+    <div class="lab">g++ -fsanitize=address</div>
+    <div class="log" data-log="16_dangling.log" data-lines="2-2"></div>
+  </div>
+  <div class="stamp blue" id="s5-sin" style="left:7840px;top:190px;rotate:6deg;font-size:52px">Sin avisos</div>
+  <div class="o serif-i paper-c" id="s5-regla" style="left:7360px;top:300px;width:860px;font-size:54px;line-height:1.15">el texto debe vivir más que la ventana</div>
+  <div class="o slip shadow" id="s5-asan" style="left:6360px;top:680px;width:1880px;height:250px;rotate:-.4deg">
+    <div class="lab">./16_dangling · AddressSanitizer</div>
+    <div class="log" data-log="16_dangling.log" data-lines="5-6"></div>
+  </div>
+  <div class="stamp" id="s5-lib" style="left:7440px;top:520px;rotate:-6deg;font-size:56px">Memoria liberada</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:940px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s5-fg1"></div></div>
+  <div class="tape" style="left:6200px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s5-rot">optional <span class="dot">·</span> variant <span class="dot">·</span> any <span class="dot">·</span> string_view</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  // A. optional
+  K.drop(tl, "ocode", C[0] - 0.2, { rot: -4 });
+  K.mark(tl, "o5", C[1]);
+  K.drop(tl, "m1", C[5], { rot: -8, gain: 0.5 });
+  K.drop(tl, "z", C[6], { rot: 8, gain: 0.5 });
+  K.slam(tl, "truco", C[7]);
+  K.mark(tl, "o9", C[10]);
+  K.rise(tl, "nada", C[11]);
+  K.mark(tl, "o16", C[12]);
+  K.drop(tl, "out", C[12] + 1.4, { rot: 6 });
+  // B. variant y any
+  K.cam(tl, C[13] - 0.6, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "vcode", C[13] + 0.2, { rot: 4 });
+  K.mark(tl, "v6", C[16]);
+  K.mark(tl, "v14", C[17]);
+  K.drop(tl, "vout", C[19] - 0.3, { rot: -6 });
+  K.slam(tl, "equiv", C[19] + 0.4);
+  K.cam(tl, C[20] - 0.5, { x: 3180, y: 560, z: 1 }, 1.0, { sfx: false });
+  K.drop(tl, "acode", C[20], { rot: -5 });
+  K.mark(tl, "a6", C[21]);
+  K.mark(tl, "a9", C[23]);
+  K.rise(tl, "poco", C[24]);
+  // C. string_view
+  K.cam(tl, C[25] - 0.6, { x: 5200, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "txt", C[25] - 0.1, { rot: 4 });
+  K.draw(tl, "ven", C[26], { dur: 0.8 });
+  K.rise(tl, "venN", C[26] + 0.6);
+  K.drop(tl, "scode", C[27] - 0.2, { rot: -4 });
+  K.mark(tl, "s5", C[27] + 0.6);
+  K.mark(tl, "s15", C[28] - 0.2);
+  K.mark(tl, "s16", C[28] + 0.4);
+  K.drop(tl, "sout", C[28] + 1.0, { rot: 6 });
+  K.slam(tl, "duena", C[29] + 0.4);
+  K.rise(tl, "dueno", C[30]);
+  // D. el error común: la ventana sin texto
+  K.cam(tl, C[32] - 0.6, { x: 7300, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "dcode", C[32] + 0.1, { rot: 4 });
+  K.mark(tl, "d5", C[33]);
+  K.mark(tl, "d10", C[34]);
+  K.mark(tl, "d11", C[35]);
+  K.drop(tl, "ok", C[36], { rot: -6 });
+  K.slam(tl, "sin", C[36] + 0.6);
+  K.slide(tl, "asan", C[37], { from: "bottom", dist: 700, rot: 2 });
+  K.slam(tl, "lib", C[38]);
+  K.rise(tl, "regla", C[39] + 0.3);
+</script>

@@ -1,0 +1,109 @@
+<style>
+  .s7-card { width: 540px; height: 190px; }
+  .s7-card .head { font-size: 34px; text-transform: none; letter-spacing: .02em; }
+  .s7-card .line { font-size: 30px; }
+  .s7-st { font-size: 42px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:12000px"></div>
+  <div class="o" style="left:2400px;top:880px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:90deg"></div>
+  <div class="o" style="left:4300px;top:-160px;width:600px;height:24px;background:#E0A526;border-radius:3px;rotate:4deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. fichas de lo eliminado -->
+  <div class="o big" id="s7-casa" style="left:110px;top:60px;font-size:84px;line-height:1">C++17 <span class="mustard">limpia la casa</span></div>
+  <div class="o card shadow s7-card" id="s7-k1" style="left:100px;top:220px;rotate:-1.5deg"><div class="head">auto_ptr</div><div class="line">lo reemplazó unique_ptr</div></div>
+  <div class="o card shadow s7-card" id="s7-k2" style="left:690px;top:240px;rotate:1deg"><div class="head">register</div><div class="line">palabra clave sin uso</div></div>
+  <div class="o card shadow s7-card" id="s7-k3" style="left:1280px;top:215px;rotate:-1deg"><div class="head">trígrafos</div><div class="line">??= en lugar de #</div></div>
+  <div class="o card shadow s7-card" id="s7-k4" style="left:100px;top:520px;rotate:1deg"><div class="head">random_shuffle</div><div class="line">barajar un rango</div></div>
+  <div class="o card shadow s7-card" id="s7-k5" style="left:690px;top:540px;rotate:-1deg"><div class="head">throw(int)</div><div class="line">excepciones dinámicas</div></div>
+  <div class="o card shadow s7-card" id="s7-k6" style="left:1280px;top:515px;rotate:1.5deg"><div class="head">bool++</div><div class="line">sumarle uno a un bool</div></div>
+  <div class="stamp s7-st" id="s7-x1" style="left:330px;top:340px;rotate:-8deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x2" style="left:920px;top:360px;rotate:6deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x3" style="left:1510px;top:335px;rotate:-5deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x4" style="left:330px;top:640px;rotate:7deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x5" style="left:920px;top:660px;rotate:-6deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x6" style="left:1510px;top:635px;rotate:5deg">Eliminado</div>
+
+  <!-- B. bool++ y lo que GCC todavía acepta -->
+  <div class="o sheet shadow" id="s7-bcode" style="left:2060px;top:80px;width:520px;height:300px;rotate:-1.5deg">
+    <div class="mono meta">19_bool_inc.cpp</div>
+    <div class="code sm" data-src="19_bool_inc.cpp" data-mark="3:s7-b3:red"></div>
+  </div>
+  <div class="o slip shadow" id="s7-w14" style="left:2640px;top:70px;width:1260px;height:200px;rotate:.5deg">
+    <div class="lab">g++ -std=c++14 · aviso</div>
+    <div class="log" data-log="19_bool_inc_cxx14.log" data-lines="3-3"></div>
+  </div>
+  <div class="o slip shadow" id="s7-e17" style="left:2640px;top:320px;width:1260px;height:200px;rotate:-.5deg">
+    <div class="lab">g++ -std=c++17 · error</div>
+    <div class="log" data-log="19_bool_inc.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp" id="s7-err" style="left:2170px;top:440px;rotate:-6deg;font-size:58px">Error</div>
+  <div class="o slip shadow" id="s7-reg" style="left:2060px;top:590px;width:1840px;height:150px;rotate:.3deg">
+    <div class="lab">register en C++17 · GCC 15 · aviso</div>
+    <div class="log" data-log="20_register.log" data-lines="3-3"></div>
+  </div>
+  <div class="o slip shadow" id="s7-ap" style="left:2060px;top:770px;width:1840px;height:190px;rotate:-.3deg">
+    <div class="lab">auto_ptr en C++17 · GCC 15 · aviso</div>
+    <div class="log" data-log="21_auto_ptr.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp blue" id="s7-trata" style="left:3060px;top:690px;rotate:-4deg;font-size:52px">Avisos = errores</div>
+
+  <!-- C. obsoleto -->
+  <div class="o big" id="s7-obs" style="left:4090px;top:70px;font-size:84px;line-height:1">obsoleto: <span class="mustard">existe, pero no se recomienda</span></div>
+  <div class="o card shadow s7-card" id="s7-o1" style="left:4100px;top:300px;rotate:-1deg"><div class="head">std::iterator</div><div class="line">clase base de iteradores</div></div>
+  <div class="o card shadow s7-card" id="s7-o2" style="left:4690px;top:320px;rotate:1.2deg"><div class="head">result_of</div><div class="line">tipo de una llamada</div></div>
+  <div class="o card shadow s7-card" id="s7-o3" style="left:5280px;top:295px;rotate:-.8deg"><div class="head">&lt;codecvt&gt;</div><div class="line">conversión de textos</div></div>
+  <div class="stamp s7-st" id="s7-y1" style="left:4330px;top:420px;rotate:-6deg">Obsoleto</div>
+  <div class="stamp s7-st" id="s7-y2" style="left:4920px;top:440px;rotate:5deg">Obsoleto</div>
+  <div class="stamp s7-st" id="s7-y3" style="left:5510px;top:415px;rotate:-4deg">Obsoleto</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1760px;top:940px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s7-fg1"></div></div>
+  <div class="tape" style="left:3900px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s7-rot">Eliminado <span class="dot">·</span> obsoleto <span class="dot">·</span> C++17</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  // A. fichas eliminadas
+  K.rise(tl, "casa", C[0] - 0.2);
+  K.drop(tl, "k1", C[1] - 0.2, { rot: -6, gain: 0.5 });
+  K.slam(tl, "x1", C[2]);
+  K.drop(tl, "k2", C[3] - 0.2, { rot: 6, gain: 0.5 });
+  K.slam(tl, "x2", C[3] + 0.6);
+  K.drop(tl, "k3", C[4] - 0.2, { rot: -6, gain: 0.5 });
+  K.slam(tl, "x3", C[4] + 0.6);
+  K.drop(tl, "k4", C[5] - 0.2, { rot: 6, gain: 0.5 });
+  K.slam(tl, "x4", C[5] + 0.6);
+  K.drop(tl, "k5", C[6] - 0.2, { rot: -6, gain: 0.5 });
+  K.slam(tl, "x5", C[6] + 1.0);
+  K.drop(tl, "k6", C[8] - 0.2, { rot: 6, gain: 0.5 });
+  K.slam(tl, "x6", C[9]);
+  // B. bool++: aviso en C++14, error en C++17
+  K.cam(tl, C[10] - 0.6, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "bcode", C[10] - 0.3, { rot: -4 });
+  K.mark(tl, "b3", C[10] + 0.4);
+  K.slide(tl, "w14", C[10] + 0.6, { from: "right", dist: 900, rot: 2 });
+  K.slide(tl, "e17", C[11], { from: "right", dist: 900, rot: -2 });
+  K.slam(tl, "err", C[11] + 0.7);
+  K.slide(tl, "reg", C[14] - 0.2, { from: "bottom", dist: 700, rot: 2 });
+  K.slide(tl, "ap", C[14] + 0.8, { from: "bottom", dist: 700, rot: -2 });
+  K.slam(tl, "trata", C[16]);
+  // C. obsoleto
+  K.cam(tl, C[17] - 0.6, { x: 4960, y: 540, z: 1 }, 1.4);
+  K.rise(tl, "obs", C[17] - 0.2);
+  K.drop(tl, "o1", C[17] + 0.5, { rot: -6, gain: 0.5 });
+  K.slam(tl, "y1", C[17] + 1.1);
+  K.drop(tl, "o2", C[18] - 0.2, { rot: 6, gain: 0.5 });
+  K.slam(tl, "y2", C[18] + 0.4);
+  K.drop(tl, "o3", C[18] + 0.9, { rot: -6, gain: 0.5 });
+  K.slam(tl, "y3", C[18] + 1.5);
+</script>

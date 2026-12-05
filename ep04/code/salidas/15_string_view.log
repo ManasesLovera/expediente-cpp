@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 15_string_view.cpp -o 15_string_view
+[compilación: código 0]
+$ ./15_string_view
+3
+2
+[ejecución: código 0]

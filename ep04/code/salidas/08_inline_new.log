@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic -Inew main.cpp users.cpp -o users
+[compilación: código 0]
+$ ./users
+max users: 101
+[ejecución: código 0]

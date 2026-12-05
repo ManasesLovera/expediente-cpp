@@ -1,0 +1,7 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 04b_if_scope.cpp -o 04b_if_scope
+04b_if_scope.cpp: In function ‘int main()’:
+04b_if_scope.cpp:10:5: error: ‘it’ was not declared in this scope; did you mean ‘int’?
+   10 |     it->second = 5;
+      |     ^~
+      |     int
+[compilación: código 1]

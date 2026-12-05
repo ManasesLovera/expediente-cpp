@@ -1,0 +1,22 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 11_elision.cpp -o 11_elision
+11_elision.cpp: In function ‘Ticket make_ticket()’:
+11_elision.cpp:10:12: error: use of deleted function ‘Ticket::Ticket(Ticket&&)’
+   10 |     return Ticket{};
+      |            ^~~~~~~~
+11_elision.cpp:6:5: note: declared here
+    6 |     Ticket(Ticket&&) = delete;
+      |     ^~~~~~
+11_elision.cpp:10:12: note: use ‘-fdiagnostics-all-candidates’ to display considered candidates
+   10 |     return Ticket{};
+      |            ^~~~~~~~
+11_elision.cpp: In function ‘int main()’:
+11_elision.cpp:14:45: error: use of deleted function ‘Ticket::Ticket(Ticket&&)’
+   14 |     [[maybe_unused]] Ticket t = make_ticket();
+      |                                             ^
+11_elision.cpp:6:5: note: declared here
+    6 |     Ticket(Ticket&&) = delete;
+      |     ^~~~~~
+11_elision.cpp:14:45: note: use ‘-fdiagnostics-all-candidates’ to display considered candidates
+   14 |     [[maybe_unused]] Ticket t = make_ticket();
+      |                                             ^
+[compilación: código 1]

@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 17_filesystem.cpp -o 17_filesystem
+[compilación: código 0]
+$ ./17_filesystem
+"notes.txt" 5 bytes
+[ejecución: código 0]

@@ -1,6 +1,6 @@
 ---
 name: expediente-cpp
-description: Produce un episodio de la serie "Expediente C++ | Curso en español: de 1979 a C++ moderno" con el mismo estilo (collage editorial tipo expediente), voz (ZONOS3-Mini, Ximena, semilla 1979), audio (soundtrack y SFX propios en Python, -14 LUFS) y flujo (guion con fuentes → voz → tiempos → composición HyperFrames → mezcla → render → QA). Úsala para crear o regenerar cualquier episodio epNN en ~/Videos/Expediente CPP/.
+description: Produce un episodio de la serie "Expediente C++ | Curso en español: de 1979 a C++ moderno" con el mismo estilo (collage editorial tipo expediente), voz (Chatterbox Multilingual, voz por defecto, semilla 1979, local en CPU; antes ZONOS3-Mini), audio (soundtrack y SFX propios en Python, -14 LUFS) y flujo (guion con fuentes → voz → tiempos → composición HyperFrames → mezcla → render → QA). Úsala para crear o regenerar cualquier episodio epNN en ~/Videos/Expediente CPP/.
 ---
 
 # Expediente C++ — estilo, voz, audio y flujo
@@ -11,6 +11,12 @@ El episodio 1 (`ep01/`) es la implementación de referencia. Para un episodio nu
 
 ## 1. Rigor y guion
 
+- **Público sin experiencia (feedback del usuario, 2026-12-05).** No asumir background de programación: cada
+  término (ownership/dueño, plantilla, header, puntero, hilo…) se explica en palabras cotidianas la primera vez,
+  con una analogía concreta ("pair: una cajita con dos compartimentos", "string_view: una ventana que mira sin
+  copiar"). Sobreexplicar sin exagerar, sin prisa, sin tono de libro académico. Mejor menos temas bien
+  explicados; si el guion se alarga un poco sobre el objetivo por esto, está bien.
+
 - 800–950 palabras (≈ 6–6,8 min tras editar pausas), 8 escenas: hook (0–15 s, sin intro de logo) → contexto → personaje → problema → hito → adopción → hoy (solo ejemplos con fuente) → cierre + gancho al siguiente episodio.
 - Cada dato lleva `[F#]` y se verifica en fuentes primarias (stroustrup.com, isocpp.org, documentos originales). Tabla afirmación→fuente y "descartado" en `FUENTES.md`. Si no se puede verificar, se quita.
 - Citas: en pantalla, traducción en Playfair + original en inglés en Courier + atribución. Nunca inventar anécdotas.
@@ -19,7 +25,25 @@ El episodio 1 (`ep01/`) es la implementación de referencia. Para un episodio nu
 - `GUION.md`: `## ESCENA N — Título`, línea de rótulos entre backticks (no se narra) y párrafos narrados. `tools/narrar.py` parsea ese formato.
 - **Intro en cada cambio de tema (obligatorio).** Toda escena después del hook abre con un párrafo propio que anuncia el tema antes de explicarlo: qué vamos a ver, el nombre completo si es una sigla y qué problema resuelve. Ejemplo: "Ahora vamos a ver qué es RAII en C++: Resource Acquisition Is Initialization. Veremos qué problema resuelve, y por qué es la base del C++ moderno." Una o dos frases (8–12 s), sin datos nuevos ni `[F#]`; es siempre el párrafo 1 de la escena. Nunca empezar a explicar en la misma frase que aparece el título.
 
-## 2. Voz (ZONOS3-Mini)
+## 2. Voz
+
+**Desde ep04: Chatterbox Multilingual (Resemble AI, MIT), voz por defecto del modelo, local en CPU.** El usuario
+la eligió tras una prueba en `test/` (carpeta excluida de git con `.git/info/exclude`).
+
+- Venv: `test/.venv` (Python 3.11, torch 2.6.0+cpu, `chatterbox-tts` 0.1.7; pesos en la caché de Hugging Face).
+- `tools/narrar.py` (ep04) carga el modelo una vez y genera **cada oración por separado** (`language_id="es"`,
+  `torch.manual_seed(1979)` por oración), recorta el silencio de bordes y une con 0,30 s; un WAV por párrafo
+  (`voz/escNN_pMM.wav`). Correr: `HILOS=4 nice -n 19 ../test/.venv/bin/python tools/narrar.py [N | N.P]`.
+  torch y chatterbox se importan solo al generar, así `tiempos.py` sigue importando `a_tts`/`escenas` con el
+  `python3` del sistema.
+- Velocidad: ≈ 9–12 × tiempo real en este i7 (más si otra cosa usa CPU: no correr `check`/snapshots a la vez si
+  hay prisa). La primera carga del modelo tarda ~6 min. ~1550 palabras ≈ 2 h.
+- Diccionario: los términos en inglés se escriben "a la española" (`estráctchurd báindings`, `iuník pointer`,
+  `no discárd`). Quitar del guion las comas que no son pausa al hablar: Chatterbox frena en cada coma.
+- En `CREDITS.md` de cada episodio va la sección **"Voz de la narración"** (voz, modelo, proveedor, ejecución
+  local, parámetros). El usuario lo pidió para todos los episodios (ep01–ep03 ya la tienen).
+
+### ZONOS3-Mini (ep01–ep03, referencia)
 
 - Instalación: `~/AI/ZONOS3-Mini/servers/ggml` (binarios `build/zonos3-server`, modelos `gguf/`). No reinstalar.
 - Servidor: `./build/zonos3-server gguf/backbone-ptq.gguf --cpu --tts-default-voices-dir ../../assets/default_voices --port 1919`.
@@ -88,7 +112,7 @@ El episodio 1 (`ep01/`) es la implementación de referencia. Para un episodio nu
 ## 7. Flujo completo
 
 ```bash
-bash epNN/tools/narrar.sh                 # voz por párrafo (≈ 6 min de CPU para un episodio)
+HILOS=4 nice -n 19 test/.venv/bin/python epNN/tools/narrar.py   # voz Chatterbox por párrafo (≈ 2 h en CPU)
 python3 epNN/tools/tiempos.py             # pausas, timing.json, subtitulos.srt
 python3 epNN/tools/texturas.py            # solo la primera vez
 python3 epNN/tools/sfx.py && python3 epNN/tools/soundtrack.py

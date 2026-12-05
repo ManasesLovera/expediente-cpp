@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 03_bindings.cpp -o 03_bindings
+[compilación: código 0]
+$ ./03_bindings
+Ana scored 31
+[ejecución: código 0]

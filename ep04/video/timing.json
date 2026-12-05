@@ -1,0 +1,1747 @@
+{
+ "fps": 30,
+ "escenas": [
+  {
+   "n": 1,
+   "inicio": 0.0,
+   "dur": 36.2333,
+   "voz_ini": 0.6,
+   "voz_fin": 31.608,
+   "clausulas": [
+    {
+     "texto": "Este programa busca peras en un inventario,",
+     "ini": 0.6,
+     "fin": 3.374,
+     "parrafo": 1
+    },
+    {
+     "texto": "y después imprime todo lo que hay.",
+     "ini": 3.624,
+     "fin": 5.818,
+     "parrafo": 1
+    },
+    {
+     "texto": "Arriba está escrito en C++14:",
+     "ini": 6.068,
+     "fin": 8.777,
+     "parrafo": 1
+    },
+    {
+     "texto": "fíjate cuántas palabras gasta solo en nombrar tipos.",
+     "ini": 9.027,
+     "fin": 12.382,
+     "parrafo": 1
+    },
+    {
+     "texto": "Abajo está el mismo programa en C++17.",
+     "ini": 12.632,
+     "fin": 16.116,
+     "parrafo": 1
+    },
+    {
+     "texto": "Hace exactamente lo mismo,",
+     "ini": 16.366,
+     "fin": 18.044,
+     "parrafo": 1
+    },
+    {
+     "texto": "y la salida es idéntica.",
+     "ini": 18.294,
+     "fin": 19.842,
+     "parrafo": 1
+    },
+    {
+     "texto": "Lo que desapareció es la ceremonia:",
+     "ini": 20.092,
+     "fin": 22.35,
+     "parrafo": 1
+    },
+    {
+     "texto": "palabras que el compilador ya sabía.",
+     "ini": 22.6,
+     "fin": 24.923,
+     "parrafo": 1
+    },
+    {
+     "texto": "C++17 se publicó en diciembre de 2017,",
+     "ini": 25.173,
+     "fin": 29.56,
+     "parrafo": 1
+    },
+    {
+     "texto": "y este es su expediente.",
+     "ini": 29.81,
+     "fin": 31.358,
+     "parrafo": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 36.2333,
+   "dur": 132.6,
+   "voz_ini": 1.4,
+   "voz_fin": 131.29,
+   "clausulas": [
+    {
+     "texto": "Empecemos por tres herramientas para desempaquetar datos y tomar decisiones:",
+     "ini": 1.4,
+     "fin": 6.303,
+     "parrafo": 1
+    },
+    {
+     "texto": "los structured bindings,",
+     "ini": 6.553,
+     "fin": 8.295,
+     "parrafo": 1
+    },
+    {
+     "texto": "el if con inicializador y el if constexpr.",
+     "ini": 8.545,
+     "fin": 11.577,
+     "parrafo": 1
+    },
+    {
+     "texto": "Las tres resuelven lo mismo:",
+     "ini": 11.827,
+     "fin": 13.634,
+     "parrafo": 1
+    },
+    {
+     "texto": "código que da vueltas para decir algo simple.",
+     "ini": 13.884,
+     "fin": 16.787,
+     "parrafo": 1
+    },
+    {
+     "texto": "Primero,",
+     "ini": 18.637,
+     "fin": 19.153,
+     "parrafo": 2
+    },
+    {
+     "texto": "un poco de contexto.",
+     "ini": 19.403,
+     "fin": 20.694,
+     "parrafo": 2
+    },
+    {
+     "texto": "En C++,",
+     "ini": 20.944,
+     "fin": 21.847,
+     "parrafo": 2
+    },
+    {
+     "texto": "una función devuelve una sola cosa.",
+     "ini": 22.097,
+     "fin": 24.355,
+     "parrafo": 2
+    },
+    {
+     "texto": "Si quieres devolver dos,",
+     "ini": 24.605,
+     "fin": 26.153,
+     "parrafo": 2
+    },
+    {
+     "texto": "por ejemplo un nombre y un puntaje,",
+     "ini": 26.403,
+     "fin": 28.661,
+     "parrafo": 2
+    },
+    {
+     "texto": "los guardas en un pair:",
+     "ini": 28.911,
+     "fin": 30.331,
+     "parrafo": 2
+    },
+    {
+     "texto": "una cajita con dos compartimentos.",
+     "ini": 30.581,
+     "fin": 32.774,
+     "parrafo": 2
+    },
+    {
+     "texto": "El problema es sacarlos,",
+     "ini": 33.024,
+     "fin": 34.573,
+     "parrafo": 2
+    },
+    {
+     "texto": "porque los compartimentos se llaman first y second,",
+     "ini": 34.823,
+     "fin": 38.113,
+     "parrafo": 2
+    },
+    {
+     "texto": "y esos nombres no dicen nada.",
+     "ini": 38.363,
+     "fin": 40.234,
+     "parrafo": 2
+    },
+    {
+     "texto": "Con los structured bindings abres la caja y le pones nombre a cada pieza,",
+     "ini": 40.484,
+     "fin": 45.387,
+     "parrafo": 2
+    },
+    {
+     "texto": "en una sola línea:",
+     "ini": 45.637,
+     "fin": 46.798,
+     "parrafo": 2
+    },
+    {
+     "texto": "auto,",
+     "ini": 47.048,
+     "fin": 47.371,
+     "parrafo": 2
+    },
+    {
+     "texto": "y entre corchetes,",
+     "ini": 47.621,
+     "fin": 48.782,
+     "parrafo": 2
+    },
+    {
+     "texto": "name y score.",
+     "ini": 49.032,
+     "fin": 49.806,
+     "parrafo": 2
+    },
+    {
+     "texto": "El error común:",
+     "ini": 50.056,
+     "fin": 51.024,
+     "parrafo": 2
+    },
+    {
+     "texto": "tienes que poner tantos nombres como piezas tiene la caja.",
+     "ini": 51.274,
+     "fin": 55.016,
+     "parrafo": 2
+    },
+    {
+     "texto": "Si pides tres nombres para una caja de dos,",
+     "ini": 55.266,
+     "fin": 58.04,
+     "parrafo": 2
+    },
+    {
+     "texto": "el programa no compila.",
+     "ini": 58.29,
+     "fin": 59.774,
+     "parrafo": 2
+    },
+    {
+     "texto": "Ahora,",
+     "ini": 60.774,
+     "fin": 61.161,
+     "parrafo": 3
+    },
+    {
+     "texto": "el if con inicializador.",
+     "ini": 61.411,
+     "fin": 62.96,
+     "parrafo": 3
+    },
+    {
+     "texto": "Muchas veces creas una variable solo para revisarla en un if.",
+     "ini": 63.21,
+     "fin": 67.145,
+     "parrafo": 3
+    },
+    {
+     "texto": "Por ejemplo,",
+     "ini": 67.395,
+     "fin": 68.169,
+     "parrafo": 3
+    },
+    {
+     "texto": "buscas una manzana en el inventario,",
+     "ini": 68.419,
+     "fin": 70.742,
+     "parrafo": 3
+    },
+    {
+     "texto": "y guardas el resultado en it,",
+     "ini": 70.992,
+     "fin": 72.863,
+     "parrafo": 3
+    },
+    {
+     "texto": "que es como un dedo que apunta a lo que encontraste.",
+     "ini": 73.113,
+     "fin": 76.468,
+     "parrafo": 3
+    },
+    {
+     "texto": "En C++17 puedes crear esa variable dentro del mismo if,",
+     "ini": 76.718,
+     "fin": 81.298,
+     "parrafo": 3
+    },
+    {
+     "texto": "antes de un punto y coma.",
+     "ini": 81.548,
+     "fin": 83.161,
+     "parrafo": 3
+    },
+    {
+     "texto": "La ventaja es que la variable vive solo dentro del if.",
+     "ini": 83.411,
+     "fin": 86.895,
+     "parrafo": 3
+    },
+    {
+     "texto": "Si intentas usarla después,",
+     "ini": 87.145,
+     "fin": 88.887,
+     "parrafo": 3
+    },
+    {
+     "texto": "el compilador te dice que no existe.",
+     "ini": 89.137,
+     "fin": 91.46,
+     "parrafo": 3
+    },
+    {
+     "texto": "Así no quedan variables sueltas en el resto del programa.",
+     "ini": 91.71,
+     "fin": 95.387,
+     "parrafo": 3
+    },
+    {
+     "texto": "Y el if constexpr.",
+     "ini": 96.387,
+     "fin": 97.871,
+     "parrafo": 4
+    },
+    {
+     "texto": "Para entenderlo hay que saber qué es una plantilla,",
+     "ini": 98.121,
+     "fin": 101.411,
+     "parrafo": 4
+    },
+    {
+     "texto": "o template:",
+     "ini": 101.661,
+     "fin": 102.371,
+     "parrafo": 4
+    },
+    {
+     "texto": "una receta de función que el compilador cocina para cada tipo de dato que le pases.",
+     "ini": 102.621,
+     "fin": 107.976,
+     "parrafo": 4
+    },
+    {
+     "texto": "Esta receta,",
+     "ini": 108.226,
+     "fin": 109.0,
+     "parrafo": 4
+    },
+    {
+     "texto": "describe,",
+     "ini": 109.25,
+     "fin": 109.831,
+     "parrafo": 4
+    },
+    {
+     "texto": "recibe un número o un texto.",
+     "ini": 110.081,
+     "fin": 111.887,
+     "parrafo": 4
+    },
+    {
+     "texto": "Con un if normal,",
+     "ini": 112.137,
+     "fin": 113.234,
+     "parrafo": 4
+    },
+    {
+     "texto": "el compilador cocina las dos ramas para cada tipo,",
+     "ini": 113.484,
+     "fin": 116.71,
+     "parrafo": 4
+    },
+    {
+     "texto": "aunque una nunca se ejecute.",
+     "ini": 116.96,
+     "fin": 118.766,
+     "parrafo": 4
+    },
+    {
+     "texto": "Y con un texto,",
+     "ini": 119.016,
+     "fin": 119.984,
+     "parrafo": 4
+    },
+    {
+     "texto": "la rama de los números no tiene sentido:",
+     "ini": 120.234,
+     "fin": 122.815,
+     "parrafo": 4
+    },
+    {
+     "texto": "el programa no compila.",
+     "ini": 123.065,
+     "fin": 124.548,
+     "parrafo": 4
+    },
+    {
+     "texto": "Con if constexpr,",
+     "ini": 124.798,
+     "fin": 126.218,
+     "parrafo": 4
+    },
+    {
+     "texto": "la decisión se toma al compilar,",
+     "ini": 126.468,
+     "fin": 128.532,
+     "parrafo": 4
+    },
+    {
+     "texto": "y la rama que no sirve se descarta.",
+     "ini": 128.782,
+     "fin": 131.04,
+     "parrafo": 4
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 168.8333,
+   "dur": 103.7667,
+   "voz_ini": 1.4,
+   "voz_fin": 102.444,
+   "clausulas": [
+    {
+     "texto": "Ahora vamos a ver cómo C++17 acorta las plantillas,",
+     "ini": 1.4,
+     "fin": 5.723,
+     "parrafo": 1
+    },
+    {
+     "texto": "con dos ideas:",
+     "ini": 5.973,
+     "fin": 6.876,
+     "parrafo": 1
+    },
+    {
+     "texto": "las fold expressions,",
+     "ini": 7.126,
+     "fin": 8.481,
+     "parrafo": 1
+    },
+    {
+     "texto": "o expresiones de plegado,",
+     "ini": 8.731,
+     "fin": 10.344,
+     "parrafo": 1
+    },
+    {
+     "texto": "y CTAD:",
+     "ini": 10.594,
+     "fin": 11.432,
+     "parrafo": 1
+    },
+    {
+     "texto": "Class Template Argument Deduction,",
+     "ini": 11.682,
+     "fin": 13.94,
+     "parrafo": 1
+    },
+    {
+     "texto": "la deducción de los argumentos de una plantilla de clase.",
+     "ini": 14.19,
+     "fin": 17.868,
+     "parrafo": 1
+    },
+    {
+     "texto": "Las dos ahorran trabajo repetitivo.",
+     "ini": 18.118,
+     "fin": 20.376,
+     "parrafo": 1
+    },
+    {
+     "texto": "Imagina una función sum que acepta cualquier cantidad de números:",
+     "ini": 22.226,
+     "fin": 26.419,
+     "parrafo": 2
+    },
+    {
+     "texto": "dos,",
+     "ini": 26.669,
+     "fin": 26.927,
+     "parrafo": 2
+    },
+    {
+     "texto": "cuatro o diez.",
+     "ini": 27.177,
+     "fin": 28.081,
+     "parrafo": 2
+    },
+    {
+     "texto": "En C++14 había que escribirla con un truco:",
+     "ini": 28.331,
+     "fin": 31.944,
+     "parrafo": 2
+    },
+    {
+     "texto": "una versión suma el primer número y se llama a sí misma con el resto,",
+     "ini": 32.194,
+     "fin": 36.645,
+     "parrafo": 2
+    },
+    {
+     "texto": "hasta quedarse sin números.",
+     "ini": 36.895,
+     "fin": 38.637,
+     "parrafo": 2
+    },
+    {
+     "texto": "Funciona,",
+     "ini": 38.887,
+     "fin": 39.468,
+     "parrafo": 2
+    },
+    {
+     "texto": "pero hay que leerla dos veces para entenderla.",
+     "ini": 39.718,
+     "fin": 42.685,
+     "parrafo": 2
+    },
+    {
+     "texto": "En C++17 cabe en una línea:",
+     "ini": 42.935,
+     "fin": 45.71,
+     "parrafo": 2
+    },
+    {
+     "texto": "values,",
+     "ini": 45.96,
+     "fin": 46.411,
+     "parrafo": 2
+    },
+    {
+     "texto": "más,",
+     "ini": 46.661,
+     "fin": 46.919,
+     "parrafo": 2
+    },
+    {
+     "texto": "y tres puntos.",
+     "ini": 47.169,
+     "fin": 48.073,
+     "parrafo": 2
+    },
+    {
+     "texto": "Eso es una fold expression:",
+     "ini": 48.323,
+     "fin": 50.065,
+     "parrafo": 2
+    },
+    {
+     "texto": "toma la lista y la pliega con el signo más,",
+     "ini": 50.315,
+     "fin": 53.089,
+     "parrafo": 2
+    },
+    {
+     "texto": "como un papel doblado en acordeón.",
+     "ini": 53.339,
+     "fin": 55.532,
+     "parrafo": 2
+    },
+    {
+     "texto": "El resultado es el mismo:",
+     "ini": 55.782,
+     "fin": 57.395,
+     "parrafo": 2
+    },
+    {
+     "texto": "diez.",
+     "ini": 57.645,
+     "fin": 57.968,
+     "parrafo": 2
+    },
+    {
+     "texto": "CTAD quita otra repetición.",
+     "ini": 58.968,
+     "fin": 61.097,
+     "parrafo": 3
+    },
+    {
+     "texto": "Un pair o un vector son plantillas de clase:",
+     "ini": 61.347,
+     "fin": 64.121,
+     "parrafo": 3
+    },
+    {
+     "texto": "cajas que pueden guardar cualquier tipo de dato,",
+     "ini": 64.371,
+     "fin": 67.468,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero antes tenías que decir cuál,",
+     "ini": 67.718,
+     "fin": 69.847,
+     "parrafo": 3
+    },
+    {
+     "texto": "entre los signos de menor y mayor.",
+     "ini": 70.097,
+     "fin": 72.29,
+     "parrafo": 3
+    },
+    {
+     "texto": "Desde C++17,",
+     "ini": 72.54,
+     "fin": 74.347,
+     "parrafo": 3
+    },
+    {
+     "texto": "el compilador lo deduce de los valores que pones dentro.",
+     "ini": 74.597,
+     "fin": 78.21,
+     "parrafo": 3
+    },
+    {
+     "texto": "Un pair con siete y dos punto cinco ya sabe que guarda un entero y un decimal.",
+     "ini": 78.46,
+     "fin": 83.427,
+     "parrafo": 3
+    },
+    {
+     "texto": "El error común:",
+     "ini": 83.677,
+     "fin": 84.645,
+     "parrafo": 3
+    },
+    {
+     "texto": "un vector con Ana y Luis entre comillas no es un vector de strings.",
+     "ini": 84.895,
+     "fin": 89.282,
+     "parrafo": 3
+    },
+    {
+     "texto": "Para C++,",
+     "ini": 89.532,
+     "fin": 90.565,
+     "parrafo": 3
+    },
+    {
+     "texto": "un texto entre comillas es un puntero a letras,",
+     "ini": 90.815,
+     "fin": 93.847,
+     "parrafo": 3
+    },
+    {
+     "texto": "y eso es lo que deduce.",
+     "ini": 94.097,
+     "fin": 95.581,
+     "parrafo": 3
+    },
+    {
+     "texto": "Por eso,",
+     "ini": 95.831,
+     "fin": 96.347,
+     "parrafo": 3
+    },
+    {
+     "texto": "pedirle el tamaño al primer nombre no compila.",
+     "ini": 96.597,
+     "fin": 99.565,
+     "parrafo": 3
+    },
+    {
+     "texto": "Cuando el tipo importa,",
+     "ini": 99.815,
+     "fin": 101.298,
+     "parrafo": 3
+    },
+    {
+     "texto": "escríbelo.",
+     "ini": 101.548,
+     "fin": 102.194,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 272.6,
+   "dur": 126.4667,
+   "voz_ini": 1.4,
+   "voz_fin": 125.153,
+   "clausulas": [
+    {
+     "texto": "Vamos ahora con cuatro cambios que quitan repetición al declarar:",
+     "ini": 1.4,
+     "fin": 5.594,
+     "parrafo": 1
+    },
+    {
+     "texto": "las variables inline,",
+     "ini": 5.844,
+     "fin": 7.198,
+     "parrafo": 1
+    },
+    {
+     "texto": "los namespaces anidados,",
+     "ini": 7.448,
+     "fin": 9.126,
+     "parrafo": 1
+    },
+    {
+     "texto": "atributos como nodiscard,",
+     "ini": 9.376,
+     "fin": 11.053,
+     "parrafo": 1
+    },
+    {
+     "texto": "y la copy elision garantizada.",
+     "ini": 11.303,
+     "fin": 13.239,
+     "parrafo": 1
+    },
+    {
+     "texto": "Algunos nombres suenan técnicos,",
+     "ini": 13.489,
+     "fin": 15.553,
+     "parrafo": 1
+    },
+    {
+     "texto": "pero la idea de cada uno es sencilla.",
+     "ini": 15.803,
+     "fin": 18.19,
+     "parrafo": 1
+    },
+    {
+     "texto": "Los programas grandes se reparten en muchos archivos.",
+     "ini": 20.04,
+     "fin": 23.46,
+     "parrafo": 2
+    },
+    {
+     "texto": "Lo que comparten va en un archivo de cabecera,",
+     "ini": 23.71,
+     "fin": 26.677,
+     "parrafo": 2
+    },
+    {
+     "texto": "un header,",
+     "ini": 26.927,
+     "fin": 27.508,
+     "parrafo": 2
+    },
+    {
+     "texto": "que se copia dentro de cada archivo que lo incluye.",
+     "ini": 27.758,
+     "fin": 31.048,
+     "parrafo": 2
+    },
+    {
+     "texto": "Si en el header defines una variable,",
+     "ini": 31.298,
+     "fin": 33.621,
+     "parrafo": 2
+    },
+    {
+     "texto": "como max_users,",
+     "ini": 33.871,
+     "fin": 34.903,
+     "parrafo": 2
+    },
+    {
+     "texto": "cada archivo recibe su propia copia,",
+     "ini": 35.153,
+     "fin": 37.476,
+     "parrafo": 2
+    },
+    {
+     "texto": "y al juntarlos,",
+     "ini": 37.726,
+     "fin": 38.694,
+     "parrafo": 2
+    },
+    {
+     "texto": "el enlazador protesta:",
+     "ini": 38.944,
+     "fin": 40.363,
+     "parrafo": 2
+    },
+    {
+     "texto": "definición múltiple.",
+     "ini": 40.613,
+     "fin": 41.903,
+     "parrafo": 2
+    },
+    {
+     "texto": "Con la palabra inline,",
+     "ini": 42.153,
+     "fin": 43.573,
+     "parrafo": 2
+    },
+    {
+     "texto": "C++17 te deja definirla en el header,",
+     "ini": 43.823,
+     "fin": 47.177,
+     "parrafo": 2
+    },
+    {
+     "texto": "y todos comparten la misma variable.",
+     "ini": 47.427,
+     "fin": 49.75,
+     "parrafo": 2
+    },
+    {
+     "texto": "Los namespaces son como apellidos para los nombres,",
+     "ini": 50.75,
+     "fin": 54.169,
+     "parrafo": 3
+    },
+    {
+     "texto": "para que dos librerías no choquen.",
+     "ini": 54.419,
+     "fin": 56.613,
+     "parrafo": 3
+    },
+    {
+     "texto": "Antes,",
+     "ini": 56.863,
+     "fin": 57.25,
+     "parrafo": 3
+    },
+    {
+     "texto": "un apellido de tres niveles se escribía con tres pares de llaves.",
+     "ini": 57.5,
+     "fin": 61.694,
+     "parrafo": 3
+    },
+    {
+     "texto": "Ahora basta con una línea:",
+     "ini": 61.944,
+     "fin": 63.621,
+     "parrafo": 3
+    },
+    {
+     "texto": "shop,",
+     "ini": 63.871,
+     "fin": 64.194,
+     "parrafo": 3
+    },
+    {
+     "texto": "cart y tax,",
+     "ini": 64.444,
+     "fin": 65.153,
+     "parrafo": 3
+    },
+    {
+     "texto": "separados por dos puntos dobles.",
+     "ini": 65.403,
+     "fin": 67.468,
+     "parrafo": 3
+    },
+    {
+     "texto": "Los atributos son notas para el compilador,",
+     "ini": 68.468,
+     "fin": 71.242,
+     "parrafo": 4
+    },
+    {
+     "texto": "entre doble corchete.",
+     "ini": 71.492,
+     "fin": 72.847,
+     "parrafo": 4
+    },
+    {
+     "texto": "nodiscard significa:",
+     "ini": 73.097,
+     "fin": 74.452,
+     "parrafo": 4
+    },
+    {
+     "texto": "no ignores lo que te devuelvo.",
+     "ini": 74.702,
+     "fin": 76.637,
+     "parrafo": 4
+    },
+    {
+     "texto": "Si la función save responde verdadero o falso para avisar si pudo guardar,",
+     "ini": 76.887,
+     "fin": 81.661,
+     "parrafo": 4
+    },
+    {
+     "texto": "y alguien la llama sin mirar la respuesta,",
+     "ini": 81.911,
+     "fin": 84.621,
+     "parrafo": 4
+    },
+    {
+     "texto": "el compilador le da un aviso.",
+     "ini": 84.871,
+     "fin": 86.742,
+     "parrafo": 4
+    },
+    {
+     "texto": "C++17 trae también maybe_unused,",
+     "ini": 86.992,
+     "fin": 90.089,
+     "parrafo": 4
+    },
+    {
+     "texto": "para decir:",
+     "ini": 90.339,
+     "fin": 91.048,
+     "parrafo": 4
+    },
+    {
+     "texto": "sé que no uso esto,",
+     "ini": 91.298,
+     "fin": 92.524,
+     "parrafo": 4
+    },
+    {
+     "texto": "y fallthrough,",
+     "ini": 92.774,
+     "fin": 93.419,
+     "parrafo": 4
+    },
+    {
+     "texto": "para los switch.",
+     "ini": 93.669,
+     "fin": 94.637,
+     "parrafo": 4
+    },
+    {
+     "texto": "Y la copy elision garantizada.",
+     "ini": 95.637,
+     "fin": 97.573,
+     "parrafo": 5
+    },
+    {
+     "texto": "Cuando una función devuelve un objeto,",
+     "ini": 97.823,
+     "fin": 100.274,
+     "parrafo": 5
+    },
+    {
+     "texto": "antes se fabricaba adentro,",
+     "ini": 100.524,
+     "fin": 102.266,
+     "parrafo": 5
+    },
+    {
+     "texto": "y luego se copiaba o se movía afuera.",
+     "ini": 102.516,
+     "fin": 104.903,
+     "parrafo": 5
+    },
+    {
+     "texto": "Los compiladores solían saltarse ese paso,",
+     "ini": 105.153,
+     "fin": 107.863,
+     "parrafo": 5
+    },
+    {
+     "texto": "pero no estaba garantizado.",
+     "ini": 108.113,
+     "fin": 109.855,
+     "parrafo": 5
+    },
+    {
+     "texto": "Este Ticket no se puede copiar ni mover:",
+     "ini": 110.105,
+     "fin": 112.621,
+     "parrafo": 5
+    },
+    {
+     "texto": "en C++14,",
+     "ini": 112.871,
+     "fin": 114.29,
+     "parrafo": 5
+    },
+    {
+     "texto": "devolverlo desde una función es un error.",
+     "ini": 114.54,
+     "fin": 117.185,
+     "parrafo": 5
+    },
+    {
+     "texto": "En C++17,",
+     "ini": 117.435,
+     "fin": 119.048,
+     "parrafo": 5
+    },
+    {
+     "texto": "el objeto se construye directamente en su destino final,",
+     "ini": 119.298,
+     "fin": 122.911,
+     "parrafo": 5
+    },
+    {
+     "texto": "así que compila y funciona.",
+     "ini": 123.161,
+     "fin": 124.903,
+     "parrafo": 5
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 399.0667,
+   "dur": 117.1,
+   "voz_ini": 1.4,
+   "voz_fin": 115.774,
+   "clausulas": [
+    {
+     "texto": "Ahora vamos a ver los tipos de vocabulario:",
+     "ini": 1.4,
+     "fin": 4.174,
+     "parrafo": 1
+    },
+    {
+     "texto": "optional,",
+     "ini": 4.424,
+     "fin": 5.005,
+     "parrafo": 1
+    },
+    {
+     "texto": "variant,",
+     "ini": 5.255,
+     "fin": 5.706,
+     "parrafo": 1
+    },
+    {
+     "texto": "any y string_view.",
+     "ini": 5.956,
+     "fin": 7.118,
+     "parrafo": 1
+    },
+    {
+     "texto": "Se llaman así porque le dan palabras al código para decir cosas comunes:",
+     "ini": 7.368,
+     "fin": 12.013,
+     "parrafo": 1
+    },
+    {
+     "texto": "puede que no haya nada,",
+     "ini": 12.263,
+     "fin": 13.747,
+     "parrafo": 1
+    },
+    {
+     "texto": "es una cosa u otra,",
+     "ini": 13.997,
+     "fin": 15.223,
+     "parrafo": 1
+    },
+    {
+     "texto": "es cualquier cosa,",
+     "ini": 15.473,
+     "fin": 16.634,
+     "parrafo": 1
+    },
+    {
+     "texto": "y solo estoy mirando este texto.",
+     "ini": 16.884,
+     "fin": 18.948,
+     "parrafo": 1
+    },
+    {
+     "texto": "optional guarda un valor que puede estar,",
+     "ini": 20.798,
+     "fin": 23.444,
+     "parrafo": 2
+    },
+    {
+     "texto": "o no estar.",
+     "ini": 23.694,
+     "fin": 24.403,
+     "parrafo": 2
+    },
+    {
+     "texto": "Antes,",
+     "ini": 24.653,
+     "fin": 25.04,
+     "parrafo": 2
+    },
+    {
+     "texto": "para decir no lo encontré,",
+     "ini": 25.29,
+     "fin": 26.968,
+     "parrafo": 2
+    },
+    {
+     "texto": "se usaban trucos:",
+     "ini": 27.218,
+     "fin": 28.315,
+     "parrafo": 2
+    },
+    {
+     "texto": "devolver cero,",
+     "ini": 28.565,
+     "fin": 29.468,
+     "parrafo": 2
+    },
+    {
+     "texto": "o menos uno,",
+     "ini": 29.718,
+     "fin": 30.492,
+     "parrafo": 2
+    },
+    {
+     "texto": "y esperar que todos recordaran el acuerdo.",
+     "ini": 30.742,
+     "fin": 33.452,
+     "parrafo": 2
+    },
+    {
+     "texto": "Con optional,",
+     "ini": 33.702,
+     "fin": 34.54,
+     "parrafo": 2
+    },
+    {
+     "texto": "find_age devuelve la edad de Ana,",
+     "ini": 34.79,
+     "fin": 37.048,
+     "parrafo": 2
+    },
+    {
+     "texto": "o nullopt,",
+     "ini": 37.298,
+     "fin": 37.944,
+     "parrafo": 2
+    },
+    {
+     "texto": "que significa nada.",
+     "ini": 38.194,
+     "fin": 39.419,
+     "parrafo": 2
+    },
+    {
+     "texto": "Y value_or te deja elegir un valor de reserva para cuando no hay nada.",
+     "ini": 39.669,
+     "fin": 44.185,
+     "parrafo": 2
+    },
+    {
+     "texto": "variant guarda una sola cosa,",
+     "ini": 45.185,
+     "fin": 46.992,
+     "parrafo": 3
+    },
+    {
+     "texto": "de una lista cerrada de tipos,",
+     "ini": 47.242,
+     "fin": 49.177,
+     "parrafo": 3
+    },
+    {
+     "texto": "y siempre sabe cuál tiene.",
+     "ini": 49.427,
+     "fin": 51.105,
+     "parrafo": 3
+    },
+    {
+     "texto": "Esta celda puede tener un entero o un texto.",
+     "ini": 51.355,
+     "fin": 54.194,
+     "parrafo": 3
+    },
+    {
+     "texto": "Si le pides el tipo equivocado,",
+     "ini": 54.444,
+     "fin": 56.444,
+     "parrafo": 3
+    },
+    {
+     "texto": "no te devuelve basura:",
+     "ini": 56.694,
+     "fin": 58.113,
+     "parrafo": 3
+    },
+    {
+     "texto": "lanza un error que puedes atrapar.",
+     "ini": 58.363,
+     "fin": 60.556,
+     "parrafo": 3
+    },
+    {
+     "texto": "any va más lejos:",
+     "ini": 60.806,
+     "fin": 61.903,
+     "parrafo": 3
+    },
+    {
+     "texto": "guarda un valor de casi cualquier tipo.",
+     "ini": 62.153,
+     "fin": 64.669,
+     "parrafo": 3
+    },
+    {
+     "texto": "Es flexible,",
+     "ini": 64.919,
+     "fin": 65.694,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero para sacarlo tienes que saber el tipo exacto,",
+     "ini": 65.944,
+     "fin": 69.169,
+     "parrafo": 3
+    },
+    {
+     "texto": "así que conviene usarlo poco.",
+     "ini": 69.419,
+     "fin": 71.29,
+     "parrafo": 3
+    },
+    {
+     "texto": "Y string_view:",
+     "ini": 72.29,
+     "fin": 73.194,
+     "parrafo": 4
+    },
+    {
+     "texto": "una ventana para mirar un texto sin copiarlo.",
+     "ini": 73.444,
+     "fin": 76.347,
+     "parrafo": 4
+    },
+    {
+     "texto": "Una función como count_spaces puede recibir un string o un texto entre comillas,",
+     "ini": 76.597,
+     "fin": 81.887,
+     "parrafo": 4
+    },
+    {
+     "texto": "y ninguno se copia.",
+     "ini": 82.137,
+     "fin": 83.363,
+     "parrafo": 4
+    },
+    {
+     "texto": "Pero una ventana no es dueña de lo que mira.",
+     "ini": 83.613,
+     "fin": 86.452,
+     "parrafo": 4
+    },
+    {
+     "texto": "Ser dueño significa ser el responsable de guardar ese texto en memoria,",
+     "ini": 86.702,
+     "fin": 91.282,
+     "parrafo": 4
+    },
+    {
+     "texto": "y de liberarlo al final.",
+     "ini": 91.532,
+     "fin": 93.081,
+     "parrafo": 4
+    },
+    {
+     "texto": "Aquí está el error común:",
+     "ini": 93.331,
+     "fin": 94.944,
+     "parrafo": 4
+    },
+    {
+     "texto": "make_greeting devuelve un string temporal,",
+     "ini": 95.194,
+     "fin": 97.839,
+     "parrafo": 4
+    },
+    {
+     "texto": "que se destruye al terminar la línea.",
+     "ini": 98.089,
+     "fin": 100.476,
+     "parrafo": 4
+    },
+    {
+     "texto": "La ventana se queda mirando memoria que ya se liberó.",
+     "ini": 100.726,
+     "fin": 104.145,
+     "parrafo": 4
+    },
+    {
+     "texto": "Compila sin avisos,",
+     "ini": 104.395,
+     "fin": 105.621,
+     "parrafo": 4
+    },
+    {
+     "texto": "pero el sanitizer de direcciones lo atrapa:",
+     "ini": 105.871,
+     "fin": 108.71,
+     "parrafo": 4
+    },
+    {
+     "texto": "uso de memoria después de liberarla.",
+     "ini": 108.96,
+     "fin": 111.282,
+     "parrafo": 4
+    },
+    {
+     "texto": "La regla es simple:",
+     "ini": 111.532,
+     "fin": 112.758,
+     "parrafo": 4
+    },
+    {
+     "texto": "el texto debe vivir más que la ventana.",
+     "ini": 113.008,
+     "fin": 115.524,
+     "parrafo": 4
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 516.1667,
+   "dur": 72.3667,
+   "voz_ini": 1.4,
+   "voz_fin": 71.065,
+   "clausulas": [
+    {
+     "texto": "Ahora vamos a ver dos regalos de la biblioteca estándar:",
+     "ini": 1.4,
+     "fin": 5.013,
+     "parrafo": 1
+    },
+    {
+     "texto": "filesystem,",
+     "ini": 5.263,
+     "fin": 6.037,
+     "parrafo": 1
+    },
+    {
+     "texto": "para trabajar con archivos y carpetas,",
+     "ini": 6.287,
+     "fin": 8.739,
+     "parrafo": 1
+    },
+    {
+     "texto": "y los algoritmos paralelos,",
+     "ini": 8.989,
+     "fin": 10.731,
+     "parrafo": 1
+    },
+    {
+     "texto": "para repartir trabajo entre los núcleos del procesador.",
+     "ini": 10.981,
+     "fin": 14.529,
+     "parrafo": 1
+    },
+    {
+     "texto": "Antes,",
+     "ini": 16.379,
+     "fin": 16.766,
+     "parrafo": 2
+    },
+    {
+     "texto": "para crear una carpeta o listar archivos,",
+     "ini": 17.016,
+     "fin": 19.661,
+     "parrafo": 2
+    },
+    {
+     "texto": "cada sistema operativo tenía su propia forma,",
+     "ini": 19.911,
+     "fin": 22.815,
+     "parrafo": 2
+    },
+    {
+     "texto": "o había que usar una librería externa.",
+     "ini": 23.065,
+     "fin": 25.516,
+     "parrafo": 2
+    },
+    {
+     "texto": "filesystem nació en la librería Boost,",
+     "ini": 25.766,
+     "fin": 28.218,
+     "parrafo": 2
+    },
+    {
+     "texto": "pasó por una especificación técnica de ISO,",
+     "ini": 28.468,
+     "fin": 31.242,
+     "parrafo": 2
+    },
+    {
+     "texto": "y en C++17 entró al estándar.",
+     "ini": 31.492,
+     "fin": 34.395,
+     "parrafo": 2
+    },
+    {
+     "texto": "Este programa crea la carpeta report,",
+     "ini": 34.645,
+     "fin": 37.032,
+     "parrafo": 2
+    },
+    {
+     "texto": "escribe un archivo,",
+     "ini": 37.282,
+     "fin": 38.508,
+     "parrafo": 2
+    },
+    {
+     "texto": "y lo lista con su tamaño:",
+     "ini": 38.758,
+     "fin": 40.371,
+     "parrafo": 2
+    },
+    {
+     "texto": "notes.txt,",
+     "ini": 40.621,
+     "fin": 42.169,
+     "parrafo": 2
+    },
+    {
+     "texto": "cinco bytes.",
+     "ini": 42.419,
+     "fin": 43.194,
+     "parrafo": 2
+    },
+    {
+     "texto": "Los algoritmos paralelos reciben un primer argumento nuevo:",
+     "ini": 44.194,
+     "fin": 48.0,
+     "parrafo": 3
+    },
+    {
+     "texto": "la política de ejecución.",
+     "ini": 48.25,
+     "fin": 49.863,
+     "parrafo": 3
+    },
+    {
+     "texto": "Con par,",
+     "ini": 50.113,
+     "fin": 50.629,
+     "parrafo": 3
+    },
+    {
+     "texto": "le das permiso a sort para repartir el trabajo en varios hilos,",
+     "ini": 50.879,
+     "fin": 54.944,
+     "parrafo": 3
+    },
+    {
+     "texto": "que son como varios trabajadores a la vez.",
+     "ini": 55.194,
+     "fin": 57.903,
+     "parrafo": 3
+    },
+    {
+     "texto": "Pero es un permiso,",
+     "ini": 58.153,
+     "fin": 59.379,
+     "parrafo": 3
+    },
+    {
+     "texto": "no una orden.",
+     "ini": 59.629,
+     "fin": 60.468,
+     "parrafo": 3
+    },
+    {
+     "texto": "En esta máquina,",
+     "ini": 60.718,
+     "fin": 61.75,
+     "parrafo": 3
+    },
+    {
+     "texto": "GCC sin la librería TBB compila y ordena bien,",
+     "ini": 62.0,
+     "fin": 65.613,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero usa un solo hilo.",
+     "ini": 65.863,
+     "fin": 67.282,
+     "parrafo": 3
+    },
+    {
+     "texto": "Antes de suponer que algo va más rápido,",
+     "ini": 67.532,
+     "fin": 70.113,
+     "parrafo": 3
+    },
+    {
+     "texto": "mídelo.",
+     "ini": 70.363,
+     "fin": 70.815,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 588.5334,
+   "dur": 62.2333,
+   "voz_ini": 1.4,
+   "voz_fin": 60.911,
+   "clausulas": [
+    {
+     "texto": "Ahora vamos a ver qué se eliminó en C++17,",
+     "ini": 1.4,
+     "fin": 5.142,
+     "parrafo": 1
+    },
+    {
+     "texto": "y qué quedó obsoleto:",
+     "ini": 5.392,
+     "fin": 6.747,
+     "parrafo": 1
+    },
+    {
+     "texto": "es decir,",
+     "ini": 6.997,
+     "fin": 7.577,
+     "parrafo": 1
+    },
+    {
+     "texto": "que todavía existe,",
+     "ini": 7.827,
+     "fin": 9.053,
+     "parrafo": 1
+    },
+    {
+     "texto": "pero ya no se recomienda.",
+     "ini": 9.303,
+     "fin": 10.916,
+     "parrafo": 1
+    },
+    {
+     "texto": "C++17 limpió la casa.",
+     "ini": 12.766,
+     "fin": 15.153,
+     "parrafo": 2
+    },
+    {
+     "texto": "Quitó auto_ptr,",
+     "ini": 15.403,
+     "fin": 16.694,
+     "parrafo": 2
+    },
+    {
+     "texto": "el puntero inteligente que ya había reemplazado unique_ptr.",
+     "ini": 16.944,
+     "fin": 20.944,
+     "parrafo": 2
+    },
+    {
+     "texto": "Quitó la palabra register,",
+     "ini": 21.194,
+     "fin": 22.871,
+     "parrafo": 2
+    },
+    {
+     "texto": "los trígrafos,",
+     "ini": 23.121,
+     "fin": 24.024,
+     "parrafo": 2
+    },
+    {
+     "texto": "random_shuffle,",
+     "ini": 24.274,
+     "fin": 25.177,
+     "parrafo": 2
+    },
+    {
+     "texto": "y las viejas especificaciones de excepciones dinámicas.",
+     "ini": 25.427,
+     "fin": 28.976,
+     "parrafo": 2
+    },
+    {
+     "texto": "Y quitó algo curioso:",
+     "ini": 29.226,
+     "fin": 30.581,
+     "parrafo": 2
+    },
+    {
+     "texto": "sumarle uno a un bool,",
+     "ini": 30.831,
+     "fin": 32.185,
+     "parrafo": 2
+    },
+    {
+     "texto": "un valor que solo puede ser verdadero o falso.",
+     "ini": 32.435,
+     "fin": 35.403,
+     "parrafo": 2
+    },
+    {
+     "texto": "En C++14 era solo un aviso.",
+     "ini": 35.653,
+     "fin": 38.234,
+     "parrafo": 2
+    },
+    {
+     "texto": "En C++17 es un error.",
+     "ini": 38.484,
+     "fin": 40.871,
+     "parrafo": 2
+    },
+    {
+     "texto": "Ojo:",
+     "ini": 41.871,
+     "fin": 42.129,
+     "parrafo": 3
+    },
+    {
+     "texto": "que el estándar quite algo no significa que tu compilador lo rechace al instante.",
+     "ini": 42.379,
+     "fin": 47.605,
+     "parrafo": 3
+    },
+    {
+     "texto": "GCC todavía acepta register y auto_ptr,",
+     "ini": 47.855,
+     "fin": 51.016,
+     "parrafo": 3
+    },
+    {
+     "texto": "pero con un aviso.",
+     "ini": 51.266,
+     "fin": 52.427,
+     "parrafo": 3
+    },
+    {
+     "texto": "Trata esos avisos como errores.",
+     "ini": 52.677,
+     "fin": 54.677,
+     "parrafo": 3
+    },
+    {
+     "texto": "Y entre lo obsoleto quedaron std::iterator,",
+     "ini": 54.927,
+     "fin": 58.089,
+     "parrafo": 3
+    },
+    {
+     "texto": "result_of y la cabecera codecvt.",
+     "ini": 58.339,
+     "fin": 60.661,
+     "parrafo": 3
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "inicio": 650.7667,
+   "dur": 45.0667,
+   "voz_ini": 1.4,
+   "voz_fin": 41.04,
+   "clausulas": [
+    {
+     "texto": "Para cerrar,",
+     "ini": 1.4,
+     "fin": 2.174,
+     "parrafo": 1
+    },
+    {
+     "texto": "volvamos a las dos hojas del principio.",
+     "ini": 2.424,
+     "fin": 4.94,
+     "parrafo": 1
+    },
+    {
+     "texto": "La de C++14 nombraba cada tipo y cada paso.",
+     "ini": 6.79,
+     "fin": 10.403,
+     "parrafo": 2
+    },
+    {
+     "texto": "La de C++17 dice lo mismo con menos palabras:",
+     "ini": 10.653,
+     "fin": 14.589,
+     "parrafo": 2
+    },
+    {
+     "texto": "desempaqueta con nombres claros,",
+     "ini": 14.839,
+     "fin": 16.903,
+     "parrafo": 2
+    },
+    {
+     "texto": "crea las variables justo donde se usan,",
+     "ini": 17.153,
+     "fin": 19.669,
+     "parrafo": 2
+    },
+    {
+     "texto": "y deja que el compilador deduzca lo obvio.",
+     "ini": 19.919,
+     "fin": 22.629,
+     "parrafo": 2
+    },
+    {
+     "texto": "Eso es menos ceremonia:",
+     "ini": 22.879,
+     "fin": 24.363,
+     "parrafo": 2
+    },
+    {
+     "texto": "no se trata de escribir menos por escribir menos,",
+     "ini": 24.613,
+     "fin": 27.774,
+     "parrafo": 2
+    },
+    {
+     "texto": "sino de que lo importante se vea.",
+     "ini": 28.024,
+     "fin": 30.153,
+     "parrafo": 2
+    },
+    {
+     "texto": "En el próximo expediente llega C++20,",
+     "ini": 31.153,
+     "fin": 34.315,
+     "parrafo": 3
+    },
+    {
+     "texto": "con cuatro grandes novedades:",
+     "ini": 34.565,
+     "fin": 36.435,
+     "parrafo": 3
+    },
+    {
+     "texto": "conceptos,",
+     "ini": 36.685,
+     "fin": 37.331,
+     "parrafo": 3
+    },
+    {
+     "texto": "rangos,",
+     "ini": 37.581,
+     "fin": 38.032,
+     "parrafo": 3
+    },
+    {
+     "texto": "módulos y corrutinas.",
+     "ini": 38.282,
+     "fin": 39.637,
+     "parrafo": 3
+    },
+    {
+     "texto": "Te espero ahí.",
+     "ini": 39.887,
+     "fin": 40.79,
+     "parrafo": 3
+    }
+   ]
+  }
+ ],
+ "provisional": true,
+ "total": 695.8334
+}

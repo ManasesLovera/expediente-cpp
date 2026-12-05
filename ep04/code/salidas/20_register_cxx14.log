@@ -1,0 +1,4 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 20_register.cpp -o 20_register
+[compilación: código 0]
+$ ./20_register
+[ejecución: código 0]

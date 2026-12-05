@@ -1,0 +1,7 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 01_before.cpp -o 01_before
+[compilación: código 0]
+$ ./01_before
+pear: 5
+apple = 3
+pear = 5
+[ejecución: código 0]

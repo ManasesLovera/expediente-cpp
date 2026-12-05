@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 07b_ctad_trap.cpp -o 07b_ctad_trap
+07b_ctad_trap.cpp: In function ‘int main()’:
+07b_ctad_trap.cpp:6:27: error: request for member ‘size’ in ‘names.std::vector<const char*, std::allocator<const char*> >::operator[](0)’, which is of non-class type ‘__gnu_cxx::__alloc_traits<std::allocator<const char*>, const char*>::value_type’ {aka ‘const char*’}
+    6 |     std::cout << names[0].size() << "\n";
+      |                           ^~~~
+[compilación: código 1]

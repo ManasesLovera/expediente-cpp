@@ -1,0 +1,5 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 06a_sum14.cpp -o 06a_sum14
+[compilación: código 0]
+$ ./06a_sum14
+10
+[ejecución: código 0]

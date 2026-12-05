@@ -1,0 +1,156 @@
+<style>
+  #s4-nout .res, #s4-eout .res { font-size: 40px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:16000px"></div>
+  <div class="o" style="left:4300px;top:860px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:120deg"></div>
+  <div class="o" style="left:7800px;top:-160px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-5deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. variables inline -->
+  <div class="o sheet shadow" id="s4-hold" style="left:660px;top:60px;width:620px;height:210px;rotate:-1deg">
+    <div class="mono meta">config.h · header</div>
+    <div class="code sm" data-src="08_inline/old/config.h" data-mark="3:s4-h3:red"></div>
+  </div>
+  <svg class="draw" id="s4-flechas" style="left:380px;top:270px" width="1160" height="160" viewBox="0 0 1160 160">
+    <path d="M580 10 C 440 60, 260 90, 120 150" stroke="#E0A526" stroke-width="8"/>
+    <path d="M580 10 C 720 60, 900 90, 1040 150" stroke="#E0A526" stroke-width="8"/>
+  </svg>
+  <div class="o sheet shadow" id="s4-main" style="left:140px;top:430px;width:560px;height:200px;rotate:-2deg">
+    <div class="mono meta">main.cpp</div>
+    <div class="code sm" data-src="08_inline/main.cpp" data-range="1-2"></div>
+  </div>
+  <div class="o sheet shadow" id="s4-users" style="left:1220px;top:430px;width:520px;height:160px;rotate:2deg">
+    <div class="mono meta">users.cpp</div>
+    <div class="code sm" data-src="08_inline/users.cpp" data-range="1-1"></div>
+  </div>
+  <div class="chip mono shadow red" id="s4-c1" style="left:200px;top:650px;rotate:-5deg;font-size:40px">max_users (copia 1)</div>
+  <div class="chip mono shadow red" id="s4-c2" style="left:1260px;top:610px;rotate:4deg;font-size:40px">max_users (copia 2)</div>
+  <div class="o slip shadow" id="s4-err" style="left:120px;top:750px;width:1700px;height:180px;rotate:-.4deg">
+    <div class="lab">g++ main.cpp users.cpp · enlazador · error</div>
+    <div class="log" data-log="08_inline_old.log" data-lines="2-2"></div>
+  </div>
+  <div class="stamp" id="s4-mult" style="left:1150px;top:900px;rotate:-5deg;font-size:60px">Definición múltiple</div>
+  <div class="o sheet shadow" id="s4-hnew" style="left:680px;top:40px;width:660px;height:220px;rotate:1deg">
+    <div class="mono meta">config.h · C++17</div>
+    <div class="code sm" data-src="08_inline/new/config.h" data-mark="3:s4-n3:blue"></div>
+  </div>
+  <div class="o slip out shadow" id="s4-nout" style="left:1400px;top:90px;width:460px;height:150px;rotate:3deg">
+    <div class="lab">Una sola variable</div>
+    <div class="res log" data-log="08_inline_new.log" data-lines="4-4"></div>
+  </div>
+
+  <!-- B. namespaces anidados -->
+  <div class="o big" id="s4-ape" style="left:2060px;top:70px;font-size:96px;line-height:1">namespace <span class="mustard">= apellido</span></div>
+  <div class="o sheet shadow" id="s4-nsold" style="left:2060px;top:250px;width:740px;height:390px;rotate:-1.2deg">
+    <div class="mono meta">09a_namespace14.cpp · C++14</div>
+    <div class="code sm" data-src="09a_namespace14.cpp" data-range="3-9"></div>
+  </div>
+  <svg class="draw" id="s4-nstacha" style="left:2100px;top:330px" width="660" height="280" viewBox="0 0 660 280">
+    <path d="M20 260 L640 20" stroke="#C8372D" stroke-width="10"/>
+  </svg>
+  <div class="o sheet shadow" id="s4-nsnew" style="left:2880px;top:300px;width:700px;height:240px;rotate:1deg">
+    <div class="mono meta">09_namespace.cpp · C++17</div>
+    <div class="code sm" data-src="09_namespace.cpp" data-range="3-5" data-mark="3:s4-ns3:blue"></div>
+  </div>
+  <div class="chip mono shadow blue" id="s4-full" style="left:2920px;top:620px;rotate:-3deg;font-size:44px">shop::cart::tax::rate</div>
+  <div class="o mono b paper-c" id="s4-llaves" style="left:2080px;top:700px;font-size:34px">tres pares de llaves <span class="mustard">→ una línea</span></div>
+
+  <!-- C. atributos -->
+  <div class="o big" id="s4-notas" style="left:4060px;top:60px;font-size:84px;line-height:1">[[ ]] <span class="mustard">= notas para el compilador</span></div>
+  <div class="o sheet shadow" id="s4-ncode" style="left:4040px;top:200px;width:1050px;height:480px;rotate:-1deg">
+    <div class="mono meta">10_nodiscard.cpp · C++17</div>
+    <div class="code sm" data-src="10_nodiscard.cpp" data-mark="3:s4-a3:blue,8:s4-a8:red"></div>
+  </div>
+  <div class="chip mono shadow" id="s4-mu" style="left:5150px;top:250px;rotate:5deg;font-size:44px">[[maybe_unused]]</div>
+  <div class="chip mono shadow" id="s4-ft" style="left:5170px;top:390px;rotate:-4deg;font-size:44px">[[fallthrough]]</div>
+  <div class="o slip shadow" id="s4-warn" style="left:4040px;top:730px;width:1840px;height:190px;rotate:.4deg">
+    <div class="lab">save("notes.txt") sin mirar la respuesta · g++ · aviso</div>
+    <div class="log" data-log="10_nodiscard.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp blue" id="s4-aviso" style="left:5420px;top:560px;rotate:-6deg;font-size:64px">Aviso</div>
+
+  <!-- D. copy elision garantizada -->
+  <div class="o sheet shadow" id="s4-ecode" style="left:6030px;top:40px;width:970px;height:790px;rotate:-.8deg">
+    <div class="mono meta">11_elision.cpp · Ticket</div>
+    <div class="code sm" data-src="11_elision.cpp" data-mark="5:s4-e5:red,6:s4-e6:red,10:s4-e10:blue,14:s4-e14:blue"></div>
+  </div>
+  <div class="chip mono shadow" id="s4-dentro" style="left:7070px;top:70px;rotate:-4deg;font-size:40px">fabricar adentro</div>
+  <svg class="draw" id="s4-copia" style="left:7380px;top:150px" width="200" height="120" viewBox="0 0 200 120">
+    <path d="M10 10 C 80 20, 140 50, 180 105" stroke="#E0A526" stroke-width="8"/>
+    <path d="M150 100 L182 108 L176 76" stroke="#E0A526" stroke-width="8"/>
+  </svg>
+  <div class="chip mono shadow" id="s4-fuera" style="left:7470px;top:260px;rotate:3deg;font-size:40px">copiar afuera</div>
+  <div class="o slip shadow" id="s4-x14" style="left:7030px;top:420px;width:880px;height:230px;rotate:.6deg">
+    <div class="lab">g++ -std=c++14 · error</div>
+    <div class="log" data-log="11_elision_cxx14.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp" id="s4-s14" style="left:7470px;top:600px;rotate:-7deg;font-size:56px">C++14</div>
+  <div class="o slip out shadow" id="s4-eout" style="left:7060px;top:720px;width:480px;height:150px;rotate:-2deg">
+    <div class="lab">g++ -std=c++17</div>
+    <div class="res log" data-log="11_elision.log" data-lines="4-4"></div>
+  </div>
+  <div class="stamp blue" id="s4-s17" style="left:7580px;top:820px;rotate:6deg;font-size:56px">C++17</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:3800px;top:900px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s4-fg1"></div></div>
+  <div class="tape" style="left:6000px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s4-rot">inline <span class="dot">·</span> shop::cart::tax <span class="dot">·</span> [[nodiscard]] <span class="dot">·</span> copy elision</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  // A. una variable en un header incluido por dos archivos
+  K.drop(tl, "hold", C[1], { rot: -4 });
+  K.draw(tl, "flechas", C[3], { dur: 0.8 });
+  K.drop(tl, "main", C[3] + 0.4, { rot: -6, gain: 0.5 });
+  K.drop(tl, "users", C[3] + 0.8, { rot: 6, gain: 0.5 });
+  K.mark(tl, "h3", C[5]);
+  K.drop(tl, "c1", C[6], { rot: -8, gain: 0.5 });
+  K.drop(tl, "c2", C[6] + 0.5, { rot: 8, gain: 0.5 });
+  K.slide(tl, "err", C[8], { from: "bottom", dist: 700, rot: 2 });
+  K.slam(tl, "mult", C[9]);
+  K.drop(tl, "hnew", C[10], { rot: 5 });
+  K.mark(tl, "n3", C[11]);
+  K.drop(tl, "nout", C[12], { rot: 6 });
+  // B. namespaces anidados
+  K.cam(tl, C[13] - 0.6, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.rise(tl, "ape", C[13] + 0.3);
+  K.drop(tl, "nsold", C[16], { rot: -4 });
+  K.drop(tl, "nsnew", C[17] + 0.2, { rot: 4 });
+  K.draw(tl, "nstacha", C[18], { dur: 0.6, sfx: "papel", gain: 0.5 });
+  K.mark(tl, "ns3", C[19]);
+  K.drop(tl, "full", C[20], { rot: -6 });
+  K.rise(tl, "llaves", C[20] + 0.6);
+  // C. atributos
+  K.cam(tl, C[21] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.rise(tl, "notas", C[21] + 0.2);
+  K.drop(tl, "ncode", C[23] - 0.3, { rot: -4 });
+  K.mark(tl, "a3", C[24]);
+  K.mark(tl, "a8", C[26]);
+  K.slide(tl, "warn", C[27] - 0.2, { from: "bottom", dist: 700, rot: -2 });
+  K.slam(tl, "aviso", C[27] + 0.6);
+  K.drop(tl, "mu", C[28], { rot: 8 });
+  K.drop(tl, "ft", C[31], { rot: -8 });
+  // D. copy elision garantizada
+  K.cam(tl, C[33] - 0.6, { x: 6960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "ecode", C[33] + 0.2, { rot: -4 });
+  K.drop(tl, "dentro", C[35], { rot: -6 });
+  K.draw(tl, "copia", C[36], { dur: 0.6 });
+  K.drop(tl, "fuera", C[36] + 0.5, { rot: 6 });
+  K.mark(tl, "e5", C[39]);
+  K.mark(tl, "e6", C[39] + 0.6);
+  K.slide(tl, "x14", C[41] - 0.3, { from: "right", dist: 900, rot: 3 });
+  K.slam(tl, "s14", C[41] + 0.6);
+  K.mark(tl, "e10", C[43]);
+  K.mark(tl, "e14", C[43] + 0.8);
+  K.drop(tl, "eout", C[44], { rot: -6 });
+  K.slam(tl, "s17", C[44] + 0.7);
+</script>

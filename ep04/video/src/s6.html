@@ -1,0 +1,105 @@
+<style>
+  #s6-out .res { font-size: 40px; }
+  #s6-pout .res { font-size: 48px; }
+  #s6-cfg .src { font-family: "Courier Prime", monospace; font-weight: 700; font-size: 30px; white-space: pre; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:12000px"></div>
+  <div class="o" style="left:3800px;top:900px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:300deg"></div>
+  <div class="o" style="left:1700px;top:-170px;width:600px;height:24px;background:#E0A526;border-radius:3px;rotate:-6deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. de dónde viene filesystem -->
+  <div class="o photo shadow" id="s6-foto" style="left:80px;top:80px;width:760px;rotate:-2deg">
+    <img src="../assets/img/fichero.jpg" alt="Fichero de madera de una biblioteca" />
+    <div class="cap" style="font-size:30px">Carpetas y archivos, en papel</div>
+  </div>
+  <div class="o credit" data-layout-ignore id="s6-fcred" style="left:90px;top:790px;width:760px">Foto: MarkBuckawicki · CC0 (Wikimedia Commons)</div>
+  <div class="o note" id="s6-cada" style="left:950px;top:90px;width:900px">antes: <span class="mustard">cada sistema operativo, su propia forma</span></div>
+  <div class="chip mono shadow" id="s6-b1" style="left:980px;top:270px;rotate:-3deg;font-size:48px">Boost.Filesystem</div>
+  <svg class="draw" id="s6-fl" style="left:1180px;top:350px" width="140" height="300" viewBox="0 0 140 300">
+    <path d="M40 10 C 70 50, 70 80, 50 120" stroke="#E0A526" stroke-width="8"/>
+    <path d="M50 180 C 70 220, 80 250, 70 290" stroke="#E0A526" stroke-width="8"/>
+  </svg>
+  <div class="chip mono shadow" id="s6-b2" style="left:1000px;top:480px;rotate:2deg;font-size:48px">ISO/IEC TS 18822:2015</div>
+  <div class="stamp blue" id="s6-b3" style="left:1120px;top:680px;rotate:-5deg;font-size:76px">C++17</div>
+
+  <!-- A2. el programa -->
+  <div class="o sheet shadow" id="s6-fcode" style="left:2040px;top:60px;width:980px;height:720px;rotate:-1deg">
+    <div class="mono meta">17_filesystem.cpp · C++17</div>
+    <div class="code sm" data-src="17_filesystem.cpp" data-mark="8:s6-f8:blue,9:s6-f9:blue,11:s6-f11:blue"></div>
+  </div>
+  <div class="o photo shadow" id="s6-cajon" style="left:3100px;top:330px;width:760px;rotate:2deg">
+    <img src="../assets/img/cajon_fichas.jpg" alt="Cajón de fichas de catálogo" />
+  </div>
+  <div class="o credit" data-layout-ignore id="s6-ccred" style="left:3110px;top:880px;width:760px">Foto: Michael Holley · dominio público (Wikimedia Commons)</div>
+  <div class="o slip out shadow" id="s6-out" style="left:3080px;top:110px;width:700px;height:160px;rotate:-2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="17_filesystem.log" data-lines="4-4"></div>
+  </div>
+
+  <!-- B. algoritmos paralelos -->
+  <div class="o sheet shadow" id="s6-pcode" style="left:4040px;top:50px;width:1050px;height:720px;rotate:1deg">
+    <div class="mono meta">18_parallel.cpp · C++17</div>
+    <div class="code sm" data-src="18_parallel.cpp" data-mark="9:s6-p9:blue"></div>
+  </div>
+  <div class="chip mono shadow" id="s6-seq" style="left:5160px;top:70px;rotate:-4deg;font-size:48px">seq</div>
+  <div class="chip mono shadow blue" id="s6-par" style="left:5400px;top:80px;rotate:3deg;font-size:48px">par</div>
+  <div class="chip mono shadow" id="s6-pu" style="left:5250px;top:190px;rotate:-2deg;font-size:48px">par_unseq</div>
+  <div class="o note" id="s6-perm" style="left:5160px;top:330px;width:740px"><span class="mustard">par</span> = permiso para usar varios hilos, no una orden</div>
+  <div class="o slip out shadow" id="s6-pout" style="left:5180px;top:500px;width:420px;height:160px;rotate:2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="18_parallel.log" data-lines="4-4"></div>
+  </div>
+  <div class="stamp" id="s6-hilo" style="left:5640px;top:540px;rotate:-6deg;font-size:62px">1 hilo</div>
+  <div class="o slip shadow" id="s6-cfg" style="left:4040px;top:810px;width:1840px;height:150px;rotate:-.3deg">
+    <div class="lab">GCC 15 · bits/c++config.h, línea 937 · sin TBB instalada: backend serie</div>
+    <div class="src">#  define _GLIBCXX_USE_TBB_PAR_BACKEND __has_include(&lt;tbb/tbb.h&gt;)</div>
+  </div>
+  <div class="stamp blue" id="s6-mide" style="left:5600px;top:680px;rotate:5deg;font-size:56px">Mídelo</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1780px;top:930px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s6-fg1"></div></div>
+  <div class="tape" style="left:3900px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s6-rot">std::filesystem <span class="dot">·</span> std::execution::par</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  // A. origen
+  K.drop(tl, "foto", C[0] - 0.3, { rot: -6 });
+  K.fade(tl, "fcred", C[0] + 0.4);
+  K.rise(tl, "cada", C[2]);
+  K.drop(tl, "b1", C[4], { rot: -6 });
+  K.draw(tl, "fl", C[5] - 0.3, { dur: 0.6 });
+  K.drop(tl, "b2", C[5], { rot: 6 });
+  K.slam(tl, "b3", C[6] + 0.3);
+  // A2. el programa
+  K.cam(tl, C[7] - 0.6, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "fcode", C[7] - 0.2, { rot: -4 });
+  K.mark(tl, "f8", C[7] + 0.6);
+  K.mark(tl, "f9", C[8]);
+  K.mark(tl, "f11", C[9]);
+  K.drop(tl, "cajon", C[9] + 0.3, { rot: 6 });
+  K.fade(tl, "ccred", C[9] + 0.9);
+  K.drop(tl, "out", C[10], { rot: -6 });
+  // B. algoritmos paralelos
+  K.cam(tl, C[12] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "pcode", C[12], { rot: 4 });
+  K.drop(tl, "seq", C[13], { rot: -8, gain: 0.5 });
+  K.drop(tl, "par", C[13] + 0.4, { rot: 8, gain: 0.5 });
+  K.drop(tl, "pu", C[13] + 0.8, { rot: -6, gain: 0.5 });
+  K.mark(tl, "p9", C[14]);
+  K.rise(tl, "perm", C[17]);
+  K.drop(tl, "pout", C[19], { rot: 6 });
+  K.slide(tl, "cfg", C[20], { from: "bottom", dist: 700, rot: 2 });
+  K.slam(tl, "hilo", C[21]);
+  K.slam(tl, "mide", C[23] - 0.2);
+</script>

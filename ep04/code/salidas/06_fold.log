@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 06_fold.cpp -o 06_fold
+[compilación: código 0]
+$ ./06_fold
+10
+[ejecución: código 0]

@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 11_elision.cpp -o 11_elision
+[compilación: código 0]
+$ ./11_elision
+ticket ready
+[ejecución: código 0]

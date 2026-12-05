@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 04_if_init.cpp -o 04_if_init
+[compilación: código 0]
+$ ./04_if_init
+apples: 3
+[ejecución: código 0]

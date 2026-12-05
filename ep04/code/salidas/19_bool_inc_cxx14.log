@@ -1,0 +1,8 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 19_bool_inc.cpp -o 19_bool_inc
+19_bool_inc.cpp: In function ‘int main()’:
+19_bool_inc.cpp:3:5: warning: use of an operand of type ‘bool’ in ‘operator++’ is deprecated [-Wdeprecated]
+    3 |     ready++;
+      |     ^~~~~
+[compilación: código 0]
+$ ./19_bool_inc
+[ejecución: código 1]

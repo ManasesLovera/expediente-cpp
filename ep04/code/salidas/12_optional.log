@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 12_optional.cpp -o 12_optional
+[compilación: código 0]
+$ ./12_optional
+Ana: 31
+Luis: 0
+[ejecución: código 0]

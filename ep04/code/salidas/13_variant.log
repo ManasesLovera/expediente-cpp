@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 13_variant.cpp -o 13_variant
+[compilación: código 0]
+$ ./13_variant
+hello
+error: std::get: wrong index for variant
+[ejecución: código 0]

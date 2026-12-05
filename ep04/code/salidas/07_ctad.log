@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 07_ctad.cpp -o 07_ctad
+[compilación: código 0]
+$ ./07_ctad
+14 3
+[ejecución: código 0]

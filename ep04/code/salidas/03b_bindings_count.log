@@ -1,0 +1,7 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 03b_bindings_count.cpp -o 03b_bindings_count
+03b_bindings_count.cpp: In function ‘int main()’:
+03b_bindings_count.cpp:9:10: error: 3 names provided for structured binding
+    9 |     auto [name, score, rank] = best_player();
+      |          ^~~~~~~~~~~~~~~~~~~
+03b_bindings_count.cpp:9:10: note: while ‘std::pair<std::__cxx11::basic_string<char>, int>’ decomposes into 2 elements
+[compilación: código 1]

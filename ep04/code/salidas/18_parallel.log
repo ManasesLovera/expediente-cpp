@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 18_parallel.cpp -o 18_parallel
+[compilación: código 0]
+$ ./18_parallel
+1 3 5 7 9 
+[ejecución: código 0]

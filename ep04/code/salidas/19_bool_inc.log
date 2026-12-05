@@ -1,0 +1,6 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 19_bool_inc.cpp -o 19_bool_inc
+19_bool_inc.cpp: In function ‘int main()’:
+19_bool_inc.cpp:3:5: error: use of an operand of type ‘bool’ in ‘operator++’ is forbidden in C++17
+    3 |     ready++;
+      |     ^~~~~
+[compilación: código 1]

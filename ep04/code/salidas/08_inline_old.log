@@ -1,0 +1,4 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic -Iold main.cpp users.cpp -o users
+/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cceVQjud.o:(.data+0x0): multiple definition of `max_users'; /tmp/ccJglpgj.o:(.data+0x0): first defined here
+collect2: error: ld returned 1 exit status
+[compilación: código 1]

@@ -1,0 +1,1 @@
+Empecemos por tres herramientas para desempaquetar datos y tomar decisiones: los structured bindings, el if con inicializador y el if constexpr. Las tres resuelven lo mismo: código que da vueltas para decir algo simple.

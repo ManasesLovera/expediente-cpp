@@ -1,0 +1,11 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 10_nodiscard.cpp -o 10_nodiscard
+10_nodiscard.cpp: In function ‘int main()’:
+10_nodiscard.cpp:8:9: warning: ignoring return value of ‘bool save(const std::string&)’, declared with attribute ‘nodiscard’ [-Wunused-result]
+    8 |     save("notes.txt");
+      |     ~~~~^~~~~~~~~~~~~
+10_nodiscard.cpp:3:20: note: declared here
+    3 | [[nodiscard]] bool save(const std::string& file) {
+      |                    ^~~~
+[compilación: código 0]
+$ ./10_nodiscard
+[ejecución: código 0]

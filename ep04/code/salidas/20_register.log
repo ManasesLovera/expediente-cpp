@@ -1,0 +1,8 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 20_register.cpp -o 20_register
+20_register.cpp: In function ‘int main()’:
+20_register.cpp:2:18: warning: ISO C++17 does not allow ‘register’ storage class specifier [-Wregister]
+    2 |     register int counter = 0;
+      |                  ^~~~~~~
+[compilación: código 0]
+$ ./20_register
+[ejecución: código 0]

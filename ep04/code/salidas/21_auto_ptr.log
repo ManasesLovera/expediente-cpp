@@ -1,0 +1,13 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 21_auto_ptr.cpp -o 21_auto_ptr
+21_auto_ptr.cpp: In function ‘int main()’:
+21_auto_ptr.cpp:4:10: warning: ‘template<class> class std::auto_ptr’ is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+    4 |     std::auto_ptr<int> p(new int(7));
+      |          ^~~~~~~~
+In file included from /usr/include/c++/15/memory:80,
+                 from 21_auto_ptr.cpp:1:
+/usr/include/c++/15/bits/unique_ptr.h:58:28: note: declared here
+   58 |   template<typename> class auto_ptr;
+      |                            ^~~~~~~~
+[compilación: código 0]
+$ ./21_auto_ptr
+[ejecución: código 0]

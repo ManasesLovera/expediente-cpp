@@ -1,0 +1,5 @@
+$ g++ -std=c++17 -Wall -Wextra -pedantic 14_any.cpp -o 14_any
+[compilación: código 0]
+$ ./14_any
+seven
+[ejecución: código 0]
