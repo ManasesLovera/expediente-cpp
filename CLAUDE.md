@@ -19,5 +19,7 @@ de YouTube. El contexto completo está en `PROYECTO.md`.
   hacer cambios fuera del episodio (los assets con licencia verificada no requieren permiso).
 - Pedir permiso antes de usar `sudo`.
 - Reverificar las notas técnicas de `PROYECTO.md` (fechadas en diciembre 2026).
+- Commits: nunca agregar a Claude como co-autor (sin `Co-Authored-By: Claude` ni
+  líneas de atribución a Claude en commits o PR).
 
 @PROYECTO.md
