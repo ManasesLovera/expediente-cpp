@@ -1,0 +1,1 @@
+shared_ptr permite varios dueños, y lleva la cuenta. Dentro de las llaves hay dos; al salir, queda uno. Cuando la cuenta llega a cero, el objeto se libera. Y el viejo auto_ptr, que al copiarse pasaba la propiedad sin avisar, queda obsoleto en C++11. GCC ya lo dice: usa unique_ptr.

@@ -1,0 +1,5 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 07_lambda.cpp -o 07_lambda
+[compilación: código 0]
+$ ./07_lambda
+9 2
+[ejecución: código 0]

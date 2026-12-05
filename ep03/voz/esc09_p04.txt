@@ -1,0 +1,1 @@
+Compilado como C++14, todo funciona. Compilado como C++11, el mismo archivo falla: el retorno deducido, el bucle en constexpr, auto en la lambda, make_unique y el separador de dígitos son errores. Los literales binarios y las plantillas de variables dan avisos.

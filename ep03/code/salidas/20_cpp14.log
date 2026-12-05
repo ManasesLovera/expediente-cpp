@@ -1,0 +1,5 @@
+$ g++ -std=c++14 -Wall -Wextra -pedantic 20_cpp14.cpp -o 20_cpp14
+[compilación: código 0]
+$ ./20_cpp14
+20 2.5 10 3.14159 1000000
+[ejecución: código 0]

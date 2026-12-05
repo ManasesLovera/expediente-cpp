@@ -1,0 +1,11 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 15_override.cpp -o 15_override
+15_override.cpp:8:12: error: ‘double Circulo::area()’ marked ‘override’, but does not override
+    8 |     double area() override { return 3.14 * r * r; }
+      |            ^~~~
+15_override.cpp:2:20: warning: ‘virtual double Figura::area() const’ was hidden [-Woverloaded-virtual=]
+    2 |     virtual double area() const { return 0; }
+      |                    ^~~~
+15_override.cpp:8:12: note:   by ‘double Circulo::area()’
+    8 |     double area() override { return 3.14 * r * r; }
+      |            ^~~~
+[compilación: código 1]

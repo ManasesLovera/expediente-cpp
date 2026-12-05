@@ -1,0 +1,68 @@
+$ g++ -std=c++03 -Wall -Wextra -pedantic 02_despues.cpp -o 02_despues
+02_despues.cpp: In function ‘int main()’:
+02_despues.cpp:5:23: warning: extended initializer lists only available with ‘-std=c++11’ or ‘-std=gnu++11’ [-Wc++11-extensions]
+    5 |     std::vector<int> v{3, 1, 2};
+      |                       ^
+02_despues.cpp:5:22: error: in C++98 ‘v’ must be initialized by constructor, not by ‘{...}’
+    5 |     std::vector<int> v{3, 1, 2};
+      |                      ^
+02_despues.cpp:5:31: error: no matching function for call to ‘std::vector<int>::vector(<brace-enclosed initializer list>)’
+    5 |     std::vector<int> v{3, 1, 2};
+      |                               ^
+02_despues.cpp:5:31: note: there are 5 candidates
+In file included from /usr/include/c++/15/vector:68,
+                 from 02_despues.cpp:2:
+/usr/include/c++/15/bits/stl_vector.h:756:9: note: candidate 1: ‘template<class _InputIterator> std::vector<_Tp, _Alloc>::vector(_InputIterator, _InputIterator, const allocator_type&) [with _Tp = int; _Alloc = std::allocator<int>]’
+  756 |         vector(_InputIterator __first, _InputIterator __last,
+      |         ^~~~~~
+/usr/include/c++/15/bits/stl_vector.h:756:9: note: template argument deduction/substitution failed:
+02_despues.cpp:5:30: note:   cannot convert ‘2’ (type ‘int’) to type ‘const std::vector<int>::allocator_type&’ {aka ‘const std::allocator<int>&’}
+    5 |     std::vector<int> v{3, 1, 2};
+      |                              ^
+/usr/include/c++/15/bits/stl_vector.h:631:7: note: candidate 2: ‘std::vector<_Tp, _Alloc>::vector(const std::vector<_Tp, _Alloc>&) [with _Tp = int; _Alloc = std::allocator<int>]’
+  631 |       vector(const vector& __x)
+      |       ^~~~~~
+/usr/include/c++/15/bits/stl_vector.h:631:7: note: candidate expects 1 argument, 3 provided
+/usr/include/c++/15/bits/stl_vector.h:613:7: note: candidate 3: ‘std::vector<_Tp, _Alloc>::vector(size_type, const value_type&, const allocator_type&) [with _Tp = int; _Alloc = std::allocator<int>; size_type = long unsigned int; value_type = int; allocator_type = std::allocator<int>]’
+  613 |       vector(size_type __n, const value_type& __value = value_type(),
+      |       ^~~~~~
+/usr/include/c++/15/bits/stl_vector.h:614:36: note: no known conversion for argument 3 from ‘int’ to ‘const std::vector<int>::allocator_type&’ {aka ‘const std::allocator<int>&’}
+  614 |              const allocator_type& __a = allocator_type())
+      |              ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/15/bits/stl_vector.h:572:7: note: candidate 4: ‘std::vector<_Tp, _Alloc>::vector(const allocator_type&) [with _Tp = int; _Alloc = std::allocator<int>; allocator_type = std::allocator<int>]’
+  572 |       vector(const allocator_type& __a) _GLIBCXX_NOEXCEPT
+      |       ^~~~~~
+/usr/include/c++/15/bits/stl_vector.h:572:7: note: candidate expects 1 argument, 3 provided
+/usr/include/c++/15/bits/stl_vector.h:563:7: note: candidate 5: ‘std::vector<_Tp, _Alloc>::vector() [with _Tp = int; _Alloc = std::allocator<int>]’
+  563 |       vector() { }
+      |       ^~~~~~
+/usr/include/c++/15/bits/stl_vector.h:563:7: note: candidate expects 0 arguments, 3 provided
+02_despues.cpp:7:10: warning: ‘auto’ changes meaning in C++11; please remove it [-Wc++11-compat]
+    7 |     for (auto x : v)
+      |          ^~~~
+      |          ----
+02_despues.cpp:7:15: error: ‘x’ does not name a type
+    7 |     for (auto x : v)
+      |               ^
+02_despues.cpp:8:19: error: expected ‘;’ before ‘std’
+    8 |         suma += x;
+      |                   ^
+      |                   ;
+    9 |     std::cout << suma << '\n';
+      |     ~~~            
+02_despues.cpp:10:1: error: expected primary-expression before ‘}’ token
+   10 | }
+      | ^
+02_despues.cpp:9:31: error: expected ‘)’ before ‘}’ token
+    9 |     std::cout << suma << '\n';
+      |                               ^
+      |                               )
+   10 | }
+      | ~                              
+02_despues.cpp:7:9: note: to match this ‘(’
+    7 |     for (auto x : v)
+      |         ^
+02_despues.cpp:10:1: error: expected primary-expression before ‘}’ token
+   10 | }
+      | ^
+[compilación: código 1]

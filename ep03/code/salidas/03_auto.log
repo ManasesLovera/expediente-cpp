@@ -1,0 +1,7 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 03_auto.cpp -o 03_auto
+[compilación: código 0]
+$ ./03_auto
+Ana 31
+Luis 27
+31
+[ejecución: código 0]

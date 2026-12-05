@@ -1,0 +1,1 @@
+Ahora vamos a ver la biblioteca nueva de ce más más once: estándar arréi, anórderd máp, y las herramientas de concurrencia: zréd, miútex y fiúcher. Resuelven algo que ce más más noventa y ocho no tenía: tablas hash estándar, y una forma estándar de usar varios hilos.

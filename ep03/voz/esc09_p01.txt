@@ -1,0 +1,1 @@
+Ahora vamos a hablar de C++14, el estándar que llegó tres años después. No es una revolución: completa y pule lo que empezó C++11.

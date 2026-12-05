@@ -1,0 +1,5 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic -pthread 19_sin_join.cpp -o 19_sin_join
+[compilación: código 0]
+$ ./19_sin_join
+terminate called without an active exception
+[ejecución: código 134]

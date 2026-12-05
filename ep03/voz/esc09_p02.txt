@@ -1,0 +1,1 @@
+Las lambdas se vuelven genéricas: con auto en los parámetros, mayor sirve para enteros o decimales. Y las funciones deducen su tipo de retorno: doble devuelve int, sin decirlo.

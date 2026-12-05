@@ -1,0 +1,1 @@
+Ahora vamos a hablar de mover en vez de copiar: ar váliu réferenses y múv semántics, es decir, referencias a valores temporales y semántica de movimiento. Resuelven un costo escondido: copias enormes de objetos que nadie iba a volver a usar.

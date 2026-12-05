@@ -1,0 +1,1 @@
+Durante años, el nuevo estándar tuvo un nombre provisional: C++0x, porque se esperaba publicarlo antes de dos mil diez. Se aprobó en agosto de dos mil once, como estándar internacional ISO. Llegaba trece años después de C++98.

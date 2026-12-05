@@ -1,0 +1,1 @@
+Antes, el tipo del iterador ocupaba media línea, NULL era un cero, y cada new necesitaba su delete. Después, el compilador deduce, nullptr es un puntero, y la memoria tiene dueño. El lenguaje es el mismo; lo que cambió es cuánto trabajo hace el compilador por ti.

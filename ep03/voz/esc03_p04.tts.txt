@@ -1,0 +1,1 @@
+Ínum clás crea enumeraciones con su propio ámbito. Sus nombres no chocan con los de otros ínums, y no se convierten solas a entero: si quieres el número, lo pides con státic cást.

@@ -1,0 +1,1 @@
+Ahora vamos a ver la memoria sin dilít: iuník pointer y shérd pointer, los punteros inteligentes. Resuelven el problema que abrió el episodio anterior: memoria que se pide, y nunca se devuelve.

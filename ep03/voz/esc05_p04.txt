@@ -1,0 +1,1 @@
+Y ahí está el error común: seguir usando el objeto después de moverlo. En GCC este string quedó vacío, pero el estándar solo promete un estado válido y no especificado. Después de std::move, asígnale un valor nuevo, o no lo toques.

@@ -1,0 +1,1 @@
+En C++98, para ordenar de mayor a menor necesitabas una función, o un objeto función, definido lejos de donde se usaba. En C++11 lo escribes en el mismo lugar: corchetes, parámetros y cuerpo. sort recibe la lambda, y el número más grande, el nueve, queda primero.

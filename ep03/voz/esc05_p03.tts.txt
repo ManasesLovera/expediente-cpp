@@ -1,0 +1,1 @@
+Aquí, un estring de un millón de caracteres entra dos veces en un vector. La primera vez se copia completo. La segunda, estándar múv lo convierte en un valor que se puede mover, y el vector solo toma su memoria interna. La salida lo confirma: el vector guarda un millón, y el estring original, cero.

@@ -1,0 +1,1 @@
+Óuver ráid protege contra un error silencioso. Aquí, Círculo quiere redefinir área, pero olvidó el cónst. Sin óuver ráid, sería otra función distinta, y nadie se enteraría. Con óuver ráid, el compilador avisa: está marcada óuver ráid, pero no redefine nada. Y final impide que alguien herede de Círculo.

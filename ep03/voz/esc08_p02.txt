@@ -1,0 +1,1 @@
+std::array es un arreglo de tamaño fijo que conoce su tamaño. unordered_map es una tabla hash: busca por clave, sin mantener un orden.

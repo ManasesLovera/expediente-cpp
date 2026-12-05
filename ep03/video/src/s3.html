@@ -1,0 +1,123 @@
+<style>
+  #s3-out .res, #s3-eout .res { font-size: 40px; }
+  #s3-largo { font-size: 34px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:16000px"></div>
+  <div class="o" style="left:4300px;top:860px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:120deg"></div>
+  <div class="o" style="left:7800px;top:-160px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-5deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. auto, decltype, range-for -->
+  <div class="o sheet shadow" id="s3-code" style="left:90px;top:70px;width:1200px;height:620px;rotate:-1deg">
+    <div class="mono meta">03_auto.cpp · C++11</div>
+    <div class="code sm" data-src="03_auto.cpp" data-mark="6:s3-m6,7:s3-m7:blue,8:s3-m8:blue,9:s3-m9"></div>
+  </div>
+  <div class="o paper p2 shadow mono b" id="s3-largo" style="left:1340px;top:120px;width:520px;padding:20px 26px;rotate:2deg;white-space:normal">std::map&lt;std::string, int&gt;::iterator</div>
+  <svg class="draw" id="s3-tl" style="left:1340px;top:110px" width="520" height="150" viewBox="0 0 520 150">
+    <path d="M10 130 L510 20" stroke="#C8372D" stroke-width="10"/>
+  </svg>
+  <div class="chip mono shadow blue" id="s3-auto" style="left:1460px;top:330px;rotate:-4deg;font-size:64px">auto</div>
+  <div class="o note" id="s3-dt" style="left:1340px;top:470px;width:520px">decltype: el tipo de una expresión, sin evaluarla</div>
+  <div class="o slip out shadow" id="s3-out" style="left:1380px;top:700px;width:420px;height:230px;rotate:2deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="03_auto.log" data-lines="4-6"></div>
+  </div>
+  <div class="o mono b paper-c" id="s3-rango" style="left:140px;top:760px;font-size:38px">for de rango: sin iteradores a la vista</div>
+
+  <!-- B. nullptr -->
+  <div class="o sheet shadow" id="s3-ncode" style="left:2080px;top:70px;width:1080px;height:560px;rotate:1deg">
+    <div class="mono meta">04_nullptr.cpp · C++11</div>
+    <div class="code sm" data-src="04_nullptr.cpp" data-mark="8:s3-n8:blue,9:s3-n9:blue,10:s3-n10:red"></div>
+  </div>
+  <div class="o big" id="s3-null" style="left:3240px;top:90px;font-size:110px;line-height:1">NULL<br/><span class="mustard" style="font-size:64px">= un cero disfrazado</span></div>
+  <div class="o mono b paper-c" id="s3-impl" style="left:3250px;top:330px;width:660px;font-size:34px;white-space:normal">su definición depende de la implementación</div>
+  <div class="o slip shadow" id="s3-amb" style="left:2080px;top:690px;width:1600px;height:170px;rotate:-.6deg">
+    <div class="lab">g++ · error</div>
+    <div class="log" data-log="04_nullptr.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp" id="s3-ambS" style="left:3420px;top:470px;rotate:-7deg;font-size:70px">Ambigua</div>
+
+  <!-- C. enum class -->
+  <div class="o sheet shadow" id="s3-ecode" style="left:4080px;top:80px;width:1290px;height:560px;rotate:-1deg">
+    <div class="mono meta">05_enum.cpp · C++11</div>
+    <div class="code sm" data-src="05_enum.cpp" data-mark="4:s3-e4:blue,8:s3-e8:red,10:s3-e10"></div>
+  </div>
+  <div class="o slip out shadow" id="s3-eout" style="left:5450px;top:120px;width:360px;height:170px;rotate:3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="05_enum.log" data-lines="4-4"></div>
+  </div>
+  <div class="chip mono shadow blue" id="s3-amb1" style="left:5420px;top:360px;rotate:-3deg">Estado::rojo</div>
+  <div class="o note" id="s3-amb1N" style="left:5440px;top:480px;width:420px">ámbito propio: sin choque de nombres</div>
+  <div class="o mono b paper-c" id="s3-cast" style="left:4120px;top:720px;font-size:40px">¿el número? <span class="mustard">static_cast&lt;int&gt;(e)</span></div>
+
+  <!-- D. llaves -->
+  <div class="o sheet shadow" id="s3-lcode" style="left:6100px;top:90px;width:1060px;height:330px;rotate:1deg">
+    <div class="mono meta">06_llaves.cpp · C++11</div>
+    <div class="code" data-src="06_llaves.cpp" data-mark="2:s3-l2:blue,3:s3-l3:red"></div>
+  </div>
+  <div class="o big" id="s3-ig" style="left:7280px;top:190px;font-size:96px;line-height:1.05">= <span class="mustard">3.7 → 3</span><br/>{ } <span class="red">error</span></div>
+  <div class="o slip shadow" id="s3-nar" style="left:6100px;top:500px;width:1700px;height:170px;rotate:-.5deg">
+    <div class="lab">g++ · error</div>
+    <div class="log" data-log="06_llaves.log" data-lines="3-3"></div>
+  </div>
+  <div class="stamp" id="s3-est" style="left:6200px;top:740px;rotate:-6deg;font-size:70px">Estrechamiento</div>
+  <div class="o serif-i paper-c" id="s3-comun" style="left:7000px;top:760px;width:860px;font-size:50px;line-height:1.15">llaves e igual no son lo mismo</div>
+  <div class="chip mono shadow" id="s3-v" style="left:7120px;top:30px;rotate:-4deg">vector&lt;int&gt; v{3, 1, 2}</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:3800px;top:900px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s3-fg1"></div></div>
+  <div class="tape" style="left:6000px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s3-rot">auto <span class="dot">·</span> decltype <span class="dot">·</span> nullptr <span class="dot">·</span> enum class <span class="dot">·</span> { }</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "code", C[0] - 0.3, { rot: -4 });
+  K.mark(tl, "m7", C[3]);
+  K.drop(tl, "largo", C[4], { rot: 6 });
+  K.draw(tl, "tl", C[5] - 0.2, { dur: 0.6 });
+  K.drop(tl, "auto", C[5] + 0.2, { rot: -8 });
+  K.mark(tl, "m8", C[6]);
+  K.rise(tl, "dt", C[7]);
+  K.mark(tl, "m9", C[9]);
+  K.rise(tl, "rango", C[9] + 0.4);
+  K.drop(tl, "out", C[10], { rot: 6 });
+  // nullptr
+  K.cam(tl, C[11] - 0.6, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "ncode", C[11] - 0.1, { rot: 4 });
+  K.rise(tl, "null", C[12]);
+  K.rise(tl, "impl", C[13]);
+  K.mark(tl, "n8", C[15]);
+  K.mark(tl, "n9", C[16]);
+  K.mark(tl, "n10", C[17]);
+  K.slide(tl, "amb", C[17] + 0.4, { from: "bottom", dist: 700, rot: -2 });
+  K.slam(tl, "ambS", C[18]);
+  // enum class
+  K.cam(tl, C[19] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "ecode", C[19] - 0.1, { rot: -4 });
+  K.mark(tl, "e4", C[19] + 0.8);
+  K.drop(tl, "amb1", C[20], { rot: -6 });
+  K.rise(tl, "amb1N", C[20] + 0.4);
+  K.mark(tl, "e8", C[21]);
+  K.mark(tl, "e10", C[23] - 0.2);
+  K.rise(tl, "cast", C[23]);
+  K.drop(tl, "eout", C[23] + 0.6, { rot: 6 });
+  // llaves
+  K.cam(tl, C[24] - 0.6, { x: 6960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "v", C[25], { rot: -6 });
+  K.drop(tl, "lcode", C[27] + 0.4, { rot: 4 });
+  K.mark(tl, "l2", C[29]);
+  K.rise(tl, "ig", C[30]);
+  K.mark(tl, "l3", C[32]);
+  K.slide(tl, "nar", C[33], { from: "bottom", dist: 700, rot: -2 });
+  K.slam(tl, "est", C[34]);
+  K.rise(tl, "comun", C[36]);
+</script>

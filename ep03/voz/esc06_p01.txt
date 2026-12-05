@@ -1,0 +1,1 @@
+Ahora vamos a ver la memoria sin delete: unique_ptr y shared_ptr, los punteros inteligentes. Resuelven el problema que abrió el episodio anterior: memoria que se pide, y nunca se devuelve.

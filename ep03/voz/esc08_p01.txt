@@ -1,0 +1,1 @@
+Ahora vamos a ver la biblioteca nueva de C++11: std::array, unordered_map, y las herramientas de concurrencia: thread, mutex y future. Resuelven algo que C++98 no tenía: tablas hash estándar, y una forma estándar de usar varios hilos.

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="es">
+  <head><meta charset="UTF-8" /><title>Escena 2</title></head>
+  <body>
+    <template>
+      <style>
+@font-face { font-family: "Anton"; src: url("../assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-VF.ttf") format("truetype"); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: "Playfair Display"; src: url("../assets/fonts/PlayfairDisplay-Italic-VF.ttf") format("truetype"); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Courier Prime"; src: url("../assets/fonts/CourierPrime-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; }
+
+#root { position: absolute; inset: 0; overflow: hidden; background: #1B1A17; color: #1B1A17; font-family: "Courier Prime", monospace; }
+.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.desk { position: absolute; left: -2400px; top: -1600px; width: 9600px; height: 6000px;
+  background: url("../assets/tex/mesa.jpg") 0 0 / 2400px 1500px repeat; }
+.o { position: absolute; box-sizing: border-box; }
+.shadow { filter: drop-shadow(0 16px 20px rgba(12, 11, 10, 0.55)) drop-shadow(0 2px 3px rgba(12, 11, 10, 0.45)); }
+.shadow-lo { filter: drop-shadow(0 6px 8px rgba(12, 11, 10, 0.45)); }
+
+/* Papeles */
+.paper { background: url("../assets/tex/papel_1.jpg") center / cover; color: #1B1A17; }
+.paper.p2 { background-image: url("../assets/tex/papel_2.jpg"); }
+.paper.p3 { background-image: url("../assets/tex/papel_3.jpg"); }
+.paper.claro { background-image: url("../assets/tex/papel_claro.jpg"); }
+.manila { background: url("../assets/tex/manila.jpg") center / cover; color: #1B1A17; }
+.pad { padding: 56px 64px; }
+.card { background:
+    linear-gradient(#C8372D, #C8372D) 0 96px / 100% 3px no-repeat,
+    repeating-linear-gradient(to bottom, rgba(31, 78, 121, 0) 0 50px, rgba(31, 78, 121, 0.32) 50px 52px) 0 98px / 100% 100% no-repeat,
+    url("../assets/tex/papel_claro.jpg") center / cover;
+  padding: 26px 40px 30px; color: #1B1A17; }
+.card .head { font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.06em; text-transform: uppercase; height: 66px; }
+.card .line { font-size: 31px; line-height: 52px; }
+
+/* Carpeta */
+.folder { background: url("../assets/tex/manila.jpg") center / cover; border-radius: 6px; }
+.folder .tab { position: absolute; top: -58px; height: 62px; padding: 8px 30px 0; border-radius: 10px 10px 0 0;
+  background: url("../assets/tex/manila.jpg") 0 0 / 600px 400px; font-family: "Courier Prime"; font-weight: 700; font-size: 30px; letter-spacing: 0.08em; }
+.folder .cover { position: absolute; inset: 0; background: url("../assets/tex/manila.jpg") 30% 40% / cover;
+  transform-origin: 0 50%; border-radius: 6px; box-shadow: inset 0 0 0 2px rgba(27, 26, 23, 0.12); }
+
+/* Tipografía */
+.anton { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; letter-spacing: 0.01em; }
+.serif { font-family: "Playfair Display", serif; }
+.serif-i { font-family: "Playfair Display", serif; font-style: italic; }
+.mono { font-family: "Courier Prime", monospace; }
+.b { font-weight: 700; }
+.ink { color: #1B1A17; } .red { color: #C8372D; } .blue { color: #1F4E79; } .mustard { color: #E0A526; } .paper-c { color: #EDE3CF; }
+.small { font-size: 22px; } .meta { font-size: 28px; letter-spacing: 0.08em; text-transform: uppercase; }
+.credit { font-family: "Courier Prime"; font-size: 20px; color: rgba(237, 227, 207, 0.88); line-height: 1.25; }
+.typed span.ch { opacity: 0; }
+
+/* Sello */
+.stamp { position: absolute; color: #C8372D; border: 7px solid currentColor; border-radius: 8px; padding: 6px 26px 10px;
+  font-family: "Anton", sans-serif; text-transform: uppercase; font-size: 64px; line-height: 1.05; letter-spacing: 0.04em; white-space: nowrap;
+  -webkit-mask-image: url("../assets/tex/tinta.png"); mask-image: url("../assets/tex/tinta.png");
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; mix-blend-mode: multiply; }
+.stamp.blue { color: #1F4E79; }
+.stamp.round { border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; text-align: center; }
+.stamp .sub { display: block; font-family: "Courier Prime"; font-weight: 700; font-size: 24px; letter-spacing: 0.12em; }
+
+/* Cinta adhesiva */
+.tape { position: absolute; height: 48px; background: rgba(224, 165, 38, 0.55); mix-blend-mode: multiply;
+  clip-path: polygon(0 8%, 3% 0, 6% 10%, 9% 0, 100% 0, 97% 12%, 100% 26%, 97% 40%, 100% 55%, 97% 70%, 100% 86%, 97% 100%, 0 100%, 3% 88%, 0 72%, 3% 58%, 0 44%, 3% 30%); }
+
+/* Marcador / subrayado */
+.hl { position: relative; display: inline-block; isolation: isolate; }
+.hl > .mk { position: absolute; left: -8px; right: -8px; top: 18%; bottom: 4%; background: rgba(224, 165, 38, 0.75);
+  transform-origin: 0 50%; mix-blend-mode: multiply; border-radius: 3px 8px 4px 9px; }
+.hl.solid > .mk { mix-blend-mode: normal; }
+.hl.solid > span:not(.mk) { position: relative; }
+.hl.red > .mk { background: rgba(200, 55, 45, 0.35); }
+.hl.blue > .mk { background: rgba(31, 78, 121, 0.28); }
+.ul { position: absolute; height: 8px; background: #C8372D; border-radius: 4px; transform-origin: 0 50%; }
+.ul.blue { background: #1F4E79; } .ul.mustard { background: #E0A526; }
+
+/* Fotos recortadas */
+.photo { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 18px 18px 0; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo .cap { padding: 12px 4px 14px; font-family: "Courier Prime"; font-size: 24px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* Código */
+.code { font-family: "Courier Prime", monospace; font-size: 30px; line-height: 42px; white-space: pre; color: #1B1A17; }
+.code .k { color: #1F4E79; font-weight: 700; } .code .c { color: #6d6458; font-style: italic; } .code .n { color: #C8372D; }
+
+/* SVG dibujado a mano */
+svg.draw { position: absolute; overflow: visible; }
+svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Capas de acabado */
+.lamp { position: absolute; inset: 0; background: radial-gradient(circle at 28% 18%, rgba(224, 165, 38, 0.16), rgba(224, 165, 38, 0) 60%); mix-blend-mode: screen; }
+.vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 48%, rgba(12, 11, 10, 0) 58%, rgba(12, 11, 10, 0.55) 100%); }
+.grain { position: absolute; left: -512px; top: -512px; width: 2944px; height: 2104px; background: url("../assets/tex/grano.png") 0 0 / 512px 512px repeat;
+  mix-blend-mode: overlay; opacity: 0.55; }
+.top { position: absolute; inset: 0; }
+.rotulo { position: absolute; left: 64px; bottom: 54px; padding: 10px 22px 8px; background: #1B1A17; color: #EDE3CF;
+  font-family: "Courier Prime"; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; }
+.rotulo .dot { color: #C8372D; }
+
+/* ---- ep02: hojas de código, salidas del compilador y piezas ---- */
+.sheet { background: url("../assets/tex/papel_claro.jpg") center / cover; padding: 34px 44px 40px; color: #1B1A17; }
+.sheet .meta { color: #1F4E79; font-weight: 700; margin-bottom: 14px; }
+.code.sm { font-size: 28px; line-height: 39px; }
+.code .hl > .mk { top: 8%; bottom: 0; }
+.log { font-family: "Courier Prime", monospace; font-size: 23px; line-height: 31px; white-space: pre-wrap; word-break: break-word; color: #1B1A17; }
+.slip { background: url("../assets/tex/papel_3.jpg") center / cover; padding: 22px 30px 26px; }
+.slip .lab { font-family: "Courier Prime"; font-weight: 700; font-size: 22px; letter-spacing: 0.12em; text-transform: uppercase; color: #C8372D; margin-bottom: 8px; }
+.slip.out .lab { color: #1F4E79; }
+.slip .res { font-family: "Courier Prime"; font-weight: 700; font-size: 44px; line-height: 1.15; white-space: pre; }
+.chip { position: absolute; padding: 14px 26px 10px; background: url("../assets/tex/papel_1.jpg") center / cover; font-family: "Anton", sans-serif;
+  text-transform: uppercase; font-size: 64px; line-height: 1; white-space: nowrap; }
+.chip.mono { font-family: "Courier Prime", monospace; font-weight: 700; text-transform: none; font-size: 48px; }
+.note { font-family: "Courier Prime"; font-weight: 700; color: #EDE3CF; font-size: 36px; line-height: 1.3; }
+.big { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: 0.95; color: #EDE3CF; }
+/* ep02: los objetos colocados más allá de 1920 px no deben encogerse (texto partido palabra a palabra) */
+.layer > .o, .layer > .chip, .layer > .stamp { width: max-content; }
+.sheet .meta, .slip .lab { font-size: 28px; }
+.log { font-size: 28px; line-height: 36px; }
+.paper .meta + .anton, .paper.claro .meta + .anton { margin-top: 14px; }
+
+
+  #s2-quote .es { font-size: 54px; line-height: 1.22; }
+  #s2-quote .en { font-size: 30px; line-height: 1.35; color: #3a3631; }
+  [data-composition-id="s2"] .hito { padding: 20px 30px 16px; width: 380px; }
+  [data-composition-id="s2"] .hito .anton { font-size: 76px; }
+  [data-composition-id="s2"] .hito .meta, [data-composition-id="s2"] .ficha .meta { font-size: 28px; }
+  [data-composition-id="s2"] .ficha { padding: 26px 34px 22px; width: 520px; }
+  [data-composition-id="s2"] .ficha .serif-i { font-size: 44px; line-height: 1.15; }
+
+      </style>
+      <div id="root" data-composition-id="s2" data-width="1920" data-height="1080" data-duration="73.7333">
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:14000px"></div>
+  <div class="o" style="left:3600px;top:-240px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:40deg"></div>
+  <div class="o" style="left:5600px;top:1040px;width:620px;height:24px;background:#E0A526;border-radius:3px;rotate:-4deg;box-shadow:0 8px 10px rgba(12,11,10,.5)"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. C++0x -> C++11 -->
+  <div class="o paper shadow anton" id="s2-0x" style="left:180px;top:90px;padding:20px 44px 10px;font-size:190px;rotate:-2deg">C++0x</div>
+  <svg class="draw" id="s2-tacha" style="left:180px;top:150px" width="720" height="160" viewBox="0 0 720 160">
+    <path d="M10 140 L710 20" stroke="#C8372D" stroke-width="14"/>
+  </svg>
+  <div class="o mono b paper-c" id="s2-ant" style="left:200px;top:400px;font-size:38px">nombre provisional · se esperaba antes de 2010</div>
+  <div class="stamp" id="s2-11" style="left:1060px;top:110px;rotate:-7deg;font-size:150px">C++11</div>
+  <div class="o card shadow" id="s2-iso" style="left:1050px;top:470px;width:740px;height:220px;rotate:1.5deg">
+    <div class="head">Aprobado · agosto 2011</div>
+    <div class="line mono b blue" style="font-size:40px">ISO/IEC 14882:2011</div>
+  </div>
+  <div class="o paper claro shadow hito" id="s2-h98" style="width:380px;left:180px;top:770px;rotate:-2deg">
+    <div class="mono meta blue">1998</div><div class="anton ink">C++98</div>
+  </div>
+  <div class="o paper claro shadow hito" id="s2-h11" style="width:380px;left:1380px;top:770px;rotate:2deg">
+    <div class="mono meta red">2011</div><div class="anton red">C++11</div>
+  </div>
+  <svg class="draw" id="s2-flecha" style="left:600px;top:820px" width="760" height="100" viewBox="0 0 760 100">
+    <path d="M10 50 H740 M706 20 L744 50 L706 80" stroke="#E0A526" stroke-width="9"/>
+  </svg>
+  <div class="o big" id="s2-13" style="left:820px;top:700px;font-size:96px">13 años</div>
+
+  <!-- B. Stroustrup -->
+  <div class="o photo shadow" id="s2-bs" style="left:2160px;top:110px;width:520px;rotate:-3deg">
+    <img src="../assets/img/stroustrup.jpg" alt="Bjarne Stroustrup" />
+    <div class="cap">Bjarne Stroustrup</div>
+  </div>
+  <div class="o credit" data-layout-ignore id="s2-bscred" style="left:2170px;top:820px;width:520px">Foto: Julia Kryuchkova · CC BY-SA 2.5</div>
+  <div class="o shadow" id="s2-quote" style="left:2800px;top:120px;width:1080px;height:520px;rotate:1deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:50px 64px" data-torn="lr" id="s2-quoteP">
+      <div class="mono meta red">C++11 FAQ (traducción)</div>
+      <div class="serif-i es" style="margin-top:20px">«Sorprendentemente, C++11 se siente como <span class="hl" id="s2-qm"><span class="mk"></span>un lenguaje nuevo</span>».</div>
+      <div class="mono en" style="margin-top:26px">“Surprisingly, C++11 feels like a new language”</div>
+      <div class="mono b" style="font-size:28px;margin-top:18px">— Bjarne Stroustrup</div>
+    </div>
+  </div>
+  <div class="o serif-i paper-c" id="s2-piezas" style="left:2820px;top:700px;width:1080px;font-size:52px;line-height:1.15">las piezas encajan mejor que antes</div>
+  <div class="o mono b mustard" id="s2-idea" style="left:2820px;top:830px;font-size:36px">la idea de fondo: abstracciones sin costo extra</div>
+
+  <!-- C. Qué es moderno -->
+  <div class="o paper shadow anton" id="s2-mod" style="left:4180px;top:70px;padding:16px 36px 8px;font-size:118px;rotate:-1deg">C++ moderno</div>
+  <div class="o big" id="s2-int" style="left:4200px;top:280px;font-size:92px">la intención, <span class="red">no la mecánica</span></div>
+  <div class="o paper claro shadow ficha" id="s2-f1" style="width:520px;left:4180px;top:470px;rotate:-3deg">
+    <div class="mono meta blue">El tipo</div><div class="serif-i ink">dice quién es dueño de la memoria</div>
+  </div>
+  <div class="o paper claro shadow ficha" id="s2-f2" style="width:520px;left:4760px;top:520px;rotate:2deg">
+    <div class="mono meta blue">El compilador</div><div class="serif-i ink">deduce lo obvio</div>
+  </div>
+  <div class="o paper claro shadow ficha" id="s2-f3" style="width:520px;left:5340px;top:470px;rotate:-1.5deg">
+    <div class="mono meta red">Los errores</div><div class="serif-i ink">aparecen al compilar</div>
+  </div>
+  <div class="tape" style="left:4330px;top:450px;width:160px;rotate:-8deg" id="s2-t1"></div>
+  <div class="tape" style="left:4920px;top:500px;width:160px;rotate:6deg" id="s2-t2"></div>
+  <div class="tape" style="left:5500px;top:452px;width:160px;rotate:-4deg" id="s2-t3"></div>
+  <div class="o mono b paper-c" id="s2-cada" style="left:4200px;top:810px;font-size:36px">en cada tema: problema · sintaxis · error típico</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1700px;top:900px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s2-fg1"></div></div>
+  <div class="tape" style="left:3900px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+<div class="layer" data-p="1">
+  <div class="o folder shadow" id="s2-ifold" style="left:220px;top:-2120px;width:1480px;height:840px;rotate:-.6deg">
+    <div class="tab" style="left:60px;width:600px"><span class="typed" id="s2-itab">Expediente N.º 03 · Tema 1</span></div>
+    <div style="position:absolute;left:90px;top:96px;width:1300px">
+      <div class="mono meta red" id="s2-ipre" style="font-size:30px">Ahora vamos a hablar de</div>
+      <div class="anton ink" id="s2-it1" style="font-size:150px;margin-top:34px;line-height:1.05;width:max-content;max-width:1300px">Por qué C++11</div>
+      <div class="ul" id="s2-iu" style="position:relative;margin-top:14px;width:560px"></div>
+      <div class="serif-i ink" id="s2-it2" style="font-size:66px;margin-top:30px">y qué es el C++ moderno</div>
+      <div class="mono b" id="s2-it3" style="font-size:31px;margin-top:30px;letter-spacing:.05em;text-transform:uppercase">C++0x · ISO 2011 · intención antes que mecánica</div>
+    </div>
+  </div>
+  <div class="stamp" id="s2-isel" style="left:860px;top:-1480px;rotate:-6deg;font-size:58px">¿Qué cambió?</div>
+</div>
+
+        <div class="top"><div class="lamp"></div><div class="vignette"></div><div class="grain"></div></div>
+<div class="rotulo" id="s2-rot">C++0x <span class="dot">→</span> C++11 <span class="dot">·</span> ISO/IEC 14882:2011</div>
+      </div>
+      <script>
+        (function () {
+/* Kit "Expediente": cámara 2.5D, entradas de objetos y registro de SFX.
+   Reglas de movimiento: entradas expo.out, cámara power2.inOut, salidas power3.in (más cortas).
+   En modo headless (Node, build) no toca el DOM: solo registra los cues de sonido. */
+function hfKit(sceneId, C, CE, TEXTS) {
+  const HEADLESS = typeof document === "undefined";
+  const root = HEADLESS ? null : document.querySelector('[data-composition-id="' + sceneId + '"]');
+  const SFX = (globalThis.__sfx = globalThis.__sfx || []);
+  const P = sceneId + "-";
+  const g = HEADLESS ? null : globalThis.gsap;
+
+  function mulberry(seed) {
+    return function () {
+      seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+
+  const $ = (n) => (HEADLESS ? null : root.querySelector("#" + P + n));
+  const all = (n) => (HEADLESS ? [] : [root.querySelector("#" + P + n)].filter(Boolean));
+  function sfx(name, t, gain, extra) { if (name) SFX.push(Object.assign({ scene: sceneId, name: name, t: +t.toFixed(3), gain: gain == null ? 1 : gain }, extra || {})); }
+
+  /* ---------- preparación (solo DOM, determinista) ---------- */
+  if (!HEADLESS) {
+    // bordes rasgados
+    root.querySelectorAll("[data-torn]").forEach((el) => {
+      const sides = el.dataset.torn;
+      const w = el.offsetWidth, h = el.offsetHeight;
+      const r = mulberry(hash(el.id || sceneId + w + h));
+      const amp = parseFloat(el.dataset.amp || "9");
+      const pts = [];
+      const edge = (n, f) => { for (let i = 0; i <= n; i++) pts.push(f(i / n, r() * amp)); };
+      const n = (len) => Math.max(6, Math.round(len / 22));
+      edge(n(w), (u, j) => [u * w, sides.includes("t") ? j : 0]);
+      edge(n(h), (u, j) => [w - (sides.includes("r") ? j : 0), u * h]);
+      edge(n(w), (u, j) => [w - u * w, h - (sides.includes("b") ? j : 0)]);
+      edge(n(h), (u, j) => [sides.includes("l") ? j : 0, h - u * h]);
+      el.style.clipPath = "polygon(" + pts.map((p) => p[0].toFixed(1) + "px " + p[1].toFixed(1) + "px").join(",") + ")";
+    });
+    // texto mecanografiado: un span por carácter
+    root.querySelectorAll(".typed").forEach((el) => {
+      const walk = (node) => {
+        [...node.childNodes].forEach((ch) => {
+          if (ch.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            for (const c of ch.textContent) {
+              if (c === " " || c === "\n") { frag.appendChild(document.createTextNode(c)); continue; }
+              const s = document.createElement("span"); s.className = "ch"; s.textContent = c; frag.appendChild(s);
+            }
+            node.replaceChild(frag, ch);
+          } else if (ch.nodeType === 1 && !ch.classList.contains("mk")) walk(ch);
+        });
+      };
+      walk(el);
+    });
+    // longitudes de trazos SVG
+    root.querySelectorAll("svg.draw path, svg.draw line, svg.draw polyline, svg.draw circle, svg.draw rect").forEach((p) => {
+      const L = Math.ceil(p.getTotalLength ? p.getTotalLength() : 1000) + 2;
+      p.style.strokeDasharray = L; p.style.strokeDashoffset = L; p.dataset.len = L;
+    });
+  }
+
+  /* ---------- cámara 2.5D ---------- */
+  const layers = HEADLESS ? [] : [...root.querySelectorAll(".layer")].map((el) => ({ el, p: parseFloat(el.dataset.p || "1") }));
+  function camVals(c, p) {
+    const z = Math.pow(c.z || 1, p);
+    const cx = 960 + (c.x - 960) * p, cy = 540 + (c.y - 540) * p;
+    return { x: 960 - cx * z, y: 540 - cy * z, scale: z };
+  }
+  let camCur = { x: 960, y: 540, z: 1 };
+  function camSet(c) { camCur = c; if (!HEADLESS) layers.forEach(({ el, p }) => g.set(el, camVals(c, p))); }
+  function cam(tl, t, c, dur, opt) {
+    dur = dur || 1.6; opt = opt || {};
+    const dist = Math.hypot(c.x - camCur.x, c.y - camCur.y) + Math.abs((c.z || 1) - (camCur.z || 1)) * 900;
+    if (opt.sfx !== false && dist > 500) sfx("whoosh", t + dur * 0.25, Math.min(0.5, 0.18 + dist / 6000));
+    const from = camCur; camCur = c;
+    if (HEADLESS) return;
+    layers.forEach(({ el, p }) => tl.fromTo(el, camVals(from, p), Object.assign(camVals(c, p), { duration: dur, ease: "power2.inOut", immediateRender: false }), t));
+  }
+
+  /* ---------- entradas (expo.out) ---------- */
+  function ini(n, v) { const e = $(n); if (e) g.set(e, v); return e; }
+  function drop(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.04, o.gain == null ? 0.8 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    const rot = o.rot == null ? 5 : o.rot;
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? -120 : o.dy, x: o.dx || 0, rotation: rot, scale: o.scale || 1.08 },
+      { opacity: 1, y: 0, x: 0, rotation: 0, scale: 1, duration: o.dur || 0.95, ease: "expo.out" }, t);
+  }
+  function slide(tl, n, t, o) {
+    o = o || {}; const d = o.from || "left";
+    sfx(o.sfx === undefined ? "papel" : o.sfx, t + 0.05, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 }); const D = o.dist || 1100;
+    const v = { left: { x: -D }, right: { x: D }, top: { y: -D }, bottom: { y: D } }[d];
+    tl.fromTo(e, Object.assign({ opacity: 1, rotation: o.rot == null ? (d === "left" ? -6 : 6) : o.rot }, v),
+      { opacity: 1, x: 0, y: 0, rotation: 0, duration: o.dur || 1.1, ease: "expo.out" }, t);
+  }
+  function slam(tl, n, t, o) {
+    o = o || {}; sfx(o.sfx === undefined ? "sello" : o.sfx, t + 0.06, o.gain == null ? 0.9 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 2.3 }, { opacity: o.op || 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, t);
+  }
+  function pop(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, scale: o.from || 0.86 }, { opacity: 1, scale: 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function rise(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0, y: o.dy == null ? 46 : o.dy }, { opacity: 1, y: 0, duration: o.dur || 0.85, ease: "expo.out" }, t);
+  }
+  function fade(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0 }, { opacity: o.op || 1, duration: o.dur || 0.8, ease: "expo.out" }, t);
+  }
+  function type(tl, n, t, o) {
+    o = o || {}; const cps = o.cps || 17;
+    const txt = HEADLESS ? (TEXTS[P + n] || "") : $(n).textContent;
+    const chars = txt.replace(/\s/g, "").length;
+    if (o.sfx !== false) sfx("tecleo", t, o.gain == null ? 0.55 : o.gain, { dur: +(txt.length / cps).toFixed(2) });
+    if (HEADLESS) return chars;
+    const e = $(n); g.set(e, { opacity: 1 });
+    let i = 0; const spans = e.querySelectorAll("span.ch");
+    // posición por carácter incluyendo espacios para ritmo natural
+    let k = 0;
+    for (const c of txt) { if (!/\s/.test(c)) { const s = spans[i++]; if (s) tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, t + k / cps); } k++; }
+    return chars;
+  }
+  function mark(tl, n, t, o) {
+    o = o || {}; if (HEADLESS) return; const e = $(n); const mk = e.querySelector(".mk") || e;
+    tl.fromTo(mk, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.55, ease: "expo.out" }, t);
+  }
+  function line(tl, n, t, o) { // subrayado .ul
+    o = o || {}; if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { scaleX: 0 }, { scaleX: 1, duration: o.dur || 0.6, ease: "expo.out" }, t);
+  }
+  function draw(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n); g.set(e, { opacity: 1 });
+    const paths = e.querySelectorAll("path, line, polyline, circle, rect");
+    const st = o.stagger == null ? 0.12 : o.stagger;
+    paths.forEach((p, i) => tl.fromTo(p, { strokeDashoffset: +p.dataset.len }, { strokeDashoffset: 0, duration: o.dur || 0.9, ease: "expo.out" }, t + i * st));
+  }
+  function tape(tl, n, t, o) {
+    o = o || {}; sfx("cinta", t, o.gain == null ? 0.55 : o.gain);
+    if (HEADLESS) return; const e = ini(n, { opacity: 0 });
+    tl.fromTo(e, { opacity: 0.9, scaleX: 0, transformOrigin: "0% 50%" }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "expo.out" }, t);
+  }
+  function open(tl, n, t, o) { // tapa de carpeta que se abre (bisagra izquierda)
+    o = o || {}; sfx("carpeta", t, o.gain == null ? 0.7 : o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.fromTo(e, { rotationY: 0, opacity: 1 }, { rotationY: -172, duration: o.dur || 1.0, ease: "expo.out", transformPerspective: 2400 }, t);
+    tl.fromTo(e, { opacity: 1 }, { opacity: 0, duration: 0.01 }, t + (o.dur || 1.0) * 0.45);
+  }
+  /* ---------- salidas (power3.in, más cortas) ---------- */
+  function out(tl, n, t, o) {
+    o = o || {}; if (o.sfx) sfx(o.sfx, t, o.gain);
+    if (HEADLESS) return; const e = $(n);
+    tl.to(e, { opacity: 0, y: o.dy == null ? -36 : o.dy, x: o.dx || 0, duration: o.dur || 0.35, ease: "power3.in" }, t);
+  }
+  /* ---------- ambiente ---------- */
+  function grain(tl, dur) {
+    if (HEADLESS) return; const e = root.querySelector(".grain"); if (!e) return;
+    const steps = Math.max(1, Math.floor(dur * 12));
+    tl.fromTo(e, { backgroundPosition: "0px 0px" }, { backgroundPosition: steps * 211 + "px " + steps * 157 + "px", duration: dur, ease: "steps(" + steps + ")" }, 0);
+  }
+  return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
+}
+
+          const C = [12.108, 13.265, 15.907, 18.276, 21.485, 23.746, 26.071, 30.551, 33.727, 35.19, 38.476, 40.793, 42.524, 46.01, 49.796, 50.542, 52.088, 53.167, 55.894, 57.187, 60.005, 62.245, 64.713, 66.129, 68.465, 70.568]; const CE = [13.054, 15.577, 17.946, 21.155, 23.416, 25.741, 29.801, 33.397, 34.895, 38.146, 40.463, 42.194, 45.68, 49.046, 50.442, 51.758, 52.998, 55.623, 56.857, 59.675, 61.915, 64.469, 65.799, 68.191, 70.568, 72.418]; const D = 73.7333;
+          const K = hfKit("s2", C, CE, {});
+          const tl = gsap.timeline({ paused: true });
+
+  K.camSet({ x: 960, y: -1700, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: -1700, z: 1 }, 1.8, { sfx: false });
+  K.type(tl, "itab", 0.45, { cps: 22, gain: 0.4 });
+  K.rise(tl, "ipre", 1.000);
+  K.rise(tl, "it1", 1.300);
+  K.line(tl, "iu", 1.900);
+  K.rise(tl, "it2", 2.024);
+  K.rise(tl, "it3", 6.703);
+  K.slam(tl, "isel", 9.308);
+  K.cam(tl, 10.608, { x: 960, y: 540, z: 1 }, 1.4);
+  K.rise(tl, "rot", 12.108);
+
+  K.drop(tl, "0x", C[1], { rot: -5 });
+  K.rise(tl, "ant", C[3]);
+  K.draw(tl, "tacha", C[4] - 0.2, { dur: 0.6 });
+  K.slam(tl, "11", C[4] + 0.3);
+  K.drop(tl, "iso", C[5], { rot: 5 });
+  K.drop(tl, "h98", C[6], { rot: -6, gain: 0.5 });
+  K.draw(tl, "flecha", C[6] + 0.5, { dur: 0.9 });
+  K.drop(tl, "h11", C[6] + 1.0, { rot: 6, gain: 0.5 });
+  K.rise(tl, "13", C[6] + 1.4);
+  // Stroustrup
+  K.out(tl, "rot", C[7] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[7] - 0.7, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "bs", C[7] - 0.1, { rot: -6 });
+  K.fade(tl, "bscred", C[7] + 0.4);
+  K.slide(tl, "quote", C[8] - 0.2, { from: "right", dist: 900, rot: 4 });
+  K.mark(tl, "qm", C[9] + 0.6, { dur: 0.7 });
+  K.rise(tl, "piezas", C[10]);
+  K.rise(tl, "idea", C[12]);
+  // C++ moderno
+  K.cam(tl, C[14] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "mod", C[16] - 0.2, { rot: 4 });
+  K.rise(tl, "int", C[17]);
+  K.drop(tl, "f1", C[19], { rot: -7 });
+  K.tape(tl, "t1", C[19] + 0.5);
+  K.drop(tl, "f2", C[20], { rot: 6 });
+  K.tape(tl, "t2", C[20] + 0.5);
+  K.drop(tl, "f3", C[21], { rot: -5 });
+  K.tape(tl, "t3", C[21] + 0.5);
+  K.rise(tl, "cada", C[24]);
+
+          K.grain(tl, D);
+          window.__timelines["s2"] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+¿Y si intentas copiarlo? No compila: el constructor de copia está borrado, porque dos dueños únicos serían una contradicción. Ese mensaje, uso de una función borrada, es el error más típico con unique_ptr.

@@ -1,0 +1,1 @@
+Ahora vamos a hablar de llevar más trabajo al compilador: cónst ex pi ar, óuver ráid y final, y las plantillas variádicas. Resuelven errores que antes aparecían al ejecutar, o que nunca aparecían.

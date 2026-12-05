@@ -1,0 +1,1 @@
+Iuník pointer tiene un único dueño. Cuando sale de ámbito, borra el objeto por ti: es erre a i i aplicado a la memoria. Puedes transferir la propiedad con estándar múv. El puntero de origen queda vacío, y al final, el archivo se cierra solo.

@@ -1,0 +1,252 @@
+◆  Checking video
+[hyperframes] check: the report is saved to /home/mlovera/Videos/Expediente CPP/ep03/video/.hyperframes/artifacts/checks/817d9af2-8d1a-41d7-a3c3-7d84fb0ca744.json when the check ends, unless a warning says it could not be saved
+[hyperframes] check: starting Chrome
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 150/599
+[hyperframes] check: craft 300/599
+[hyperframes] check: still running the overlap pass (0 s in this step)
+[hyperframes] check: craft 450/599
+[hyperframes] check: craft 599/599
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+
+Lint
+  ⚠ composition_file_too_large: This HTML composition file has 301 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s1.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 305 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s10.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 319 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s2.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 368 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s3.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 335 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s4.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 316 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s5.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 340 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s6.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 335 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s7.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 340 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s8.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  ⚠ composition_file_too_large: This HTML composition file has 321 lines. Smaller sub-compositions are easier to read, iterate on, and diff.
+    /home/mlovera/Videos/Expediente CPP/ep03/video/compositions/s9.html [data-composition-id] t=0s
+    Fix: Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently.
+  0 error(s), 10 warning(s), 0 info(s)
+
+Runtime
+  ◇ 0 errors, 0 warnings
+
+Layout
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(1) inside #root overflowed bottom 312.59px "01_antes.cpp · C++03" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) inside #root overflowed bottom 790.3px "<iostream> <vector> main() { std::vector<> v; suma = ; it != v.end(); ++it) s..." — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(1) inside #root overflowed bottom 361.56px "#include" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(2) inside #root overflowed bottom 400.53px "#include" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(3) inside #root overflowed bottom 478.49px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(4) inside #root overflowed bottom 508.09px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m6 inside #root overflowed bottom 554.09px "v.push_back(); v.push_back(); v.push_back();" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m6 > span:nth-of-type(2) inside #root overflowed bottom 547.06px "3" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m6 > span:nth-of-type(3) inside #root overflowed bottom 537.69px "1" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m6 > span:nth-of-type(4) inside #root overflowed bottom 528.31px "2" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(6) inside #root overflowed bottom 593.07px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-old > div:nth-of-type(2) > span:nth-of-type(7) inside #root overflowed bottom 586.62px "0" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m8 inside #root overflowed bottom 630.29px "(std::vector<>::const_iterator it = v.begin();" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m8 > span:nth-of-type(2) inside #root overflowed bottom 632.05px "for" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-m8 > span:nth-of-type(3) inside #root overflowed bottom 622.09px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-s03 inside #root overflowed bottom 824.13px "C++03" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(1) inside #root overflowed bottom 348.24px "02_despues.cpp · C++11" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) inside #root overflowed bottom 766.6px "<iostream> <vector> main() { suma = ; suma += x; std::cout << suma << '\n'; }" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) > span:nth-of-type(1) inside #root overflowed bottom 392.03px "#include" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) > span:nth-of-type(2) inside #root overflowed bottom 434.01px "#include" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) > span:nth-of-type(3) inside #root overflowed bottom 515.63px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n5 inside #root overflowed bottom 571.27px "std::vector<> v{, , };" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n5 > span:nth-of-type(2) inside #root overflowed bottom 565.15px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n5 > span:nth-of-type(3) inside #root overflowed bottom 567.5px "3" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n5 > span:nth-of-type(4) inside #root overflowed bottom 568.92px "1" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n5 > span:nth-of-type(5) inside #root overflowed bottom 570.33px "2" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) > span:nth-of-type(5) inside #root overflowed bottom 601.48px "int" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-new > div:nth-of-type(2) > span:nth-of-type(6) inside #root overflowed bottom 605.72px "0" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n7 inside #root overflowed bottom 649.59px "(auto x : v)" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-n7 > span:nth-of-type(2) inside #root overflowed bottom 643.47px "for" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-s11 inside #root overflowed bottom 870.6px "C++11" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-res > div:nth-of-type(1) inside #root overflowed bottom 236px "Las dos imprimen" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-res > div:nth-of-type(2) inside #root overflowed bottom 312px "6" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-err > div:nth-of-type(1) inside #root overflowed bottom 954px "g++ -std=c++03 02_despues.cpp" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-err > div:nth-of-type(2) inside #root overflowed bottom 1032px "02_despues.cpp:5:22: error: in C++98 ‘v’ must be initialized by constructor, ..." — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-rech inside #root overflowed bottom 1104.21px "Rechazado" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-p1 inside #root overflowed top 49px "auto" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s canvas_overflow #s1-p2 inside #root overflowed top 79.08px "nullptr" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=36.683s container_overflow #s1 > div:nth-of-type(1) > div:nth-of-type(1) inside #s1 > div:nth-of-type(1) overflowed bottom 744px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=36.683s container_overflow #s1 > div:nth-of-type(1) > div:nth-of-type(2) inside #s1 > div:nth-of-type(1) overflowed bottom 1240px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=36.683s container_overflow #s1 > div:nth-of-type(1) > div:nth-of-type(3) inside #s1 > div:nth-of-type(1) overflowed bottom 1612px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) inside #s1 > div:nth-of-type(1) > div:nth-of-type(1) — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-title > div:nth-of-type(1) inside #s1-title "Expediente N.º 03" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-p1 inside #s1 > div:nth-of-type(1) > div:nth-of-type(2) "auto" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-p2 inside #s1 > div:nth-of-type(1) > div:nth-of-type(2) "nullptr" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-p3 inside #s1 > div:nth-of-type(1) > div:nth-of-type(2) "std::move" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-p4 inside #s1 > div:nth-of-type(1) > div:nth-of-type(2) "lambda" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1-p5 inside #s1 > div:nth-of-type(1) > div:nth-of-type(2) "unique_ptr" — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=36.683s escaped_container #s1 > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) inside #s1 > div:nth-of-type(1) > div:nth-of-type(3) — Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).
+        Fix: Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.
+  ℹ t=110.05s text_box_overflow #s2-0x inside #s2-0x overflowed bottom 42.5px "C++0x" — Text extends outside its nearest visual/container box.
+        Fix: Text is 421px x 286px inside 509px x 211px and overflows by up to 43px; increase the container height to at least ~253px or shrink font-size from 190px to ~140px, or allow wrapping with max-width/fitTextFontSize.
+  ℹ t=110.05s canvas_overflow #s2-0x inside #root overflowed left 3776px "C++0x" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-ant inside #root overflowed left 3800px "nombre provisional · se esperaba antes de 2010" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-11 inside #root overflowed left 2919.84px "C++11" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow div.head inside #root overflowed left 2910px "Aprobado · agosto 2011" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow div.line.mono inside #root overflowed left 2910px "ISO/IEC 14882:2011" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-h98 > div:nth-of-type(1) inside #root overflowed left 3790px "1998" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-h98 > div:nth-of-type(2) inside #root overflowed left 3790px "C++98" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-h11 > div:nth-of-type(1) inside #root overflowed left 2590px "2011" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow div.anton.red inside #root overflowed left 2590px "C++11" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-13 inside #root overflowed left 3180px "13 años" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow div.cap inside #root overflowed left 1818px "Bjarne Stroustrup" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-piezas inside #root overflowed left 1180px "las piezas encajan mejor que antes" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-idea inside #root overflowed left 1180px "la idea de fondo: abstracciones sin costo extra" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s text_box_overflow #s2-mod inside #s2-mod overflowed bottom 24.91px "C++ moderno" — Text extends outside its nearest visual/container box.
+        Fix: Text is 605px x 178px inside 677px x 136px and overflows by up to 25px; increase the container height to at least ~161px or shrink font-size from 118px to ~90px, or allow wrapping with max-width/fitTextFontSize.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(1) inside #root overflowed left 3694.89px, top 2163.38px "E" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(2) inside #root overflowed left 3674.5px, top 2163.59px "x" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(3) inside #root overflowed left 3654.11px, top 2163.81px "p" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(4) inside #root overflowed left 3633.72px, top 2164.02px "e" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(5) inside #root overflowed left 3613.33px, top 2164.24px "d" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(6) inside #root overflowed left 3592.94px, top 2164.45px "i" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(7) inside #root overflowed left 3572.55px, top 2164.66px "e" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(8) inside #root overflowed left 3552.16px, top 2164.88px "n" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(9) inside #root overflowed left 3531.77px, top 2165.09px "t" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(10) inside #root overflowed left 3511.38px, top 2165.3px "e" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(11) inside #root overflowed left 3470.6px, top 2165.73px "N" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(12) inside #root overflowed left 3450.21px, top 2165.94px "." — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(13) inside #root overflowed left 3429.82px, top 2166.16px "º" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(14) inside #root overflowed left 3389.04px, top 2166.58px "0" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(15) inside #root overflowed left 3368.65px, top 2166.8px "3" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  ℹ t=110.05s canvas_overflow #s2-itab > span:nth-of-type(16) inside #root overflowed left 3327.87px, top 2167.22px "·" — Text extends outside the composition canvas.
+        Fix: Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.
+  0 error(s), 0 warning(s), 80 info(s)
+
+Motion
+  ◇ 0 errors, 0 warnings
+
+Contrast
+  ⚠ #s7-v11 "int main() { imprime(1, "dos", 3.5, 'c'); }" 2.75:1 (need 3:1, t=476.883s)
+    Try rgb(189,52,43); source compositions/s7.html
+  ⚠ div > div:nth-of-type(7) > div > div:nth-of-type(2) > div:nth-of-type(10) > div:nth-of-type(2) > span:nth-of-type(6) > span:nth-of-type(3) "1" 2.79:1 (need 3:1, t=476.883s)
+    Try rgb(191,53,43); source compositions/s7.html
+  ⚠ div > div:nth-of-type(7) > div > div:nth-of-type(2) > div:nth-of-type(10) > div:nth-of-type(2) > span:nth-of-type(6) > span:nth-of-type(4) "3.5" 2.75:1 (need 3:1, t=476.883s)
+    Try rgb(189,52,43); source compositions/s7.html
+  0 error(s), 3 warning(s), 0 info(s)
+
+Craft
+  ⚠ text_below_floor: Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and "Bjarne Stroustrup" renders at 24 px for 18.74 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.
+    compositions/s2.html div.cap t=70.55s
+  ⚠ line_unread: "#include <algorithm> #include <iostream> #include <vector..." (53 words) is on screen 8.61 s (±0.03 s), under its 12.30 s floor: hold it about 0.5 s + 0.3 s a word (16.40 s here) before it leaves or changes; see references/motion.md.
+    compositions/s4.html #s4-new > div:nth-of-type(2) t=238.449s
+  0 error(s), 2 warning(s), 0 info(s)
+
+Audio
+  ◇ 0 errors, 0 warnings
+
+Snapshots
+  ◇ disabled
+
+◇  Check passed
+Report: /home/mlovera/Videos/Expediente CPP/ep03/video/.hyperframes/artifacts/checks/817d9af2-8d1a-41d7-a3c3-7d84fb0ca744.json
+Revision: none (inputs-changed)

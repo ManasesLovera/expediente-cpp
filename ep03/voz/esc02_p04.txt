@@ -1,0 +1,1 @@
+Eso es, en pocas palabras, el C++ moderno: escribir la intención, no la mecánica. Que el tipo diga quién es dueño de la memoria, que el compilador deduzca lo obvio, y que los errores aparezcan al compilar, no en producción. Lo vamos a ver en grupos de novedades, cada uno con su problema, su sintaxis y su error típico.

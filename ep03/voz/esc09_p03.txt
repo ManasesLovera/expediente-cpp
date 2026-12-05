@@ -1,0 +1,1 @@
+Llega make_unique, la pareja que le faltaba a make_shared, para no escribir new. constexpr se vuelve más flexible, y admite bucles. Aparecen los literales binarios, el separador de dígitos con comilla simple, y las plantillas de variables, como pi de float.

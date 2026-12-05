@@ -1,0 +1,1 @@
+El propio Bjarne Stroustrup lo resumió así: sorprendentemente, C++11 se siente como un lenguaje nuevo; las piezas encajan mejor que antes. La idea de fondo no cambió: abstracciones que no cuestan más que el código escrito a mano. Lo que cambió es cuánto puedes decirle al compilador.

@@ -1,0 +1,1 @@
+Estándar arréi es un arreglo de tamaño fijo que conoce su tamaño. anórderd máp es una tabla hash: busca por clave, sin mantener un orden.

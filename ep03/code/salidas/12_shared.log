@@ -1,0 +1,6 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 12_shared.cpp -o 12_shared
+[compilación: código 0]
+$ ./12_shared
+2
+1
+[ejecución: código 0]

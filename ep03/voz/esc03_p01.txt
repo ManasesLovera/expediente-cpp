@@ -1,0 +1,1 @@
+Ahora vamos a hablar de escribir menos y decir más: auto, decltype, el for de rango, nullptr, enum class y la inicialización con llaves. Todas resuelven el mismo problema: código largo que repite lo que el compilador ya sabe.

@@ -1,0 +1,1 @@
+El error común es olvidar la captura. Con los corchetes vacíos, la lambda no ve a límite, y el compilador lo dice sin rodeos: límite no está capturada.

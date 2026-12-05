@@ -1,0 +1,1 @@
+El error común con hilos es olvidar yóin. Si un zréd se destruye mientras sigue unido a un hilo, el programa llama a términeit, y aborta.

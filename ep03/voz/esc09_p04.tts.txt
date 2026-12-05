@@ -1,0 +1,1 @@
+Compilado como ce más más catorce, todo funciona. Compilado como ce más más once, el mismo archivo falla: el retorno deducido, el bucle en cónst ex pi ar, auto en la lambda, méik iuník y el separador de dígitos son errores. Los literales binarios y las plantillas de variables dan avisos.

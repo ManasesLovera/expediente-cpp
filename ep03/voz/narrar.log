@@ -1,0 +1,126 @@
+OK esc01_p01.wav 36.00s
+OK esc02_p01.wav 9.73s
+OK esc02_p02.wav 19.07s
+OK esc02_p03.wav 20.53s
+OK esc02_p04.wav 24.33s
+OK esc03_p01.wav 16.87s
+OK esc03_p02.wav 25.20s
+OK esc03_p03.wav 21.73s
+OK esc03_p04.wav 11.47s
+OK esc03_p05.wav 22.73s
+OK esc04_p01.wav 11.73s
+OK esc04_p02.wav 23.40s
+OK esc04_p03.wav 10.60s
+OK esc04_p04.wav 12.40s
+OK esc05_p01.wav 16.33s
+OK esc05_p02.wav 13.60s
+OK esc05_p03.wav 21.33s
+OK esc05_p04.wav 17.60s
+OK esc06_p01.wav 12.27s
+OK esc06_p02.wav 18.93s
+OK esc06_p03.wav 15.87s
+OK esc06_p04.wav 26.20s
+OK esc07_p01.wav 13.93s
+OK esc07_p02.wav 15.87s
+OK esc07_p03.wav 21.73s
+OK esc07_p04.wav 11.40s
+OK esc08_p01.wav 19.80s
+OK esc08_p02.wav 10.67s
+OK esc08_p03.wav 21.33s
+OK esc08_p04.wav 10.00s
+OK esc09_p01.wav 12.20s
+OK esc09_p02.wav 12.93s
+OK esc09_p03.wav 18.27s
+OK esc09_p04.wav 17.60s
+OK esc10_p01.wav 10.67s
+OK esc10_p02.wav 19.67s
+OK esc10_p03.wav 7.33s
+{
+  "esc01": {
+    "total": 36.0,
+    "parrafos": [
+      36.0
+    ]
+  },
+  "esc02": {
+    "total": 75.317,
+    "parrafos": [
+      9.733,
+      19.067,
+      20.533,
+      24.333
+    ]
+  },
+  "esc03": {
+    "total": 100.2,
+    "parrafos": [
+      16.867,
+      25.2,
+      21.733,
+      11.467,
+      22.733
+    ]
+  },
+  "esc04": {
+    "total": 59.783,
+    "parrafos": [
+      11.733,
+      23.4,
+      10.6,
+      12.4
+    ]
+  },
+  "esc05": {
+    "total": 70.517,
+    "parrafos": [
+      16.333,
+      13.6,
+      21.333,
+      17.6
+    ]
+  },
+  "esc06": {
+    "total": 74.917,
+    "parrafos": [
+      12.267,
+      18.933,
+      15.867,
+      26.2
+    ]
+  },
+  "esc07": {
+    "total": 64.583,
+    "parrafos": [
+      13.933,
+      15.867,
+      21.733,
+      11.4
+    ]
+  },
+  "esc08": {
+    "total": 63.45,
+    "parrafos": [
+      19.8,
+      10.667,
+      21.333,
+      10.0
+    ]
+  },
+  "esc09": {
+    "total": 62.65,
+    "parrafos": [
+      12.2,
+      12.933,
+      18.267,
+      17.6
+    ]
+  },
+  "esc10": {
+    "total": 38.767,
+    "parrafos": [
+      10.667,
+      19.667,
+      7.333
+    ]
+  }
+}

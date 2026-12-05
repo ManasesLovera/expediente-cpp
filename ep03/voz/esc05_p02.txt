@@ -1,0 +1,1 @@
+Una rvalue reference se escribe con dos ampersands, y se enlaza a valores que están por desaparecer. Con ella, una clase puede tener un constructor de movimiento: en lugar de duplicar los datos, se queda con ellos.

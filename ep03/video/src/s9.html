@@ -1,0 +1,96 @@
+<style>
+  #s9-ok .res { font-size: 40px; }
+  #s9-c11 .log { font-size: 28px; line-height: 36px; }
+  [data-composition-id="s9"] .code.xs { font-size: 28px; line-height: 38px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:12000px"></div>
+  <div class="o" style="left:2500px;top:880px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:150deg"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. Lambdas genéricas y retorno deducido -->
+  <div class="o paper shadow anton" id="s9-tt" style="left:120px;top:60px;padding:16px 36px 8px;font-size:120px;rotate:-1.5deg">C++14</div>
+  <div class="o mono b paper-c" id="s9-pule" style="left:600px;top:110px;font-size:38px">completa y pule C++11</div>
+  <div class="o sheet shadow" id="s9-main" style="left:80px;top:280px;width:1240px;height:420px;rotate:-1deg">
+    <div class="mono meta">20_cpp14.cpp · main · C++14</div>
+    <div class="code sm" data-src="20_cpp14.cpp" data-range="15-21" data-mark="16:s9-a16:blue"></div>
+  </div>
+  <div class="o sheet shadow" id="s9-fun" style="left:80px;top:730px;width:1240px;height:130px;rotate:.8deg">
+    <div class="code xs" data-src="20_cpp14.cpp" data-range="4-4" data-mark="4:s9-f4:blue"></div>
+  </div>
+  <div class="o note" id="s9-gen" style="left:1380px;top:300px;width:500px">auto en parámetros: enteros o decimales</div>
+  <div class="o note" id="s9-ded" style="left:1380px;top:480px;width:500px">el retorno se deduce: int</div>
+
+  <!-- B. make_unique, constexpr, literales, variable templates -->
+  <div class="o sheet shadow" id="s9-top" style="left:2080px;top:60px;width:1240px;height:620px;rotate:1deg">
+    <div class="mono meta">20_cpp14.cpp · C++14</div>
+    <div class="code sm" data-src="20_cpp14.cpp" data-range="1-13" data-mark="6:s9-b6:blue,8:s9-b8:blue,13:s9-b13"></div>
+  </div>
+  <div class="chip mono shadow blue" id="s9-mu" style="left:3380px;top:90px;rotate:-4deg">make_unique</div>
+  <div class="o note" id="s9-muN" style="left:3390px;top:210px;width:460px">pareja de make_shared</div>
+  <div class="chip mono shadow" id="s9-bin" style="left:3400px;top:340px;rotate:3deg">0b1010</div>
+  <div class="chip mono shadow red" id="s9-sep" style="left:3420px;top:480px;rotate:-3deg">1'000'000</div>
+  <div class="chip mono shadow blue" id="s9-pi" style="left:3400px;top:620px;rotate:4deg">pi&lt;float&gt;</div>
+  <div class="o mono b paper-c" id="s9-bucle" style="left:2120px;top:760px;font-size:40px">constexpr con bucle: <span class="mustard">suma_hasta(4) = 10</span></div>
+
+  <!-- C. C++14 frente a C++11 -->
+  <div class="o slip out shadow" id="s9-ok" style="left:4100px;top:60px;width:900px;height:160px;rotate:-1deg">
+    <div class="lab">g++ -std=c++14 · salida</div>
+    <div class="res log" data-log="20_cpp14.log" data-lines="4-4"></div>
+  </div>
+  <div class="stamp blue" id="s9-funcS" style="left:5180px;top:80px;rotate:6deg;font-size:62px">Funciona</div>
+  <div class="o slip shadow" id="s9-c11" style="left:4080px;top:270px;width:1800px;height:560px;rotate:.5deg">
+    <div class="lab">g++ -std=c++11 · errores y avisos</div>
+    <div class="log" data-log="20_cpp14_cxx11.log" data-lines="8-8"></div>
+    <div class="log" data-log="20_cpp14_cxx11.log" data-lines="13-13"></div>
+    <div class="log" data-log="20_cpp14_cxx11.log" data-lines="21-21"></div>
+    <div class="log" data-log="20_cpp14_cxx11.log" data-lines="27-27"></div>
+    <div class="log" data-log="20_cpp14_cxx11.log" data-lines="34-34"></div>
+    <div class="log blue" data-log="20_cpp14_cxx11.log" data-lines="2-2"></div>
+    <div class="log blue" data-log="20_cpp14_cxx11.log" data-lines="17-17"></div>
+  </div>
+  <div class="stamp" id="s9-falla" style="left:5300px;top:840px;rotate:-6deg;font-size:66px">Falla en C++11</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1800px;top:950px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s9-fg1"></div></div>
+  <div class="tape" style="left:3900px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s9-rot">C++14 <span class="dot">·</span> lambdas genéricas <span class="dot">·</span> make_unique</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "tt", C[0] - 0.4, { rot: -5 });
+  K.rise(tl, "pule", C[0] + 0.2);
+  K.drop(tl, "main", C[0] + 0.4, { rot: -3 });
+  K.mark(tl, "a16", C[1]);
+  K.rise(tl, "gen", C[2]);
+  K.drop(tl, "fun", C[3], { rot: 5 });
+  K.mark(tl, "f4", C[4]);
+  K.rise(tl, "ded", C[4] + 0.4);
+  // make_unique y compañía
+  K.out(tl, "rot", C[6] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[6] - 0.7, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "top", C[6] - 0.1, { rot: 4 });
+  K.drop(tl, "mu", C[6] + 0.4, { rot: -6, gain: 0.5 });
+  K.rise(tl, "muN", C[7]);
+  K.mark(tl, "b6", C[9]);
+  K.mark(tl, "b8", C[10]);
+  K.rise(tl, "bucle", C[10] + 0.4);
+  K.drop(tl, "bin", C[11], { rot: 5, gain: 0.5 });
+  K.drop(tl, "sep", C[12], { rot: -5, gain: 0.5 });
+  K.mark(tl, "b13", C[13]);
+  K.drop(tl, "pi", C[14], { rot: 6, gain: 0.5 });
+  // C++14 frente a C++11
+  K.cam(tl, C[15] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "ok", C[15], { rot: -4 });
+  K.slam(tl, "funcS", C[16]);
+  K.slide(tl, "c11", C[17], { from: "bottom", dist: 900, rot: 2 });
+  K.slam(tl, "falla", C[18] + 0.4);
+</script>

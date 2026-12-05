@@ -1,0 +1,1 @@
+Primero, vamos a ver por qué C++11 cambió la forma de programar, y qué queremos decir cuando hablamos de C++ moderno.

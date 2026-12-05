@@ -1,0 +1,5 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 17_biblioteca.cpp -o 17_biblioteca
+[compilación: código 0]
+$ ./17_biblioteca
+3 75
+[ejecución: código 0]

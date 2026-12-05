@@ -1,0 +1,1 @@
+Con zréd, lanzar un hilo ya es parte de la biblioteca estándar. Dos hilos suman cien mil cada uno sobre el mismo total. El miútex, con lók gárd, garantiza que solo uno toque el total a la vez, y el resultado es exacto: doscientos mil. Y fiúcher recoge el valor de una tarea asíncrona: cuarenta y dos.

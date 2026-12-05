@@ -1,0 +1,5 @@
+$ g++ -std=c++03 -Wall -Wextra -pedantic 01_antes.cpp -o 01_antes
+[compilación: código 0]
+$ ./01_antes
+6
+[ejecución: código 0]

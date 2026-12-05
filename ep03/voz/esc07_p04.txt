@@ -1,0 +1,1 @@
+Las plantillas variádicas aceptan cualquier número de argumentos, de cualquier tipo. Imprime toma el primero, lo escribe, y se llama con el resto, hasta que no queda nada.

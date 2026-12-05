@@ -1,0 +1,4 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 14_constexpr.cpp -o 14_constexpr
+[compilación: código 0]
+$ ./14_constexpr
+[ejecución: código 0]

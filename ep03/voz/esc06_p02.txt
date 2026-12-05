@@ -1,0 +1,1 @@
+unique_ptr tiene un único dueño. Cuando sale de ámbito, borra el objeto por ti: es RAII aplicado a la memoria. Puedes transferir la propiedad con std::move. El puntero de origen queda vacío, y al final, el archivo se cierra solo.

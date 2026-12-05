@@ -1,0 +1,6 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 10_unique.cpp -o 10_unique
+[compilación: código 0]
+$ ./10_unique
+a vacío
+cerrado
+[ejecución: código 0]

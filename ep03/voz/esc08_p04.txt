@@ -1,0 +1,1 @@
+El error común con hilos es olvidar join. Si un thread se destruye mientras sigue unido a un hilo, el programa llama a terminate, y aborta.

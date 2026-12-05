@@ -1,0 +1,1 @@
+Y las llaves sirven para inicializar casi todo: un vector con sus valores, un máp con sus pares. Además, protegen. Con el signo igual, tres punto siete se convierte en tres, sin protestar. Con llaves, es un error: conversión con estrechamiento. Ese es el error común: creer que las llaves y el igual son lo mismo.

@@ -1,0 +1,1 @@
+Ahora vamos a ver las lambdas: funciones que escribes justo donde las necesitas. Resuelven un problema concreto: pasarle comportamiento a un algoritmo, sin crear una clase aparte.

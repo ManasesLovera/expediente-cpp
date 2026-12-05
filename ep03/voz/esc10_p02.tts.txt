@@ -1,0 +1,1 @@
+Antes, el tipo del iterador ocupaba media línea, nul era un cero, y cada niú necesitaba su dilít. Después, el compilador deduce, nul pi ti ar es un puntero, y la memoria tiene dueño. El lenguaje es el mismo; lo que cambió es cuánto trabajo hace el compilador por ti.

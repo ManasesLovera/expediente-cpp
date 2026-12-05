@@ -1,0 +1,5 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 16_variadic.cpp -o 16_variadic
+[compilación: código 0]
+$ ./16_variadic
+1 dos 3.5 c 
+[ejecución: código 0]

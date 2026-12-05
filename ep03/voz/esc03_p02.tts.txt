@@ -1,0 +1,1 @@
+Con auto, la variable toma el tipo de su inicializador. Aquí, fáind devuelve un iterador de un máp de estrings a enteros; antes había que escribir ese tipo completo, y ahora basta con auto. dékl táip hace la pregunta al revés: te da el tipo de una expresión, sin evaluarla. Y el for de rango recorre cualquier contenedor, sin iteradores a la vista.

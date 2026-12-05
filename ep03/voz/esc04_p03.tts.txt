@@ -1,0 +1,1 @@
+Los corchetes son la captura: dicen qué variables del entorno entran a la lambda. Aquí capturamos límite por valor, y cáunt if cuenta dos números mayores que cinco.

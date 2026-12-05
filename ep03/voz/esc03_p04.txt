@@ -1,0 +1,1 @@
+enum class crea enumeraciones con su propio ámbito. Sus nombres no chocan con los de otros enums, y no se convierten solas a entero: si quieres el número, lo pides con static_cast.

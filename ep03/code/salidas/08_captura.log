@@ -1,0 +1,12 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 08_captura.cpp -o 08_captura
+08_captura.cpp: In lambda function:
+08_captura.cpp:8:38: error: ‘limite’ is not captured
+    8 |               [](int x) { return x > limite; });
+      |                                      ^~~~~~
+08_captura.cpp:8:16: note: the lambda has no capture-default
+    8 |               [](int x) { return x > limite; });
+      |                ^
+08_captura.cpp:6:9: note: ‘int limite’ declared here
+    6 |     int limite = 5;
+      |         ^~~~~~
+[compilación: código 1]

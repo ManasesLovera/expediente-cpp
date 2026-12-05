@@ -1,0 +1,1 @@
+override protege contra un error silencioso. Aquí, Círculo quiere redefinir área, pero olvidó el const. Sin override, sería otra función distinta, y nadie se enteraría. Con override, el compilador avisa: está marcada override, pero no redefine nada. Y final impide que alguien herede de Círculo.

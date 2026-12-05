@@ -1,0 +1,5 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic -pthread 18_hilos.cpp -o 18_hilos
+[compilación: código 0]
+$ ./18_hilos
+200000 42
+[ejecución: código 0]

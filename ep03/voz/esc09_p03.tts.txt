@@ -1,0 +1,1 @@
+Llega méik iuník, la pareja que le faltaba a méik shérd, para no escribir niú. cónst ex pi ar se vuelve más flexible, y admite bucles. Aparecen los literales binarios, el separador de dígitos con comilla simple, y las plantillas de variables, como pi de flóut.

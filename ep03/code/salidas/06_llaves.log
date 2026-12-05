@@ -1,0 +1,6 @@
+$ g++ -std=c++11 -Wall -Wextra -pedantic 06_llaves.cpp -o 06_llaves
+06_llaves.cpp: In function ‘int main()’:
+06_llaves.cpp:3:11: error: narrowing conversion of ‘3.7000000000000002e+0’ from ‘double’ to ‘int’ [-Wnarrowing]
+    3 |     int b{3.7};    // con llaves: estrechamiento
+      |           ^~~
+[compilación: código 1]

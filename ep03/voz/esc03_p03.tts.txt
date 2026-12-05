@@ -1,0 +1,1 @@
+Nul pi ti ar resuelve una ambigüedad vieja. nul es un cero disfrazado, y su definición depende de cada implementación. Si tienes una función f para enteros y otra para punteros, f con cero elige la de enteros, y f con nul pi ti ar elige la de punteros. Pero f con nul ni siquiera compila: la llamada es ambigua.

@@ -1,0 +1,1 @@
+Para cerrar, vamos a comparar el antes y el después: cómo se veía C++03, y cómo se ve el C++ moderno.

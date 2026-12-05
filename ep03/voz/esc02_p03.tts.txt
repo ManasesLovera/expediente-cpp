@@ -1,0 +1,1 @@
+El propio Biárne Stróvstrup lo resumió así: sorprendentemente, ce más más once se siente como un lenguaje nuevo; las piezas encajan mejor que antes. La idea de fondo no cambió: abstracciones que no cuestan más que el código escrito a mano. Lo que cambió es cuánto puedes decirle al compilador.

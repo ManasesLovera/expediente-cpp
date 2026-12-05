@@ -1,0 +1,1 @@
+Cónst ex pi ar marca funciones que pueden calcularse al compilar. Factorial de cinco se comprueba con státic asért, y factorial de cuatro fija el tamaño de un arreglo. En ce más más once, eso sí, el cuerpo debía caber en un solo ritérn.

@@ -1,0 +1,1 @@
+En ce más más noventa y ocho, para ordenar de mayor a menor necesitabas una función, o un objeto función, definido lejos de donde se usaba. En ce más más once lo escribes en el mismo lugar: corchetes, parámetros y cuerpo. sórt recibe la lambda, y el número más grande, el nueve, queda primero.

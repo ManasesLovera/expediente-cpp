@@ -1,0 +1,99 @@
+<style>
+  #s5-out .res { font-size: 52px; }
+  [data-composition-id="s5"] .caja { padding: 18px 28px 14px; width: 300px; text-align: center; }
+  [data-composition-id="s5"] .buf { padding: 18px 28px 14px; width: 420px; height: 110px; }
+  [data-composition-id="s5"] .buf .mono { font-size: 30px; }
+</style>
+
+<div class="layer" data-p="0.6">
+  <div class="desk" style="width:12000px"></div>
+  <div class="o" style="left:2600px;top:880px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:80deg"></div>
+</div>
+
+<div class="layer" data-p="1">
+  <!-- A. Qué es mover -->
+  <div class="o paper shadow anton" id="s5-tt" style="left:140px;top:70px;padding:16px 36px 8px;font-size:150px;rotate:-1.5deg">T&amp;&amp;</div>
+  <div class="o mono b paper-c" id="s5-def" style="left:160px;top:300px;width:900px;font-size:38px;white-space:normal">se enlaza a valores que están por desaparecer</div>
+  <!-- copiar -->
+  <div class="o mono meta mustard" id="s5-copL" style="left:160px;top:460px;font-size:32px">Copiar</div>
+  <div class="o paper claro shadow caja" id="s5-a1" style="left:160px;top:520px"><div class="anton ink" style="font-size:56px">origen</div></div>
+  <div class="o paper p3 shadow buf" id="s5-b1" style="left:520px;top:520px"><div class="mono b">datos · datos · datos</div></div>
+  <div class="o paper p3 shadow buf" id="s5-b2" style="left:1000px;top:520px"><div class="mono b red">datos · datos · datos</div></div>
+  <div class="o note" id="s5-dup" style="left:1460px;top:540px;width:420px">duplica todo</div>
+  <!-- mover -->
+  <div class="o mono meta mustard" id="s5-movL" style="left:160px;top:720px;font-size:32px">Mover</div>
+  <div class="o paper claro shadow caja" id="s5-a2" style="left:160px;top:780px"><div class="anton ink" style="font-size:56px">origen</div></div>
+  <div class="o paper claro shadow caja" id="s5-d2" style="left:1000px;top:780px"><div class="anton blue" style="font-size:56px">destino</div></div>
+  <svg class="draw" id="s5-fl" style="left:480px;top:790px" width="500" height="100" viewBox="0 0 500 100">
+    <path d="M10 50 H480 M446 20 L484 50 L446 80" stroke="#E0A526" stroke-width="9"/>
+  </svg>
+  <div class="o note" id="s5-queda" style="left:1340px;top:800px;width:520px">se queda con los datos</div>
+
+  <!-- B. El ejemplo -->
+  <div class="o sheet shadow" id="s5-code" style="left:2080px;top:70px;width:1260px;height:600px;rotate:-1deg">
+    <div class="mono meta">09_move.cpp · C++11</div>
+    <div class="code sm" data-src="09_move.cpp" data-mark="7:s5-m7,9:s5-m9:red,10:s5-m10:blue"></div>
+  </div>
+  <div class="o slip out shadow" id="s5-out" style="left:3420px;top:120px;width:420px;height:200px;rotate:3deg">
+    <div class="lab">Salida</div>
+    <div class="res log" data-log="09_move.log" data-lines="4-4"></div>
+  </div>
+  <div class="o note" id="s5-outN" style="left:3420px;top:360px;width:460px">vector: 1000000 · s: 0</div>
+  <div class="stamp" id="s5-copia" style="left:2160px;top:730px;rotate:-5deg;font-size:62px">Copia completa</div>
+  <div class="stamp blue" id="s5-mueve" style="left:2860px;top:760px;rotate:4deg;font-size:62px">Solo el puntero</div>
+
+  <!-- C. Error común -->
+  <div class="o paper shadow anton" id="s5-err" style="left:4140px;top:80px;padding:16px 36px 8px;font-size:96px;rotate:1deg">Después de mover…</div>
+  <div class="o big" id="s5-gcc" style="left:4160px;top:300px;font-size:80px">GCC: <span class="mustard">s queda vacío</span></div>
+  <div class="o shadow" id="s5-std" style="left:4160px;top:450px;width:1040px;height:230px;rotate:-1deg">
+    <div class="paper claro" style="position:absolute;inset:0;padding:34px 48px" data-torn="lr" id="s5-stdP">
+      <div class="mono meta red">El estándar promete</div>
+      <div class="serif-i ink" style="font-size:58px;margin-top:10px">un estado <span class="hl" id="s5-hl"><span class="mk"></span>válido y no especificado</span></div>
+    </div>
+  </div>
+  <div class="stamp" id="s5-no" style="left:5080px;top:740px;rotate:-6deg;font-size:62px">Asigna o no lo toques</div>
+</div>
+
+<div class="layer" data-p="1.3">
+  <div class="o shadow" style="left:1800px;top:950px;width:520px;height:420px;rotate:10deg;filter:blur(3px)"><div class="paper p3" style="position:absolute;inset:0" data-torn="tr" id="s5-fg1"></div></div>
+  <div class="tape" style="left:4000px;top:-50px;width:260px;rotate:22deg;filter:blur(2px)"></div>
+</div>
+
+<!--OVER-->
+<div class="rotulo" id="s5-rot">rvalue references <span class="dot">·</span> move semantics <span class="dot">·</span> std::move</div>
+
+<script type="text/scene">
+  K.camSet({ x: 960, y: 540, z: 1.05 });
+  K.cam(tl, 0, { x: 960, y: 540, z: 1 }, 1.6, { sfx: false });
+  K.rise(tl, "rot", 0.5);
+  K.drop(tl, "tt", C[0] - 0.2, { rot: -5 });
+  K.rise(tl, "def", C[1]);
+  K.rise(tl, "copL", C[2]);
+  K.drop(tl, "a1", C[2] + 0.2, { rot: -4, gain: 0.5 });
+  K.drop(tl, "b1", C[2] + 0.6, { rot: 4, gain: 0.5 });
+  K.drop(tl, "b2", C[4], { rot: -3, gain: 0.5 });
+  K.rise(tl, "dup", C[4] + 0.5);
+  K.rise(tl, "movL", C[5] - 0.3);
+  K.drop(tl, "a2", C[5] - 0.1, { rot: 4, gain: 0.5 });
+  K.draw(tl, "fl", C[5] - 0.1, { dur: 0.8 });
+  K.drop(tl, "d2", C[5] + 0.2, { rot: -4, gain: 0.5 });
+  K.rise(tl, "queda", C[5] + 0.5);
+  // ejemplo
+  K.out(tl, "rot", C[6] - 0.8, { dur: 0.3 });
+  K.cam(tl, C[6] - 0.7, { x: 2960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "code", C[6], { rot: -4 });
+  K.mark(tl, "m7", C[7]);
+  K.mark(tl, "m9", C[8]);
+  K.slam(tl, "copia", C[8] + 0.8);
+  K.mark(tl, "m10", C[10]);
+  K.slam(tl, "mueve", C[11]);
+  K.drop(tl, "out", C[12], { rot: 6 });
+  K.rise(tl, "outN", C[13]);
+  // error común
+  K.cam(tl, C[16] - 0.6, { x: 4960, y: 540, z: 1 }, 1.5);
+  K.drop(tl, "err", C[16] + 0.1, { rot: 4 });
+  K.rise(tl, "gcc", C[18]);
+  K.slide(tl, "std", C[19] - 0.2, { from: "right", dist: 900, rot: 3 });
+  K.mark(tl, "hl", C[19] + 1.2, { dur: 0.7 });
+  K.slam(tl, "no", C[21]);
+</script>
