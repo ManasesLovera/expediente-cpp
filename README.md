@@ -32,6 +32,8 @@ se versionan: se regeneran con los pasos de abajo.
 - `gcc`/`g++` para compilar los snippets.
 - Servidor TTS ZONOS3-Mini local en el puerto 1919 (voces en
   español Ximena o Rodrigo).
+- Desde ep04, Chatterbox Multilingual (`chatterbox-tts` 0.1.7) en un venv local o en
+  Google Colab con GPU T4: ver [ep04/colab/README.md](ep04/colab/README.md).
 
 ## Cómo generar un episodio
 
