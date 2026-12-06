@@ -1,0 +1,1 @@
+La de C++14 nombraba cada tipo y cada paso. La de C++17 dice lo mismo con menos palabras: desempaqueta con nombres claros, crea las variables justo donde se usan, y deja que el compilador deduzca lo obvio. Eso es menos ceremonia: no se trata de escribir menos por escribir menos, sino de que lo importante se vea.

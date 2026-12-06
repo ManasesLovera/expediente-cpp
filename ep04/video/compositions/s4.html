@@ -124,7 +124,7 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
   #s4-nout .res, #s4-eout .res { font-size: 40px; }
 
       </style>
-      <div id="root" data-composition-id="s4" data-width="1920" data-height="1080" data-duration="126.4667">
+      <div id="root" data-composition-id="s4" data-width="1920" data-height="1080" data-duration="107.1">
 <div class="layer" data-p="0.6">
   <div class="desk" style="width:16000px"></div>
   <div class="o" style="left:4300px;top:860px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:120deg"></div>
@@ -154,11 +154,11 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
   </div>
   <div class="chip mono shadow red" id="s4-c1" style="left:200px;top:650px;rotate:-5deg;font-size:40px">max_users (copia 1)</div>
   <div class="chip mono shadow red" id="s4-c2" style="left:1260px;top:610px;rotate:4deg;font-size:40px">max_users (copia 2)</div>
-  <div class="o slip shadow" id="s4-err" style="left:120px;top:750px;width:1700px;height:180px;rotate:-.4deg">
+  <div class="o slip shadow" id="s4-err" style="left:120px;top:720px;width:1700px;height:170px;rotate:-.4deg">
     <div class="lab">g++ main.cpp users.cpp · enlazador · error</div>
     <div class="log" data-log="08_inline_old.log" data-lines="2-2">/usr/bin/x86_64-linux-gnu-ld.bfd: /tmp/cceVQjud.o:(.data+0x0): multiple definition of `max_users'; /tmp/ccJglpgj.o:(.data+0x0): first defined here</div>
   </div>
-  <div class="stamp" id="s4-mult" style="left:1150px;top:900px;rotate:-5deg;font-size:60px">Definición múltiple</div>
+  <div class="stamp" id="s4-mult" style="left:1180px;top:868px;rotate:-4deg;font-size:54px">Definición múltiple</div>
   <div class="o sheet shadow" id="s4-hnew" style="left:680px;top:40px;width:660px;height:220px;rotate:1deg">
     <div class="mono meta">config.h · C++17</div>
     <div class="code sm" data-src="08_inline/new/config.h" data-mark="3:s4-n3:blue">#pragma once
@@ -449,7 +449,7 @@ function hfKit(sceneId, C, CE, TEXTS) {
   return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
 }
 
-          const C = [20.04, 23.71, 26.927, 27.758, 31.298, 33.871, 35.153, 37.726, 38.944, 40.613, 42.153, 43.823, 47.427, 50.75, 54.419, 56.863, 57.5, 61.944, 63.871, 64.444, 65.403, 68.468, 71.492, 73.097, 74.702, 76.887, 81.911, 84.871, 86.992, 90.339, 91.298, 92.774, 93.669, 95.637, 97.823, 100.524, 102.516, 105.153, 108.113, 110.105, 112.871, 114.54, 117.435, 119.298, 123.161]; const CE = [23.46, 26.677, 27.508, 31.048, 33.621, 34.903, 37.476, 38.694, 40.363, 41.903, 43.573, 47.177, 49.75, 54.169, 56.613, 57.25, 61.694, 63.621, 64.194, 65.153, 67.468, 71.242, 72.847, 74.452, 76.637, 81.661, 84.621, 86.742, 90.089, 91.048, 92.524, 93.419, 94.637, 97.573, 100.274, 102.266, 104.903, 107.863, 109.855, 112.621, 114.29, 117.185, 119.048, 122.911, 124.903]; const D = 126.4667;
+          const C = [17.369, 20.413, 22.812, 23.282, 25.441, 28.264, 29.0, 31.66, 32.58, 33.796, 34.234, 35.66, 39.262, 42.028, 46.43, 47.638, 48.425, 52.021, 53.406, 53.883, 54.874, 57.732, 60.984, 61.747, 63.031, 64.612, 68.36, 72.058, 73.256, 75.774, 78.005, 78.576, 78.815, 80.366, 82.291, 85.013, 86.348, 88.554, 91.369, 92.893, 95.165, 96.56, 99.144, 100.733, 105.314]; const CE = [20.133, 22.812, 23.282, 25.161, 28.197, 29.0, 31.66, 32.289, 33.567, 33.977, 35.418, 39.096, 41.278, 46.132, 47.638, 48.348, 51.767, 53.14, 53.727, 54.75, 56.982, 60.654, 61.47, 62.75, 64.322, 68.177, 71.772, 73.256, 75.518, 78.005, 78.3, 78.815, 79.616, 81.994, 84.768, 86.348, 88.342, 91.14, 92.598, 94.878, 96.56, 98.879, 100.519, 104.984, 105.791]; const D = 107.1;
           const K = hfKit("s4", C, CE, {});
           const tl = gsap.timeline({ paused: true });
 
@@ -459,11 +459,11 @@ function hfKit(sceneId, C, CE, TEXTS) {
   K.rise(tl, "ipre", 1.000);
   K.rise(tl, "it1", 1.300);
   K.line(tl, "iu", 1.900);
-  K.rise(tl, "it2", 5.744);
-  K.rise(tl, "it3", 7.348);
-  K.slam(tl, "isel", 16.990);
-  K.cam(tl, 18.290, { x: 960, y: 540, z: 1 }, 1.4);
-  K.rise(tl, "rot", 19.790);
+  K.rise(tl, "it2", 4.988);
+  K.rise(tl, "it3", 6.346);
+  K.slam(tl, "isel", 14.569);
+  K.cam(tl, 15.869, { x: 960, y: 540, z: 1 }, 1.4);
+  K.rise(tl, "rot", 17.369);
 
   // A. una variable en un header incluido por dos archivos
   K.drop(tl, "hold", C[1], { rot: -4 });

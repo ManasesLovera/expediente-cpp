@@ -1,0 +1,1 @@
+Ahora vamos a ver cómo C++17 acorta las plantillas, con dos ideas: las fold expressions, o expresiones de plegado, y CTAD: Class Template Argument Deduction, la deducción de los argumentos de una plantilla de clase. Las dos ahorran trabajo repetitivo.

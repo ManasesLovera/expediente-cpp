@@ -1,5 +1,5 @@
 <style>
-  .s7-card { width: 540px; height: 190px; }
+  .s7-card { width: 540px; height: 240px; }
   .s7-card .head { font-size: 34px; text-transform: none; letter-spacing: .02em; }
   .s7-card .line { font-size: 30px; }
   .s7-st { font-size: 42px; }
@@ -17,15 +17,15 @@
   <div class="o card shadow s7-card" id="s7-k1" style="left:100px;top:220px;rotate:-1.5deg"><div class="head">auto_ptr</div><div class="line">lo reemplazó unique_ptr</div></div>
   <div class="o card shadow s7-card" id="s7-k2" style="left:690px;top:240px;rotate:1deg"><div class="head">register</div><div class="line">palabra clave sin uso</div></div>
   <div class="o card shadow s7-card" id="s7-k3" style="left:1280px;top:215px;rotate:-1deg"><div class="head">trígrafos</div><div class="line">??= en lugar de #</div></div>
-  <div class="o card shadow s7-card" id="s7-k4" style="left:100px;top:520px;rotate:1deg"><div class="head">random_shuffle</div><div class="line">barajar un rango</div></div>
-  <div class="o card shadow s7-card" id="s7-k5" style="left:690px;top:540px;rotate:-1deg"><div class="head">throw(int)</div><div class="line">excepciones dinámicas</div></div>
-  <div class="o card shadow s7-card" id="s7-k6" style="left:1280px;top:515px;rotate:1.5deg"><div class="head">bool++</div><div class="line">sumarle uno a un bool</div></div>
-  <div class="stamp s7-st" id="s7-x1" style="left:330px;top:340px;rotate:-8deg">Eliminado</div>
-  <div class="stamp s7-st" id="s7-x2" style="left:920px;top:360px;rotate:6deg">Eliminado</div>
-  <div class="stamp s7-st" id="s7-x3" style="left:1510px;top:335px;rotate:-5deg">Eliminado</div>
-  <div class="stamp s7-st" id="s7-x4" style="left:330px;top:640px;rotate:7deg">Eliminado</div>
-  <div class="stamp s7-st" id="s7-x5" style="left:920px;top:660px;rotate:-6deg">Eliminado</div>
-  <div class="stamp s7-st" id="s7-x6" style="left:1510px;top:635px;rotate:5deg">Eliminado</div>
+  <div class="o card shadow s7-card" id="s7-k4" style="left:100px;top:530px;rotate:1deg"><div class="head">random_shuffle</div><div class="line">barajar un rango</div></div>
+  <div class="o card shadow s7-card" id="s7-k5" style="left:690px;top:550px;rotate:-1deg"><div class="head">throw(int)</div><div class="line">excepciones dinámicas</div></div>
+  <div class="o card shadow s7-card" id="s7-k6" style="left:1280px;top:525px;rotate:1.5deg"><div class="head">bool++</div><div class="line">sumarle uno a un bool</div></div>
+  <div class="stamp s7-st" id="s7-x1" style="left:330px;top:375px;rotate:-8deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x2" style="left:920px;top:395px;rotate:6deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x3" style="left:1510px;top:370px;rotate:-5deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x4" style="left:330px;top:675px;rotate:7deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x5" style="left:920px;top:695px;rotate:-6deg">Eliminado</div>
+  <div class="stamp s7-st" id="s7-x6" style="left:1510px;top:670px;rotate:5deg">Eliminado</div>
 
   <!-- B. bool++ y lo que GCC todavía acepta -->
   <div class="o sheet shadow" id="s7-bcode" style="left:2060px;top:80px;width:520px;height:300px;rotate:-1.5deg">
@@ -56,9 +56,9 @@
   <div class="o card shadow s7-card" id="s7-o1" style="left:4100px;top:300px;rotate:-1deg"><div class="head">std::iterator</div><div class="line">clase base de iteradores</div></div>
   <div class="o card shadow s7-card" id="s7-o2" style="left:4690px;top:320px;rotate:1.2deg"><div class="head">result_of</div><div class="line">tipo de una llamada</div></div>
   <div class="o card shadow s7-card" id="s7-o3" style="left:5280px;top:295px;rotate:-.8deg"><div class="head">&lt;codecvt&gt;</div><div class="line">conversión de textos</div></div>
-  <div class="stamp s7-st" id="s7-y1" style="left:4330px;top:420px;rotate:-6deg">Obsoleto</div>
-  <div class="stamp s7-st" id="s7-y2" style="left:4920px;top:440px;rotate:5deg">Obsoleto</div>
-  <div class="stamp s7-st" id="s7-y3" style="left:5510px;top:415px;rotate:-4deg">Obsoleto</div>
+  <div class="stamp s7-st" id="s7-y1" style="left:4330px;top:455px;rotate:-6deg">Obsoleto</div>
+  <div class="stamp s7-st" id="s7-y2" style="left:4920px;top:475px;rotate:5deg">Obsoleto</div>
+  <div class="stamp s7-st" id="s7-y3" style="left:5510px;top:450px;rotate:-4deg">Obsoleto</div>
 </div>
 
 <div class="layer" data-p="1.3">
@@ -92,7 +92,7 @@
   K.drop(tl, "bcode", C[10] - 0.3, { rot: -4 });
   K.mark(tl, "b3", C[10] + 0.4);
   K.slide(tl, "w14", C[10] + 0.6, { from: "right", dist: 900, rot: 2 });
-  K.slide(tl, "e17", C[11], { from: "right", dist: 900, rot: -2 });
+  K.slide(tl, "e17", C[11], { from: "right", dist: 900, rot: 0 });
   K.slam(tl, "err", C[11] + 0.7);
   K.slide(tl, "reg", C[14] - 0.2, { from: "bottom", dist: 700, rot: 2 });
   K.slide(tl, "ap", C[14] + 0.8, { from: "bottom", dist: 700, rot: -2 });

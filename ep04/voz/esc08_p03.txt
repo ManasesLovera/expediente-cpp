@@ -1,0 +1,1 @@
+En el próximo expediente llega C++20, con cuatro grandes novedades: conceptos, rangos, módulos y corrutinas. Te espero ahí.

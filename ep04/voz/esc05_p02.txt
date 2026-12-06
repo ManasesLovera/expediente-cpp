@@ -1,0 +1,1 @@
+optional guarda un valor que puede estar, o no estar. Antes, para decir no lo encontré, se usaban trucos: devolver cero, o menos uno, y esperar que todos recordaran el acuerdo. Con optional, find_age devuelve la edad de Ana, o nullopt, que significa nada. Y value_or te deja elegir un valor de reserva para cuando no hay nada.

@@ -43,7 +43,8 @@ metadatos guardados en `img_src/*.json`.
 | Voz | Voz por defecto del modelo (`conds.pt` incluido en los pesos), sin clonar ninguna voz real |
 | Modelo | Chatterbox Multilingual (`t3_mtl23ls_v2.safetensors`, `s3gen.pt`, `ve.pt`), paquete `chatterbox-tts` 0.1.7, idioma `es` |
 | Proveedor | Resemble AI (<https://github.com/resemble-ai/chatterbox>, pesos en <https://huggingface.co/ResembleAI/chatterbox>, revisión `5bb1f6ee`), licencia MIT |
-| Ejecución | Local, solo CPU (torch 2.6.0+cpu, Python 3.11, venv `../test/.venv`), `nice -n 19`, 4 hilos |
-| Parámetros | Semilla 1979 por oración, `exaggeration` 0.5, `cfg_weight` 0.5, `temperature` 0.8 (valores por defecto); una oración por llamada, silencios de borde recortados, 0,30 s entre oraciones (`tools/narrar.py`) |
+| Ejecución | Mixta. Local en CPU (torch 2.6.0+cpu, Python 3.11, venv `../test/.venv`, `nice -n 19`, 4 hilos): 8 párrafos (esc01_p01, esc02_p01–p04, esc03_p02–p03, esc04_p01). Google Colab con GPU NVIDIA T4 (mismo paquete y revisión, `device="cuda"`, Python 3.13): los otros 18 párrafos |
+| Reparación | 13 oraciones que el modelo alargó con relleno o ruido se regeneraron en local con semillas 1980–1984 y un tope de tokens, eligiendo la de ritmo normal (`tools/reparar.py`, registro en `voz/reparar.log`) |
+| Parámetros | Semilla 1979 por oración (1980–1984 en las oraciones reparadas), `exaggeration` 0.5, `cfg_weight` 0.5, `temperature` 0.8 (valores por defecto); una oración por llamada, silencios de borde recortados, 0,30 s entre oraciones (`tools/narrar.py`) |
 | Marca de agua | Chatterbox añade una marca de agua inaudible (Perth) a todo audio generado |
-| Servicios en la nube | Ninguno (solo la descarga inicial de los pesos desde Hugging Face) |
+| Servicios en la nube | Google Colab (GPU T4) para 18 párrafos, porque en local el equipo iba a ~38 s por segundo de audio; descarga de pesos desde Hugging Face |

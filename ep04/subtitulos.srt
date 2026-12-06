@@ -1,0 +1,755 @@
+1
+00:00:00,600 --> 00:00:05,400
+Este programa busca peras en un inventario,
+y después imprime todo lo que hay.
+
+2
+00:00:05,498 --> 00:00:10,569
+Arriba está escrito en C++14: fíjate cuántas
+palabras gasta solo en nombrar tipos.
+
+3
+00:00:10,697 --> 00:00:13,181
+Abajo está el mismo programa en C++17.
+
+4
+00:00:13,310 --> 00:00:18,190
+Hace exactamente lo mismo,
+y la salida es idéntica.
+
+5
+00:00:18,301 --> 00:00:21,145
+Lo que desapareció es la ceremonia:
+palabras que el compilador ya sabía.
+
+6
+00:00:21,303 --> 00:00:26,950
+C++17 se publicó en diciembre de
+2017, y este es su expediente.
+
+7
+00:00:32,800 --> 00:00:36,840
+Empecemos por tres herramientas para
+desempaquetar datos y tomar decisiones:
+
+8
+00:00:36,982 --> 00:00:41,518
+los structured bindings, el if con
+inicializador y el if constexpr.
+
+9
+00:00:41,656 --> 00:00:46,240
+Las tres resuelven lo mismo: código
+que da vueltas para decir algo simple.
+
+10
+00:00:47,690 --> 00:00:49,780
+Primero, un poco de contexto.
+
+11
+00:00:49,882 --> 00:00:52,820
+En C++, una función
+devuelve una sola cosa.
+
+12
+00:00:52,928 --> 00:00:56,629
+Si quieres devolver dos, por ejemplo un
+nombre y un puntaje, los guardas en un pair:
+
+13
+00:00:56,766 --> 00:00:58,532
+una cajita con dos compartimentos.
+
+14
+00:00:58,669 --> 00:01:02,155
+El problema es sacarlos, porque los
+compartimentos se llaman first y second,
+
+15
+00:01:02,195 --> 00:01:03,695
+y esos nombres no dicen nada.
+
+16
+00:01:03,830 --> 00:01:08,639
+Con los structured bindings abres la
+caja y le pones nombre a cada pieza,
+
+17
+00:01:08,777 --> 00:01:12,730
+en una sola línea: auto, y
+entre corchetes, name y score.
+
+18
+00:01:12,770 --> 00:01:16,536
+El error común: tienes que poner tantos
+nombres como piezas tiene la caja.
+
+19
+00:01:16,660 --> 00:01:20,039
+Si pides tres nombres para una caja
+de dos, el programa no compila.
+
+20
+00:01:20,639 --> 00:01:22,359
+Ahora, el if con inicializador.
+
+21
+00:01:22,494 --> 00:01:26,126
+Muchas veces creas una variable
+solo para revisarla en un if.
+
+22
+00:01:26,242 --> 00:01:29,774
+Por ejemplo, buscas una manzana en el
+inventario, y guardas el resultado en it,
+
+23
+00:01:29,814 --> 00:01:32,855
+que es como un dedo que
+apunta a lo que encontraste.
+
+24
+00:01:32,989 --> 00:01:38,420
+En C++17 puedes crear esa variable dentro
+del mismo if, antes de un punto y coma.
+
+25
+00:01:38,561 --> 00:01:41,329
+La ventaja es que la variable
+vive solo dentro del if.
+
+26
+00:01:41,422 --> 00:01:44,802
+Si intentas usarla después, el
+compilador te dice que no existe.
+
+27
+00:01:44,982 --> 00:01:48,577
+Así no quedan variables sueltas
+en el resto del programa.
+
+28
+00:01:49,177 --> 00:01:50,806
+Y el if constexpr.
+
+29
+00:01:50,982 --> 00:01:54,812
+Para entenderlo hay que saber
+qué es una plantilla, o template:
+
+30
+00:01:54,945 --> 00:01:59,318
+una receta de función que el compilador
+cocina para cada tipo de dato que le pases.
+
+31
+00:01:59,455 --> 00:02:03,321
+Esta receta, describe,
+recibe un número o un texto.
+
+32
+00:02:03,413 --> 00:02:07,354
+Con un if normal, el compilador
+cocina las dos ramas para cada tipo,
+
+33
+00:02:07,394 --> 00:02:08,931
+aunque una nunca se ejecute.
+
+34
+00:02:09,070 --> 00:02:14,241
+Y con un texto, la rama de los números
+no tiene sentido: el programa no compila.
+
+35
+00:02:14,342 --> 00:02:17,363
+Con if constexpr, la
+decisión se toma al compilar,
+
+36
+00:02:17,403 --> 00:02:19,795
+y la rama que no sirve se descarta.
+
+37
+00:02:22,367 --> 00:02:26,872
+Ahora vamos a ver cómo C++17 acorta
+las plantillas, con dos ideas:
+
+38
+00:02:27,000 --> 00:02:31,047
+las fold expressions, o
+expresiones de plegado, y CTAD:
+
+39
+00:02:31,137 --> 00:02:32,898
+Class Template Argument Deduction,
+
+40
+00:02:32,938 --> 00:02:35,962
+la deducción de los argumentos
+de una plantilla de clase.
+
+41
+00:02:36,072 --> 00:02:38,387
+Las dos ahorran trabajo repetitivo.
+
+42
+00:02:39,837 --> 00:02:43,843
+Imagina una función sum que acepta
+cualquier cantidad de números: dos,
+
+43
+00:02:43,987 --> 00:02:45,635
+cuatro o diez.
+
+44
+00:02:45,743 --> 00:02:48,731
+En C++14 había que
+escribirla con un truco:
+
+45
+00:02:48,876 --> 00:02:53,066
+una versión suma el primer número
+y se llama a sí misma con el resto,
+
+46
+00:02:53,210 --> 00:02:53,892
+hasta quedarse sin números.
+
+47
+00:02:53,932 --> 00:02:58,518
+Funciona, pero hay que leerla
+dos veces para entenderla.
+
+48
+00:02:58,698 --> 00:03:03,709
+En C++17 cabe en una línea:
+values, más, y tres puntos.
+
+49
+00:03:03,855 --> 00:03:07,592
+Eso es una fold expression: toma la
+lista y la pliega con el signo más,
+
+50
+00:03:07,727 --> 00:03:09,263
+como un papel doblado en acordeón.
+
+51
+00:03:09,412 --> 00:03:10,612
+El resultado es el mismo: diez.
+
+52
+00:03:11,207 --> 00:03:12,915
+CTAD quita otra repetición.
+
+53
+00:03:13,092 --> 00:03:16,532
+Un pair o un vector son
+plantillas de clase:
+
+54
+00:03:16,655 --> 00:03:21,799
+cajas que pueden guardar cualquier tipo
+de dato, pero antes tenías que decir cuál,
+
+55
+00:03:21,902 --> 00:03:23,444
+entre los signos de menor y mayor.
+
+56
+00:03:23,484 --> 00:03:26,953
+Desde C++17, el compilador lo deduce
+de los valores que pones dentro.
+
+57
+00:03:27,055 --> 00:03:32,052
+Un pair con siete y dos punto cinco ya
+sabe que guarda un entero y un decimal.
+
+58
+00:03:32,196 --> 00:03:36,096
+El error común: un vector con Ana y Luis
+entre comillas no es un vector de strings.
+
+59
+00:03:36,199 --> 00:03:41,695
+Para C++, un texto entre comillas es un
+puntero a letras, y eso es lo que deduce.
+
+60
+00:03:41,821 --> 00:03:45,382
+Por eso, pedirle el tamaño
+al primer nombre no compila.
+
+61
+00:03:45,505 --> 00:03:47,778
+Cuando el tipo importa, escríbelo.
+
+62
+00:03:50,333 --> 00:03:53,916
+Vamos ahora con cuatro cambios
+que quitan repetición al declarar:
+
+63
+00:03:54,021 --> 00:04:00,110
+las variables inline, los namespaces
+anidados, atributos como nodiscard,
+
+64
+00:04:00,150 --> 00:04:00,976
+y la copy elision garantizada.
+
+65
+00:04:01,016 --> 00:04:04,852
+Algunos nombres suenan técnicos,
+pero la idea de cada uno es sencilla.
+
+66
+00:04:06,302 --> 00:04:09,216
+Los programas grandes se
+reparten en muchos archivos.
+
+67
+00:04:09,346 --> 00:04:12,175
+Lo que comparten va en un
+archivo de cabecera, un header,
+
+68
+00:04:12,215 --> 00:04:14,244
+que se copia dentro de cada
+archivo que lo incluye.
+
+69
+00:04:14,374 --> 00:04:17,893
+Si en el header defines una
+variable, como max_users,
+
+70
+00:04:17,933 --> 00:04:22,650
+cada archivo recibe su propia copia,
+y al juntarlos, el enlazador protesta:
+
+71
+00:04:22,729 --> 00:04:23,127
+definición múltiple.
+
+72
+00:04:23,167 --> 00:04:28,155
+Con la palabra inline, C++17
+te deja definirla en el header,
+
+73
+00:04:28,195 --> 00:04:30,361
+y todos comparten la misma variable.
+
+74
+00:04:30,961 --> 00:04:35,215
+Los namespaces son como
+apellidos para los nombres,
+
+75
+00:04:35,363 --> 00:04:36,531
+para que dos librerías no choquen.
+
+76
+00:04:36,571 --> 00:04:40,850
+Antes, un apellido de tres niveles
+se escribía con tres pares de llaves.
+
+77
+00:04:40,954 --> 00:04:46,065
+Ahora basta con una línea: shop, cart
+y tax, separados por dos puntos dobles.
+
+78
+00:04:46,665 --> 00:04:50,553
+Los atributos son notas para el
+compilador, entre doble corchete.
+
+79
+00:04:50,680 --> 00:04:53,405
+nodiscard significa: no
+ignores lo que te devuelvo.
+
+80
+00:04:53,545 --> 00:04:57,253
+Si la función save responde verdadero
+o falso para avisar si pudo guardar,
+
+81
+00:04:57,293 --> 00:05:02,149
+y alguien la llama sin mirar la
+respuesta, el compilador le da un aviso.
+
+82
+00:05:02,189 --> 00:05:07,708
+C++17 trae también maybe_unused, para
+decir: sé que no uso esto, y fallthrough,
+
+83
+00:05:07,748 --> 00:05:08,948
+para los switch.
+
+84
+00:05:09,299 --> 00:05:11,077
+Y la copy elision garantizada.
+
+85
+00:05:11,224 --> 00:05:15,241
+Cuando una función devuelve un
+objeto, antes se fabricaba adentro,
+
+86
+00:05:15,281 --> 00:05:17,425
+y luego se copiaba o se movía afuera.
+
+87
+00:05:17,487 --> 00:05:21,681
+Los compiladores solían saltarse ese
+paso, pero no estaba garantizado.
+
+88
+00:05:21,826 --> 00:05:25,453
+Este Ticket no se puede
+copiar ni mover: en C++14,
+
+89
+00:05:25,493 --> 00:05:27,962
+devolverlo desde una función es un error.
+
+90
+00:05:28,077 --> 00:05:34,067
+En C++17, el objeto se construye
+directamente en su destino final,
+
+91
+00:05:34,247 --> 00:05:35,447
+así que compila y funciona.
+
+92
+00:05:37,433 --> 00:05:42,787
+Ahora vamos a ver los tipos de vocabulario:
+optional, variant, any y string_view.
+
+93
+00:05:42,919 --> 00:05:46,860
+Se llaman así porque le dan palabras
+al código para decir cosas comunes:
+
+94
+00:05:47,001 --> 00:05:51,192
+puede que no haya nada, es una
+cosa u otra, es cualquier cosa,
+
+95
+00:05:51,372 --> 00:05:52,572
+y solo estoy mirando este texto.
+
+96
+00:05:53,275 --> 00:05:56,745
+optional guarda un valor
+que puede estar, o no estar.
+
+97
+00:05:56,842 --> 00:06:01,815
+Antes, para decir no lo encontré, se
+usaban trucos: devolver cero, o menos uno,
+
+98
+00:06:01,855 --> 00:06:04,567
+y esperar que todos recordaran el acuerdo.
+
+99
+00:06:04,684 --> 00:06:10,250
+Con optional, find_age devuelve la edad
+de Ana, o nullopt, que significa nada.
+
+100
+00:06:10,363 --> 00:06:14,615
+Y value_or te deja elegir un valor
+de reserva para cuando no hay nada.
+
+101
+00:06:15,215 --> 00:06:19,540
+variant guarda una sola cosa,
+de una lista cerrada de tipos,
+
+102
+00:06:19,662 --> 00:06:21,181
+y siempre sabe cuál tiene.
+
+103
+00:06:21,289 --> 00:06:24,216
+Esta celda puede tener
+un entero o un texto.
+
+104
+00:06:24,326 --> 00:06:26,962
+Si le pides el tipo equivocado,
+no te devuelve basura:
+
+105
+00:06:27,021 --> 00:06:29,856
+lanza un error que puedes atrapar.
+
+106
+00:06:29,986 --> 00:06:32,806
+any va más lejos: guarda un
+valor de casi cualquier tipo.
+
+107
+00:06:32,986 --> 00:06:37,846
+Es flexible, pero para sacarlo
+tienes que saber el tipo exacto,
+
+108
+00:06:38,026 --> 00:06:39,253
+así que conviene usarlo poco.
+
+109
+00:06:39,853 --> 00:06:43,277
+Y string_view: una ventana para
+mirar un texto sin copiarlo.
+
+110
+00:06:43,416 --> 00:06:48,174
+Una función como count_spaces puede recibir
+un string o un texto entre comillas,
+
+111
+00:06:48,354 --> 00:06:49,533
+y ninguno se copia.
+
+112
+00:06:49,573 --> 00:06:51,448
+Pero una ventana no es
+dueña de lo que mira.
+
+113
+00:06:51,628 --> 00:06:55,766
+Ser dueño significa ser el responsable
+de guardar ese texto en memoria,
+
+114
+00:06:55,806 --> 00:06:57,765
+y de liberarlo al final.
+
+115
+00:06:57,826 --> 00:07:00,223
+Aquí está el error común: make_greeting
+devuelve un string temporal,
+
+116
+00:07:00,354 --> 00:07:04,168
+que se destruye al terminar la línea.
+
+117
+00:07:04,315 --> 00:07:06,711
+La ventana se queda mirando
+memoria que ya se liberó.
+
+118
+00:07:06,856 --> 00:07:10,070
+Compila sin avisos, pero el
+sanitizer de direcciones lo atrapa:
+
+119
+00:07:10,190 --> 00:07:12,631
+uso de memoria después de liberarla.
+
+120
+00:07:12,715 --> 00:07:16,398
+La regla es simple: el texto
+debe vivir más que la ventana.
+
+121
+00:07:18,967 --> 00:07:22,660
+Ahora vamos a ver dos regalos de
+la biblioteca estándar: filesystem,
+
+122
+00:07:22,700 --> 00:07:25,646
+para trabajar con archivos y
+carpetas, y los algoritmos paralelos,
+
+123
+00:07:25,686 --> 00:07:28,437
+para repartir trabajo entre
+los núcleos del procesador.
+
+124
+00:07:29,887 --> 00:07:32,725
+Antes, para crear una
+carpeta o listar archivos,
+
+125
+00:07:32,765 --> 00:07:36,827
+cada sistema operativo tenía su propia
+forma, o había que usar una librería externa.
+
+126
+00:07:36,944 --> 00:07:42,990
+filesystem nació en la librería Boost,
+pasó por una especificación técnica de ISO,
+
+127
+00:07:43,170 --> 00:07:43,962
+y en C++17 entró al estándar.
+
+128
+00:07:44,002 --> 00:07:49,063
+Este programa crea la carpeta report,
+escribe un archivo, y lo lista con su tamaño:
+
+129
+00:07:49,199 --> 00:07:51,895
+notes.txt, cinco bytes.
+
+130
+00:07:52,495 --> 00:07:55,494
+Los algoritmos paralelos reciben
+un primer argumento nuevo:
+
+131
+00:07:55,641 --> 00:07:57,127
+la política de ejecución.
+
+132
+00:07:57,256 --> 00:08:02,716
+Con par, le das permiso a sort para
+repartir el trabajo en varios hilos,
+
+133
+00:08:02,896 --> 00:08:05,086
+que son como varios trabajadores a la vez.
+
+134
+00:08:05,266 --> 00:08:06,663
+Pero es un permiso, no una orden.
+
+135
+00:08:06,703 --> 00:08:10,049
+En esta máquina, GCC sin la
+librería TBB compila y ordena bien,
+
+136
+00:08:10,089 --> 00:08:11,464
+pero usa un solo hilo.
+
+137
+00:08:11,504 --> 00:08:14,922
+Antes de suponer que algo
+va más rápido, mídelo.
+
+138
+00:08:17,500 --> 00:08:22,847
+Ahora vamos a ver qué se eliminó en
+C++17, y qué quedó obsoleto: es decir,
+
+139
+00:08:22,887 --> 00:08:25,750
+que todavía existe, pero
+ya no se recomienda.
+
+140
+00:08:27,200 --> 00:08:28,979
+C++17 limpió la casa.
+
+141
+00:08:29,019 --> 00:08:35,181
+Quitó auto_ptr, el puntero inteligente
+que ya había reemplazado unique_ptr.
+
+142
+00:08:35,309 --> 00:08:37,794
+Quitó la palabra register,
+los trígrafos, random_shuffle,
+
+143
+00:08:37,834 --> 00:08:41,419
+y las viejas especificaciones
+de excepciones dinámicas.
+
+144
+00:08:41,551 --> 00:08:43,962
+Y quitó algo curioso:
+sumarle uno a un bool,
+
+145
+00:08:44,002 --> 00:08:46,332
+un valor que solo puede
+ser verdadero o falso.
+
+146
+00:08:46,425 --> 00:08:49,671
+En C++14 era solo un aviso.
+
+147
+00:08:49,777 --> 00:08:52,148
+En C++17 es un error.
+
+148
+00:08:52,748 --> 00:08:53,469
+Ojo:
+
+149
+00:08:53,509 --> 00:08:57,682
+que el estándar quite algo no significa
+que tu compilador lo rechace al instante.
+
+150
+00:08:57,811 --> 00:09:03,302
+GCC todavía acepta register y
+auto_ptr, pero con un aviso.
+
+151
+00:09:03,342 --> 00:09:04,210
+Trata esos avisos como errores.
+
+152
+00:09:04,250 --> 00:09:10,748
+Y entre lo obsoleto quedaron std::iterator,
+result_of y la cabecera codecvt.
+
+153
+00:09:13,300 --> 00:09:16,210
+Para cerrar, volvamos a las
+dos hojas del principio.
+
+154
+00:09:17,660 --> 00:09:21,335
+La de C++14 nombraba
+cada tipo y cada paso.
+
+155
+00:09:21,375 --> 00:09:28,339
+La de C++17 dice lo mismo con menos
+palabras: desempaqueta con nombres claros,
+
+156
+00:09:28,379 --> 00:09:33,445
+crea las variables justo donde se usan, y
+deja que el compilador deduzca lo obvio.
+
+157
+00:09:33,543 --> 00:09:39,493
+Eso es menos ceremonia: no se trata
+de escribir menos por escribir menos,
+
+158
+00:09:39,533 --> 00:09:42,052
+sino de que lo importante se vea.
+
+159
+00:09:42,652 --> 00:09:48,631
+En el próximo expediente llega C++20,
+con cuatro grandes novedades: conceptos,
+
+160
+00:09:48,671 --> 00:09:50,599
+rangos, módulos y corrutinas.
+
+161
+00:09:50,639 --> 00:09:51,839
+Te espero ahí.

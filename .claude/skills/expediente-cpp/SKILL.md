@@ -36,8 +36,12 @@ la eligió tras una prueba en `test/` (carpeta excluida de git con `.git/info/ex
   (`voz/escNN_pMM.wav`). Correr: `HILOS=4 nice -n 19 ../test/.venv/bin/python tools/narrar.py [N | N.P]`.
   torch y chatterbox se importan solo al generar, así `tiempos.py` sigue importando `a_tts`/`escenas` con el
   `python3` del sistema.
-- Velocidad: ≈ 9–12 × tiempo real en este i7 (más si otra cosa usa CPU: no correr `check`/snapshots a la vez si
-  hay prisa). La primera carga del modelo tarda ~6 min. ~1550 palabras ≈ 2 h.
+- Velocidad real en ep04: ≈ 20–40 × tiempo real en este i7 (la prueba corta daba 9–12 ×; con la RAM llena y el
+  swap al 100 % se hunde). Un episodio de ~10 min de voz ≈ 6 h en local: **mejor generarlo en Colab con GPU T4**
+  (≈ 10 min). Ver sección 11.
+- Revisar siempre el ritmo por oración (caracteres por segundo): Chatterbox a veces alarga una oración corta con
+  relleno o ruido (9–10 s para una frase de 3 s). `tools/reparar.py esc08_p01:0 …` regenera solo esas oraciones
+  con otras semillas y un tope de tokens, y las empalma en el WAV del párrafo.
 - Diccionario: los términos en inglés se escriben "a la española" (`estráctchurd báindings`, `iuník pointer`,
   `no discárd`). Quitar del guion las comas que no son pausa al hablar: Chatterbox frena en cada coma.
 - En `CREDITS.md` de cada episodio va la sección **"Voz de la narración"** (voz, modelo, proveedor, ejecución
@@ -120,11 +124,11 @@ python3 epNN/tools/build.py               # compositions/*.html, index.html, cue
 python3 epNN/tools/mezcla.py              # mezcla y master
 cd epNN/video && npx hyperframes check    # debe decir "Check passed"
 npx hyperframes snapshot --at <tiempos> --no-end -o <dir>   # revisar cada estación
-nice -n 19 npx hyperframes render -o renders/epNN_render.mp4 --quality looks --workers 1   # SIEMPRE bajo CPU (ver abajo)
+nice -n 19 npx hyperframes render -o renders/epNN_render.mp4 --quality looks --workers 2   # nunca más de 2 (ver abajo)
 ```
 
 **Render siempre en modo bajo CPU (obligatorio).** Con `--workers auto` el equipo del usuario se congela; prefiere
-esperar más. Usa `nice -n 19` y `--workers 1` en `render`, y `nice -n 19` en `check`, `snapshot`, `narrar.py`,
+esperar más. Usa `nice -n 19` y `--workers 2` en `render` (el usuario lo subió de 1 a 2 en ep04; no más), y `nice -n 19` en `check`, `snapshot`, `narrar.py`,
 `soundtrack.py` y `mezcla.py`; corre el render en segundo plano. No subas los workers para ganar tiempo.
 
 Remux final con el master: `ffmpeg -i render.mp4 -i ../audio/mezcla_master.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart epNN.mp4`, y verificar con `ebur128=peak=true`.
@@ -169,3 +173,25 @@ Remux final con el master: `ffmpeg -i render.mp4 -i ../audio/mezcla_master.wav -
 - Sello de la ficha de capítulo en `left:860px` (en 1060 se salía de la carpeta).
 - Antes/después "como hojas del expediente": hoja vieja a la izquierda con tachón SVG y sello, hoja nueva encima a la derecha solapando solo el margen (sin tapar código, sin `content_overlap`).
 - Render con poca CPU **siempre** (pedido del usuario: la PC se congelaba con varios workers y prefiere esperar): `nice -n 19 npx hyperframes render --workers 1`; check, snapshots, voz y audio también con `nice -n 19`. Ver sección 7.
+
+## 11. Lecciones del episodio 4
+
+- Voz con Chatterbox: en local tardaba ~38 s por segundo de audio (RAM llena, swap al 100 %). Se generaron 18
+  párrafos en Google Colab (GPU T4, gratis) con `narrar_colab.ipynb` + `colab_ep04.zip`: los `.tts.txt` ya pasados
+  por el diccionario y un script con el mismo código de `narrar.py` y `device="cuda"`. El usuario sube el zip,
+  ejecuta todo y descarga `voz_ep04.zip` (queda en `~/Downloads`). Excluir esos zips de git.
+- En Colab: `pip install chatterbox-tts==0.1.7` deja un `torchvision` incompatible con torch 2.6 y la importación
+  falla (`operator torchvision::nms does not exist`): el notebook debe hacer `pip uninstall -y torchvision`.
+  Generar en un proceso aparte (`!python script.py`) evita reiniciar el kernel tras instalar.
+- Fijar la revisión de Hugging Face con `snapshot_download(revision=…)` + `from_local` (`from_pretrained` usa `main`).
+- Párrafos de CPU y de GPU no son idénticos con la misma semilla, pero el cambio cae en el límite de párrafo y no se
+  nota. `narrar.py --unir` une WAV ya existentes sin regenerar.
+- 13 de 26 párrafos tenían alguna oración estirada (relleno o ruido final). Detección sin ASR: las pausas de 0,30 s
+  entre oraciones son ceros exactos, así se separa cada oración y se mide caracteres/s (normal 14–20; < 9 es
+  sospechoso). `tools/reparar.py` las regenera con semillas 1980–1984 y `max_new_tokens` limitado a ~1,8 × la
+  duración esperada, para que un intento que divaga se corte pronto.
+- La CPU quedó clavada en ~320 MHz (por debajo del mínimo de 800 MHz, con avisos térmicos de `amdgpu` en el log):
+  limitación de hardware, no se arregla sin `sudo`; reiniciar la devolvió a ~3 GHz. Si todo va 10 × más lento,
+  mirar `grep MHz /proc/cpuinfo` antes de esperar.
+- `content_overlap` falso al deslizar una hoja inclinada (`K.slide` con `rot`): con `rot: 0` desaparece.
+- Duración final con público principiante: 9:55 para ~1650 palabras (por encima de los 7–9 min previstos).

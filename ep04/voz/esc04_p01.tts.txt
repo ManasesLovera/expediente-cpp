@@ -1,0 +1,1 @@
+Vamos ahora con cuatro cambios que quitan repetición al declarar: las variables inláin, los néim speises anidados, atributos como no discárd, y la cópi elíshon garantizada. Algunos nombres suenan técnicos, pero la idea de cada uno es sencilla.

@@ -214,7 +214,10 @@ def unir(n: int, partes: list[Path]) -> None:
 def main() -> int:
     VOZ.mkdir(exist_ok=True)
     todas = escenas()
-    pedidos = sys.argv[1:] or [str(n) for n in todas]
+    args = sys.argv[1:]
+    solo_unir = "--unir" in args  # WAV ya generados (p. ej. en Colab): solo escribe textos y une
+    args = [a for a in args if a != "--unir"]
+    pedidos = args or [str(n) for n in todas]
     for pedido in pedidos:
         n, _, p = pedido.partition(".")
         n = int(n)
@@ -225,7 +228,8 @@ def main() -> int:
             tts = a_tts(parrafo)
             base.with_suffix(".txt").write_text(re.sub(r"\s*\[F\d+\]", "", parrafo) + "\n", encoding="utf-8")
             base.with_suffix(".tts.txt").write_text(tts + "\n", encoding="utf-8")
-            generar(tts, base.with_suffix(".wav"))
+            if not solo_unir:
+                generar(tts, base.with_suffix(".wav"))
             print(f"OK {base.name}.wav {duracion(base.with_suffix('.wav')):.2f}s", flush=True)
         unir(n, [VOZ / f"esc{n:02d}_p{i:02d}.wav" for i in range(1, len(todas[n]) + 1)])
 

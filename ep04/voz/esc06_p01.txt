@@ -1,0 +1,1 @@
+Ahora vamos a ver dos regalos de la biblioteca estándar: filesystem, para trabajar con archivos y carpetas, y los algoritmos paralelos, para repartir trabajo entre los núcleos del procesador.

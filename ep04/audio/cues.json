@@ -2,1156 +2,1156 @@
  {
   "scene": "s1",
   "name": "papel",
-  "t": 12.472,
+  "t": 10.537,
   "gain": 0.8
  },
  {
   "scene": "s1",
   "name": "whoosh",
-  "t": 12.482,
+  "t": 10.547,
   "gain": 0.3333333333333333
  },
  {
   "scene": "s1",
   "name": "cinta",
-  "t": 13.332,
+  "t": 11.397,
   "gain": 0.55
  },
  {
   "scene": "s1",
   "name": "whoosh",
-  "t": 18.269,
+  "t": 16.342,
   "gain": 0.32461650943380504
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 18.634,
+  "t": 16.707,
   "gain": 0.8
  },
  {
   "scene": "s1",
   "name": "sello",
-  "t": 19.554,
+  "t": 17.627,
   "gain": 0.9
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 20.092,
+  "t": 18.301,
   "gain": 0.5
  },
  {
   "scene": "s1",
   "name": "sello",
-  "t": 22.66,
+  "t": 20.579,
   "gain": 0.9
  },
  {
   "scene": "s1",
   "name": "whoosh",
-  "t": 25.248,
+  "t": 21.378,
   "gain": 0.5
  },
  {
   "scene": "s1",
   "name": "tecleo",
-  "t": 26.073,
+  "t": 22.203,
   "gain": 0.55,
   "dur": 0.85
  },
  {
   "scene": "s1",
   "name": "sello",
-  "t": 29.87,
+  "t": 26.742,
   "gain": 0.9
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 30.85,
+  "t": 27.722,
   "gain": 0.4
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 31.05,
+  "t": 27.922,
   "gain": 0.4
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 31.25,
+  "t": 28.122,
   "gain": 0.4
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 31.45,
+  "t": 28.322,
   "gain": 0.4
  },
  {
   "scene": "s1",
   "name": "papel",
-  "t": 31.65,
+  "t": 28.522,
   "gain": 0.4
  },
  {
   "name": "carpeta",
-  "t": 35.483,
+  "t": 30.65,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "tecleo",
-  "t": 36.683,
+  "t": 31.85,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "name": "carpeta",
-  "t": 36.733,
+  "t": 31.9,
   "gain": 0.5
  },
  {
   "scene": "s2",
   "name": "sello",
-  "t": 51.88,
+  "t": 44.95,
   "gain": 0.9
  },
  {
   "scene": "s2",
   "name": "whoosh",
-  "t": 53.47,
+  "t": 46.54,
   "gain": 0.5
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 64.984,
+  "t": 55.341,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 76.757,
+  "t": 63.87,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 85.505,
+  "t": 72.42,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 91.549,
+  "t": 76.71,
   "gain": 0.7
  },
  {
   "scene": "s2",
   "name": "sello",
-  "t": 94.583,
+  "t": 78.795,
   "gain": 0.9
  },
  {
   "scene": "s2",
   "name": "whoosh",
-  "t": 96.782,
+  "t": 80.414,
   "gain": 0.5
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 99.483,
+  "t": 82.534,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 107.265,
+  "t": 88.365,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 118.221,
+  "t": 97.113,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 123.428,
+  "t": 101.472,
   "gain": 0.7
  },
  {
   "scene": "s2",
   "name": "sello",
-  "t": 125.83,
+  "t": 103.409,
   "gain": 0.9
  },
  {
   "scene": "s2",
   "name": "whoosh",
-  "t": 132.395,
+  "t": 108.952,
   "gain": 0.5
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 145.754,
+  "t": 122.365,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 146.354,
+  "t": 122.965,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 148.41,
+  "t": 123.453,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 156.517,
+  "t": 130.284,
   "gain": 0.7
  },
  {
   "scene": "s2",
   "name": "sello",
-  "t": 159.358,
+  "t": 132.979,
   "gain": 0.9
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 160.871,
+  "t": 134.182,
   "gain": 0.8
  },
  {
   "scene": "s2",
   "name": "cinta",
-  "t": 161.531,
+  "t": 134.842,
   "gain": 0.55
  },
  {
   "scene": "s2",
   "name": "papel",
-  "t": 165.055,
+  "t": 137.443,
   "gain": 0.8
  },
  {
   "name": "whoosh",
-  "t": 168.083,
+  "t": 140.217,
   "gain": 0.45
  },
  {
   "name": "papel",
-  "t": 168.383,
+  "t": 140.517,
   "gain": 0.7
  },
  {
   "name": "whoosh",
-  "t": 168.913,
+  "t": 141.047,
   "gain": 0.3
  },
  {
   "scene": "s3",
   "name": "tecleo",
-  "t": 169.283,
+  "t": 141.417,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "scene": "s3",
   "name": "sello",
-  "t": 188.069,
+  "t": 157.097,
   "gain": 0.9
  },
  {
   "scene": "s3",
   "name": "whoosh",
-  "t": 189.659,
+  "t": 158.687,
   "gain": 0.5
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 190.899,
+  "t": 159.677,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "sello",
-  "t": 197.224,
+  "t": 165.803,
   "gain": 0.9
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 211.508,
+  "t": 178.438,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "cinta",
-  "t": 212.268,
+  "t": 179.198,
   "gain": 0.55
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 212.668,
+  "t": 179.598,
   "gain": 0.5
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 226.218,
+  "t": 189.733,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "whoosh",
-  "t": 227.576,
+  "t": 190.982,
   "gain": 0.5
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 230.22,
+  "t": 193.132,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 247.333,
+  "t": 207.095,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 252.75,
+  "t": 212.436,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 259.688,
+  "t": 218.101,
   "gain": 0.8
  },
  {
   "scene": "s3",
   "name": "papel",
-  "t": 265.48,
+  "t": 222.497,
   "gain": 0.7
  },
  {
   "scene": "s3",
   "name": "sello",
-  "t": 270.141,
+  "t": 226.854,
   "gain": 0.9
  },
  {
   "name": "hoja",
-  "t": 271.9,
+  "t": 228.233,
   "gain": 0.8
  },
  {
   "name": "whoosh",
-  "t": 272.65,
+  "t": 228.983,
   "gain": 0.35
  },
  {
   "scene": "s4",
   "name": "tecleo",
-  "t": 273.05,
+  "t": 229.383,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "scene": "s4",
   "name": "sello",
-  "t": 289.65,
+  "t": 243.562,
   "gain": 0.9
  },
  {
   "scene": "s4",
   "name": "whoosh",
-  "t": 291.24,
+  "t": 245.152,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 296.35,
+  "t": 249.386,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 300.798,
+  "t": 252.655,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 301.198,
+  "t": 253.055,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 307.793,
+  "t": 257.973,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 308.293,
+  "t": 258.473,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 311.594,
+  "t": 261.563,
   "gain": 0.7
  },
  {
   "scene": "s4",
   "name": "sello",
-  "t": 313.273,
+  "t": 262.789,
   "gain": 0.9
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 314.793,
+  "t": 263.207,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 320.067,
+  "t": 268.235,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "whoosh",
-  "t": 323.125,
+  "t": 270.736,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 330.14,
+  "t": 277.398,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 334.784,
+  "t": 281.194,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 336.471,
+  "t": 282.339,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 338.043,
+  "t": 283.847,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "whoosh",
-  "t": 340.843,
+  "t": 286.44,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 345.437,
+  "t": 290.42,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 357.321,
+  "t": 300.841,
   "gain": 0.7
  },
  {
   "scene": "s4",
   "name": "sello",
-  "t": 358.131,
+  "t": 301.651,
   "gain": 0.9
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 359.632,
+  "t": 302.229,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 365.414,
+  "t": 307.549,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "whoosh",
-  "t": 368.012,
+  "t": 309.074,
   "gain": 0.5
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 368.477,
+  "t": 309.539,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 373.164,
+  "t": 313.986,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 375.656,
+  "t": 315.821,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 386.89,
+  "t": 325.243,
   "gain": 0.7
  },
  {
   "scene": "s4",
   "name": "sello",
-  "t": 387.8,
+  "t": 326.153,
   "gain": 0.9
  },
  {
   "scene": "s4",
   "name": "papel",
-  "t": 395.801,
+  "t": 334.287,
   "gain": 0.8
  },
  {
   "scene": "s4",
   "name": "sello",
-  "t": 396.521,
+  "t": 335.007,
   "gain": 0.9
  },
  {
   "name": "papel",
-  "t": 398.367,
+  "t": 335.333,
   "gain": 0.7
  },
  {
   "name": "sello",
-  "t": 398.947,
+  "t": 335.913,
   "gain": 1.0
  },
  {
   "scene": "s5",
   "name": "tecleo",
-  "t": 399.517,
+  "t": 336.483,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "name": "whoosh",
-  "t": 399.867,
+  "t": 336.833,
   "gain": 0.3
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 416.875,
+  "t": 350.535,
   "gain": 0.9
  },
  {
   "scene": "s5",
   "name": "whoosh",
-  "t": 418.465,
+  "t": 352.125,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 419.705,
+  "t": 353.115,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 427.672,
+  "t": 360.492,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 428.825,
+  "t": 361.185,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 429.869,
+  "t": 361.915,
   "gain": 0.9
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 440.176,
+  "t": 371.803,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "whoosh",
-  "t": 444.027,
+  "t": 374.99,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 444.492,
+  "t": 375.455,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 457.17,
+  "t": 386.761,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 457.89,
+  "t": 387.481,
   "gain": 0.9
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 459.913,
+  "t": 390.026,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "whoosh",
-  "t": 471.132,
+  "t": 399.628,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 471.297,
+  "t": 399.793,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 475.504,
+  "t": 403.256,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 482.244,
+  "t": 409.394,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 483.14,
+  "t": 410.033,
   "gain": 0.9
  },
  {
   "scene": "s5",
   "name": "whoosh",
-  "t": 492.173,
+  "t": 417.601,
   "gain": 0.5
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 492.538,
+  "t": 417.966,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 503.502,
+  "t": 426.896,
   "gain": 0.8
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 504.122,
+  "t": 427.516,
   "gain": 0.9
  },
  {
   "scene": "s5",
   "name": "papel",
-  "t": 504.988,
+  "t": 427.803,
   "gain": 0.7
  },
  {
   "scene": "s5",
   "name": "sello",
-  "t": 508.087,
+  "t": 430.25,
   "gain": 0.9
  },
  {
   "name": "whoosh",
-  "t": 515.417,
+  "t": 436.817,
   "gain": 0.45
  },
  {
   "name": "papel",
-  "t": 515.717,
+  "t": 437.117,
   "gain": 0.7
  },
  {
   "name": "whoosh",
-  "t": 516.247,
+  "t": 437.647,
   "gain": 0.3
  },
  {
   "scene": "s6",
   "name": "tecleo",
-  "t": 516.617,
+  "t": 438.017,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "scene": "s6",
   "name": "sello",
-  "t": 529.556,
+  "t": 447.147,
   "gain": 0.9
  },
  {
   "scene": "s6",
   "name": "whoosh",
-  "t": 531.146,
+  "t": 448.737,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 532.286,
+  "t": 449.627,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 541.973,
+  "t": 456.984,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 544.675,
+  "t": 459.431,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "sello",
-  "t": 548.019,
+  "t": 463.53,
   "gain": 0.9
  },
  {
   "scene": "s6",
   "name": "whoosh",
-  "t": 550.587,
+  "t": 463.777,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 550.652,
+  "t": 463.842,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 555.265,
+  "t": 469.086,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 556.828,
+  "t": 469.239,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "whoosh",
-  "t": 560.136,
+  "t": 472.27,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 560.401,
+  "t": 472.535,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 564.457,
+  "t": 475.681,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 564.857,
+  "t": 476.081,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 565.257,
+  "t": 476.481,
   "gain": 0.5
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 576.925,
+  "t": 486.743,
   "gain": 0.8
  },
  {
   "scene": "s6",
   "name": "papel",
-  "t": 578.217,
+  "t": 487.615,
   "gain": 0.7
  },
  {
   "scene": "s6",
   "name": "sello",
-  "t": 582.09,
+  "t": 490.149,
   "gain": 0.9
  },
  {
   "scene": "s6",
   "name": "sello",
-  "t": 586.39,
+  "t": 494.254,
   "gain": 0.9
  },
  {
   "name": "papel",
-  "t": 587.833,
+  "t": 495.4,
   "gain": 0.7
  },
  {
   "name": "sello",
-  "t": 588.413,
+  "t": 495.98,
   "gain": 1.0
  },
  {
   "scene": "s7",
   "name": "tecleo",
-  "t": 588.983,
+  "t": 496.55,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "name": "whoosh",
-  "t": 589.333,
+  "t": 496.9,
   "gain": 0.3
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 598.309,
+  "t": 504.46,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "whoosh",
-  "t": 599.899,
+  "t": 506.05,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 603.776,
-  "gain": 0.5
- },
- {
-  "scene": "s7",
-  "name": "sello",
-  "t": 605.537,
-  "gain": 0.9
- },
- {
-  "scene": "s7",
-  "name": "papel",
-  "t": 609.567,
+  "t": 508.859,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 610.387,
+  "t": 511.32,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 611.494,
+  "t": 515.149,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 612.314,
+  "t": 515.969,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 612.647,
+  "t": 516.062,
+  "gain": 0.5
+ },
+ {
+  "scene": "s7",
+  "name": "papel",
+  "t": 516.868,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 613.467,
+  "t": 516.882,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 613.8,
+  "t": 517.674,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 615.02,
+  "t": 517.688,
+  "gain": 0.9
+ },
+ {
+  "scene": "s7",
+  "name": "sello",
+  "t": 518.894,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 619.204,
+  "t": 522.719,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 621.028,
+  "t": 524.062,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 623.926,
+  "t": 526.165,
   "gain": 0.8
  },
  {
   "scene": "s7",
   "name": "whoosh",
-  "t": 623.961,
+  "t": 526.2,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 624.836,
+  "t": 527.075,
   "gain": 0.7
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 627.067,
+  "t": 529.827,
   "gain": 0.7
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 627.777,
+  "t": 530.537,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 636.238,
+  "t": 537.661,
   "gain": 0.7
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 637.238,
+  "t": 538.661,
   "gain": 0.7
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 641.27,
+  "t": 543.402,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "whoosh",
-  "t": 643.21,
+  "t": 544.0,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 644.0,
+  "t": 544.79,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 644.62,
+  "t": 545.41,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 646.712,
+  "t": 548.221,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 647.332,
+  "t": 548.841,
   "gain": 0.9
  },
  {
   "scene": "s7",
   "name": "papel",
-  "t": 647.812,
+  "t": 549.321,
   "gain": 0.5
  },
  {
   "scene": "s7",
   "name": "sello",
-  "t": 648.432,
+  "t": 549.941,
   "gain": 0.9
  },
  {
   "name": "carpeta",
-  "t": 650.017,
+  "t": 551.15,
   "gain": 0.8
  },
  {
   "scene": "s8",
   "name": "tecleo",
-  "t": 651.217,
+  "t": 552.35,
   "gain": 0.4,
   "dur": 1.18
  },
  {
   "name": "carpeta",
-  "t": 651.267,
+  "t": 552.4,
+  "gain": 0.5
+ },
+ {
+  "scene": "s8",
+  "name": "whoosh",
+  "t": 556.51,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "sello",
-  "t": 655.851,
+  "t": 556.784,
   "gain": 0.9
  },
  {
   "scene": "s8",
-  "name": "whoosh",
-  "t": 656.157,
-  "gain": 0.5
- },
- {
-  "scene": "s8",
   "name": "papel",
-  "t": 657.097,
+  "t": 557.2,
   "gain": 0.8
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 661.26,
+  "t": 561.215,
   "gain": 0.8
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 665.946,
+  "t": 566.237,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 668.26,
+  "t": 568.719,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 671.026,
+  "t": 571.948,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 673.246,
+  "t": 573.143,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "sello",
-  "t": 673.906,
+  "t": 573.803,
   "gain": 0.9
  },
  {
   "scene": "s8",
   "name": "whoosh",
-  "t": 682.02,
+  "t": 582.752,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "tecleo",
-  "t": 682.82,
+  "t": 583.552,
   "gain": 0.55,
   "dur": 0.85
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 687.392,
+  "t": 587.272,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 688.288,
+  "t": 588.611,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 688.989,
+  "t": 590.504,
   "gain": 0.5
  },
  {
   "scene": "s8",
   "name": "papel",
-  "t": 689.889,
+  "t": 591.404,
   "gain": 0.5
  }
 ]

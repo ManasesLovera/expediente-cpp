@@ -1,0 +1,54 @@
+  esc01_p01 s6 semilla 1980: 3.40s 10.6cps hueco 0.56s
+  esc01_p01 s6 semilla 1981: 4.25s 8.5cps hueco 1.65s
+  esc01_p01 s6 semilla 1982: 3.68s 9.8cps hueco 0.74s
+  esc01_p01 s6 semilla 1983: 3.56s 10.1cps hueco 0.62s
+  esc01_p01 s6 semilla 1984: 3.28s 11.0cps hueco 0.75s
+OK esc01_p01 s6: 4.50s -> 3.40s nota 5.4 «palabras que el compilador ya sabía.»
+  esc01_p01 s7 semilla 1980: 4.81s 19.3cps hueco 0.40s
+OK esc01_p01 s7: 9.03s -> 4.81s nota 3.3 «Ce más más diecisiete se publicó en diciembre de dos mil diecisiete, y este es su expediente.»
+ESCRITO esc01_p01.wav
+  esc02_p02 s6 semilla 1980: 3.40s 10.9cps hueco 1.12s
+  esc02_p02 s6 semilla 1981: 4.07s 9.1cps hueco 0.49s
+  esc02_p02 s6 semilla 1982: 3.14s 11.8cps hueco 0.53s
+OK esc02_p02 s6: 5.37s -> 3.14s nota 4.2 «auto, y entre corchetes, néim y scór.»
+ESCRITO esc02_p02.wav
+  esc02_p04 s3 semilla 1980: 5.47s 9.3cps hueco 0.29s
+  esc02_p04 s3 semilla 1981: 5.01s 10.2cps hueco 0.59s
+  esc02_p04 s3 semilla 1982: 3.68s 13.9cps hueco 0.49s
+OK esc02_p04 s3: 8.59s -> 3.68s nota 2.1 «Esta receta, discráib, recibe un número o un texto.»
+  esc02_p04 s6 semilla 1980: 3.52s 6.5cps hueco 1.16s CORTADO
+  esc02_p04 s6 semilla 1981: 1.13s 20.4cps hueco 0.04s
+OK esc02_p04 s6: 4.23s -> 1.13s nota 4.4 «el programa no compila.»
+ESCRITO esc02_p04.wav
+  esc04_p02 s3 semilla 1980: 3.23s 6.2cps hueco 0.61s CORTADO
+  esc04_p02 s3 semilla 1981: 3.18s 6.3cps hueco 0.66s CORTADO
+  esc04_p02 s3 semilla 1982: 3.23s 6.2cps hueco 0.42s CORTADO
+  esc04_p02 s3 semilla 1983: 2.79s 7.2cps hueco 0.77s
+  esc04_p02 s3 semilla 1984: 3.23s 6.2cps hueco 0.57s CORTADO
+OK esc04_p02 s3: 5.32s -> 2.79s nota 18.8 «definición múltiple.»
+ESCRITO esc04_p02.wav
+  esc05_p01 s1 semilla 1980: 2.42s 14.9cps hueco 0.13s
+OK esc05_p01 s1: 5.02s -> 2.42s nota 1.1 «óptional, várian, éni y estring viú.»
+ESCRITO esc05_p01.wav
+  esc05_p03 s1 semilla 1980: 2.76s 15.9cps hueco 0.10s
+OK esc05_p03 s1: 7.07s -> 2.76s nota 0.1 «Esta celda puede tener un entero o un texto.»
+  esc05_p03 s3 semilla 1980: 1.45s 23.4cps hueco 0.04s
+  esc05_p03 s3 semilla 1981: 4.75s 7.2cps hueco 0.42s CORTADO
+  esc05_p03 s3 semilla 1982: 3.38s 10.1cps hueco 0.86s
+  esc05_p03 s3 semilla 1983: 1.66s 20.5cps hueco 0.04s
+OK esc05_p03 s3: 3.79s -> 1.66s nota 4.5 «lanza un error que puedes atrapar.»
+ESCRITO esc05_p03.wav
+  esc07_p02 s5 semilla 1980: 3.17s 12.6cps hueco 0.55s
+OK esc07_p02 s5: 9.49s -> 3.17s nota 3.4 «En ce más más catorce era solo un aviso.»
+ESCRITO esc07_p02.wav
+--- reinicio 01:42
+  esc08_p01 s0 semilla 1980: 5.74s 9.1cps hueco 0.94s
+  esc08_p01 s0 semilla 1981: 2.47s 21.1cps hueco 0.26s
+  esc08_p01 s0 semilla 1982: 2.76s 18.8cps hueco 0.29s
+OK esc08_p01 s0: 9.84s -> 2.76s nota 2.8 «Para cerrar, volvamos a las dos hojas del principio.»
+ESCRITO esc08_p01.wav
+  esc08_p03 s1 semilla 1980: 2.92s 13.7cps hueco 0.16s
+OK esc08_p03 s1: 5.12s -> 2.92s nota 2.3 «conceptos, rangos, módulos y corrutinas.»
+  esc08_p03 s2 semilla 1980: 0.93s 15.1cps hueco 0.07s
+OK esc08_p03 s2: 2.68s -> 0.93s nota 0.9 «Te espero ahí.»
+ESCRITO esc08_p03.wav

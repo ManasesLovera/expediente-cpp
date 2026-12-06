@@ -1,0 +1,1 @@
+Ahora vamos a ver los tipos de vocabulario: optional, variant, any y string_view. Se llaman así porque le dan palabras al código para decir cosas comunes: puede que no haya nada, es una cosa u otra, es cualquier cosa, y solo estoy mirando este texto.

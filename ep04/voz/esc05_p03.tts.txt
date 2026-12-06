@@ -1,0 +1,1 @@
+Várian guarda una sola cosa, de una lista cerrada de tipos, y siempre sabe cuál tiene. Esta celda puede tener un entero o un texto. Si le pides el tipo equivocado, no te devuelve basura: lanza un error que puedes atrapar. éni va más lejos: guarda un valor de casi cualquier tipo. Es flexible, pero para sacarlo tienes que saber el tipo exacto, así que conviene usarlo poco.

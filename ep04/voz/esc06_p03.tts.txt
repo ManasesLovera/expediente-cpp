@@ -1,0 +1,1 @@
+Los algoritmos paralelos reciben un primer argumento nuevo: la política de ejecución. Con par, le das permiso a sórt para repartir el trabajo en varios hilos, que son como varios trabajadores a la vez. Pero es un permiso, no una orden. En esta máquina, ge ce ce sin la librería te be be compila y ordena bien, pero usa un solo hilo. Antes de suponer que algo va más rápido, mídelo.

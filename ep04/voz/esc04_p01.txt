@@ -1,0 +1,1 @@
+Vamos ahora con cuatro cambios que quitan repetición al declarar: las variables inline, los namespaces anidados, atributos como nodiscard, y la copy elision garantizada. Algunos nombres suenan técnicos, pero la idea de cada uno es sencilla.

@@ -1,0 +1,1 @@
+Óptional guarda un valor que puede estar, o no estar. Antes, para decir no lo encontré, se usaban trucos: devolver cero, o menos uno, y esperar que todos recordaran el acuerdo. Con óptional, fáind éich devuelve la edad de Ana, o nul ópt, que significa nada. Y váliu or te deja elegir un valor de reserva para cuando no hay nada.

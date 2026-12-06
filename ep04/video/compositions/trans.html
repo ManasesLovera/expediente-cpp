@@ -30,7 +30,7 @@
         font-family: "Courier Prime", monospace; font-weight: 700; font-size: 34px; letter-spacing: 0.12em; text-transform: uppercase; }
       .ov-carpeta-label { position: absolute; left: 180px; bottom: 200px; font-family: "Anton", sans-serif; font-size: 170px; color: #1B1A17; text-transform: uppercase; }
       </style>
-      <div id="root" data-composition-id="trans" data-width="1920" data-height="1080" data-duration="695.8334">
+      <div id="root" data-composition-id="trans" data-width="1920" data-height="1080" data-duration="595.5">
       <div id="tr1" class="trans ov-persp"><div id="tr1-o" class="ov ov-carpeta"><div class="ov-tab mono">EXPEDIENTE · C++17</div><div class="ov-carpeta-label anton">C++17</div></div></div>
       <div id="tr2" class="trans"><div id="tr2-o" class="ov ov-recorte shadow"><div class="ov-recorte-in" data-torn="lr" data-amp="26"><div class="ov-label anton">Plantillas</div><div class="ov-rule"></div></div></div></div>
       <div id="tr3" class="trans"><div id="tr3-o" class="ov ov-hoja shadow"><div class="ov-cafe"></div></div></div>
@@ -51,26 +51,26 @@
           });
           gsap.set(root.querySelectorAll(".ov"), { x: 3000 });
           const tl = gsap.timeline({ paused: true });
-          tl.fromTo("#tr1-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 35.5033);
-      tl.fromTo("#tr1-o", { x: 0, rotationY: -96 }, { x: 0, rotationY: 0, duration: 0.7, ease: "expo.out" }, 35.5133);
-      tl.to("#tr1-o", { opacity: 0, duration: 0.01 }, 37.2433);
-      tl.to("#tr1-o", { rotationY: -96, duration: 0.45, ease: "power3.in" }, 36.7833);
-      tl.fromTo("#tr2-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 168.0933);
-      tl.to("#tr2-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 168.91330000000002);
-      tl.fromTo("#tr3-o", { x: 2400, rotation: 9 }, { x: -340, rotation: 2, duration: 0.7, ease: "expo.out" }, 271.88);
-      tl.to("#tr3-o", { x: -2950, rotation: -7, duration: 0.45, ease: "power3.in" }, 272.66);
-      tl.fromTo("#tr4-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 398.3467);
-      tl.fromTo("#tr4-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 398.8867);
-      tl.to("#tr4-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 399.86670000000004);
-      tl.fromTo("#tr5-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 515.4267);
-      tl.to("#tr5-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 516.2467);
-      tl.fromTo("#tr6-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 587.8134);
-      tl.fromTo("#tr6-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 588.3534000000001);
-      tl.to("#tr6-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 589.3334);
-      tl.fromTo("#tr7-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 650.0367);
-      tl.fromTo("#tr7-o", { x: 0, rotationY: -96 }, { x: 0, rotationY: 0, duration: 0.7, ease: "expo.out" }, 650.0467);
-      tl.to("#tr7-o", { opacity: 0, duration: 0.01 }, 651.7767);
-      tl.to("#tr7-o", { rotationY: -96, duration: 0.45, ease: "power3.in" }, 651.3167);
+          tl.fromTo("#tr1-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 30.669999999999998);
+      tl.fromTo("#tr1-o", { x: 0, rotationY: -96 }, { x: 0, rotationY: 0, duration: 0.7, ease: "expo.out" }, 30.68);
+      tl.to("#tr1-o", { opacity: 0, duration: 0.01 }, 32.41);
+      tl.to("#tr1-o", { rotationY: -96, duration: 0.45, ease: "power3.in" }, 31.95);
+      tl.fromTo("#tr2-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 140.2267);
+      tl.to("#tr2-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 141.04670000000002);
+      tl.fromTo("#tr3-o", { x: 2400, rotation: 9 }, { x: -340, rotation: 2, duration: 0.7, ease: "expo.out" }, 228.2133);
+      tl.to("#tr3-o", { x: -2950, rotation: -7, duration: 0.45, ease: "power3.in" }, 228.9933);
+      tl.fromTo("#tr4-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 335.31329999999997);
+      tl.fromTo("#tr4-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 335.8533);
+      tl.to("#tr4-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 336.8333);
+      tl.fromTo("#tr5-o", { x: -2900, rotation: -16 }, { x: -360, rotation: -11, duration: 0.72, ease: "expo.out" }, 436.8267);
+      tl.to("#tr5-o", { x: 2500, rotation: -6, duration: 0.46, ease: "power3.in" }, 437.6467);
+      tl.fromTo("#tr6-o", { x: 0, y: 1350, rotation: 3 }, { y: -210, rotation: -1, duration: 0.62, ease: "expo.out" }, 495.38);
+      tl.fromTo("#tr6-s", { opacity: 0, scale: 2.3 }, { opacity: 0.92, scale: 1, duration: 0.42, ease: "expo.out" }, 495.92);
+      tl.to("#tr6-o", { y: -1550, rotation: 2, duration: 0.42, ease: "power3.in" }, 496.90000000000003);
+      tl.fromTo("#tr7-o", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 551.17);
+      tl.fromTo("#tr7-o", { x: 0, rotationY: -96 }, { x: 0, rotationY: 0, duration: 0.7, ease: "expo.out" }, 551.18);
+      tl.to("#tr7-o", { opacity: 0, duration: 0.01 }, 552.91);
+      tl.to("#tr7-o", { rotationY: -96, duration: 0.45, ease: "power3.in" }, 552.4499999999999);
           window.__timelines["trans"] = tl;
         })();
       </script>

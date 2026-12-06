@@ -1,0 +1,1 @@
+C++17 limpió la casa. Quitó auto_ptr, el puntero inteligente que ya había reemplazado unique_ptr. Quitó la palabra register, los trígrafos, random_shuffle, y las viejas especificaciones de excepciones dinámicas. Y quitó algo curioso: sumarle uno a un bool, un valor que solo puede ser verdadero o falso. En C++14 era solo un aviso. En C++17 es un error.

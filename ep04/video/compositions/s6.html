@@ -126,7 +126,7 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
   #s6-cfg .src { font-family: "Courier Prime", monospace; font-weight: 700; font-size: 30px; white-space: pre; }
 
       </style>
-      <div id="root" data-composition-id="s6" data-width="1920" data-height="1080" data-duration="72.3667">
+      <div id="root" data-composition-id="s6" data-width="1920" data-height="1080" data-duration="58.5333">
 <div class="layer" data-p="0.6">
   <div class="desk" style="width:12000px"></div>
   <div class="o" style="left:3800px;top:900px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:300deg"></div>
@@ -150,7 +150,7 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
   <div class="stamp blue" id="s6-b3" style="left:1120px;top:680px;rotate:-5deg;font-size:76px">C++17</div>
 
   <!-- A2. el programa -->
-  <div class="o sheet shadow" id="s6-fcode" style="left:2040px;top:60px;width:980px;height:720px;rotate:-1deg">
+  <div class="o sheet shadow" id="s6-fcode" style="left:2020px;top:60px;width:1180px;height:720px;rotate:-1deg">
     <div class="mono meta">17_filesystem.cpp · C++17</div>
     <div class="code sm" data-src="17_filesystem.cpp" data-mark="8:s6-f8:blue,9:s6-f9:blue,11:s6-f11:blue"><span class="k">#include</span> &lt;filesystem&gt;
 <span class="k">#include</span> &lt;fstream&gt;
@@ -168,11 +168,11 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
     }
 }</div>
   </div>
-  <div class="o photo shadow" id="s6-cajon" style="left:3100px;top:330px;width:760px;rotate:2deg">
+  <div class="o photo shadow" id="s6-cajon" style="left:3250px;top:330px;width:640px;rotate:2deg">
     <img src="../assets/img/cajon_fichas.jpg" alt="Cajón de fichas de catálogo" />
   </div>
-  <div class="o credit" data-layout-ignore id="s6-ccred" style="left:3110px;top:880px;width:760px">Foto: Michael Holley · dominio público (Wikimedia Commons)</div>
-  <div class="o slip out shadow" id="s6-out" style="left:3080px;top:110px;width:700px;height:160px;rotate:-2deg">
+  <div class="o credit" data-layout-ignore id="s6-ccred" style="left:3260px;top:780px;width:640px">Foto: Michael Holley · dominio público (Wikimedia Commons)</div>
+  <div class="o slip out shadow" id="s6-out" style="left:3250px;top:110px;width:640px;height:160px;rotate:-2deg">
     <div class="lab">Salida</div>
     <div class="res log" data-log="17_filesystem.log" data-lines="4-4">"notes.txt" 5 bytes</div>
   </div>
@@ -407,7 +407,7 @@ function hfKit(sceneId, C, CE, TEXTS) {
   return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
 }
 
-          const C = [16.379, 17.016, 19.911, 23.065, 25.766, 28.468, 31.492, 34.645, 37.282, 38.758, 40.621, 42.419, 44.194, 48.25, 50.113, 50.879, 55.194, 58.153, 59.629, 60.718, 62.0, 65.863, 67.532, 70.363]; const CE = [16.766, 19.661, 22.815, 25.516, 28.218, 31.242, 34.395, 37.032, 38.508, 40.371, 42.169, 43.194, 48.0, 49.863, 50.629, 54.944, 57.903, 59.379, 60.468, 61.75, 65.613, 67.282, 70.113, 70.815]; const D = 72.3667;
+          const C = [12.32, 12.639, 15.198, 17.456, 19.377, 21.824, 25.603, 26.435, 29.072, 31.179, 31.632, 34.049, 34.928, 38.074, 39.689, 40.237, 45.329, 47.699, 48.771, 49.136, 49.998, 52.522, 53.937, 56.827]; const CE = [12.639, 15.057, 17.282, 19.11, 21.824, 25.273, 26.155, 29.072, 30.938, 31.346, 33.719, 34.178, 37.777, 39.41, 40.133, 44.999, 47.369, 48.534, 49.136, 49.998, 52.377, 53.875, 56.827, 57.205]; const D = 58.5333;
           const K = hfKit("s6", C, CE, {});
           const tl = gsap.timeline({ paused: true });
 
@@ -417,11 +417,11 @@ function hfKit(sceneId, C, CE, TEXTS) {
   K.rise(tl, "ipre", 1.000);
   K.rise(tl, "it1", 1.300);
   K.line(tl, "iu", 1.900);
-  K.rise(tl, "it2", 5.163);
-  K.rise(tl, "it3", 6.187);
-  K.slam(tl, "isel", 13.329);
-  K.cam(tl, 14.629, { x: 960, y: 540, z: 1 }, 1.4);
-  K.rise(tl, "rot", 16.129);
+  K.rise(tl, "it2", 4.051);
+  K.rise(tl, "it3", 5.033);
+  K.slam(tl, "isel", 9.520);
+  K.cam(tl, 10.820, { x: 960, y: 540, z: 1 }, 1.4);
+  K.rise(tl, "rot", 12.320);
 
   // A. origen
   K.drop(tl, "foto", C[0] - 0.3, { rot: -6 });

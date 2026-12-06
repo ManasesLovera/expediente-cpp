@@ -1,0 +1,1 @@
+Ojo: que el estándar quite algo no significa que tu compilador lo rechace al instante. GCC todavía acepta register y auto_ptr, pero con un aviso. Trata esos avisos como errores. Y entre lo obsoleto quedaron std::iterator, result_of y la cabecera codecvt.

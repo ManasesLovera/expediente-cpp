@@ -1,0 +1,1 @@
+Los namespaces son como apellidos para los nombres, para que dos librerías no choquen. Antes, un apellido de tres niveles se escribía con tres pares de llaves. Ahora basta con una línea: shop, cart y tax, separados por dos puntos dobles.

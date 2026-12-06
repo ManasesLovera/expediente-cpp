@@ -124,7 +124,7 @@ svg.draw path, svg.draw line, svg.draw rect, svg.draw circle, svg.draw polyline 
   #s3-out .res { font-size: 56px; }
 
       </style>
-      <div id="root" data-composition-id="s3" data-width="1920" data-height="1080" data-duration="103.7667">
+      <div id="root" data-composition-id="s3" data-width="1920" data-height="1080" data-duration="87.9667">
 <div class="layer" data-p="0.6">
   <div class="desk" style="width:12000px"></div>
   <div class="o" style="left:1800px;top:860px;width:460px;height:460px;background:url('../assets/tex/cafe.png') center/contain no-repeat;opacity:.6;rotate:200deg"></div>
@@ -408,7 +408,7 @@ function hfKit(sceneId, C, CE, TEXTS) {
   return { $, sfx, cam, camSet, drop, slide, slam, pop, rise, fade, type, mark, line, draw, tape, open, out, grain, C, CE, HEADLESS };
 }
 
-          const C = [22.226, 26.669, 27.177, 28.331, 32.194, 36.895, 38.887, 39.718, 42.935, 45.96, 46.661, 47.169, 48.323, 50.315, 53.339, 55.782, 57.645, 58.968, 61.347, 64.371, 67.718, 70.097, 72.54, 74.597, 78.46, 83.677, 84.895, 89.532, 90.815, 94.097, 95.831, 96.597, 99.815, 101.548]; const CE = [26.419, 26.927, 28.081, 31.944, 36.645, 38.637, 39.468, 42.685, 45.71, 46.411, 46.919, 48.073, 50.065, 53.089, 55.532, 57.395, 57.968, 61.097, 64.121, 67.468, 69.847, 72.29, 74.347, 78.21, 83.427, 84.645, 89.282, 90.565, 93.847, 95.581, 96.347, 99.565, 101.298, 102.194]; const D = 103.7667;
+          const C = [18.87, 22.566, 23.02, 24.776, 27.909, 32.243, 32.965, 35.285, 37.731, 38.729, 40.151, 40.755, 42.888, 42.942, 46.76, 48.445, 49.026, 50.24, 52.125, 55.688, 57.723, 60.935, 62.517, 63.116, 66.088, 71.229, 72.192, 75.232, 77.094, 79.793, 80.854, 81.48, 84.538, 86.127]; const CE = [22.236, 22.726, 24.518, 27.614, 31.949, 32.763, 34.991, 37.401, 38.48, 40.151, 40.469, 42.592, 42.942, 46.475, 48.146, 48.825, 49.49, 51.798, 55.415, 57.723, 60.682, 62.454, 63.116, 65.836, 70.935, 72.192, 74.979, 77.094, 79.679, 80.578, 81.377, 84.265, 86.127, 86.661]; const D = 87.9667;
           const K = hfKit("s3", C, CE, {});
           const tl = gsap.timeline({ paused: true });
 
@@ -418,11 +418,11 @@ function hfKit(sceneId, C, CE, TEXTS) {
   K.rise(tl, "ipre", 1.000);
   K.rise(tl, "it1", 1.300);
   K.line(tl, "iu", 1.900);
-  K.rise(tl, "it2", 5.873);
-  K.rise(tl, "it3", 7.026);
-  K.slam(tl, "isel", 19.176);
-  K.cam(tl, 20.476, { x: 960, y: 540, z: 1 }, 1.4);
-  K.rise(tl, "rot", 21.976);
+  K.rise(tl, "it2", 5.408);
+  K.rise(tl, "it3", 5.933);
+  K.slam(tl, "isel", 16.070);
+  K.cam(tl, 17.370, { x: 960, y: 540, z: 1 }, 1.4);
+  K.rise(tl, "rot", 18.870);
 
   // A. la suma de C++14 frente a la fold expression
   K.drop(tl, "old", C[0] - 0.2, { rot: -5 });

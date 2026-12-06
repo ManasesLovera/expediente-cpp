@@ -1,0 +1,1 @@
+Ahora vamos a ver cómo ce más más diecisiete acorta las plantillas, con dos ideas: las fóuld expréshons, o expresiones de plegado, y ce te a de: clas témpleit árguiument dedácshon, la deducción de los argumentos de una plantilla de clase. Las dos ahorran trabajo repetitivo.

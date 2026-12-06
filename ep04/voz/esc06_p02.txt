@@ -1,0 +1,1 @@
+Antes, para crear una carpeta o listar archivos, cada sistema operativo tenía su propia forma, o había que usar una librería externa. filesystem nació en la librería Boost, pasó por una especificación técnica de ISO, y en C++17 entró al estándar. Este programa crea la carpeta report, escribe un archivo, y lo lista con su tamaño: notes.txt, cinco bytes.

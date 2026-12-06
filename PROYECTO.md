@@ -99,6 +99,7 @@ Idea: acompañar cada episodio con un repo o cheat sheet con el detalle completo
 
 - Episodio 1 terminado (voz Ximena).
 - Episodio 2 terminado el 2026-12-05: `ep02/ep02.mp4`, 12:37, voz Rodrigo, con intro narrada y ficha de capítulo en cada cambio de tema.
+- Episodio 4 terminado el 2026-12-06: `ep04/ep04.mp4`, 9:55, voz Chatterbox Multilingual por defecto (parte en Colab GPU).
 - Meta de reutilización: skill `expediente-cpp`.
 
 ## Archivos actuales
