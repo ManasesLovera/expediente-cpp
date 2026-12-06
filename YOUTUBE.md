@@ -4,7 +4,7 @@ Títulos, descripciones, capítulos y textos de miniatura para los 8 episodios d
 playlist **"Expediente C++ | Curso en español: de 1979 a C++ moderno"**:
 <https://www.youtube.com/playlist?list=PLDec35dxaOGE>.
 
-Basado en `prompts/ep01`–`ep08` y en los guiones de ep01, ep02 y ep03 (2026-12-05).
+Basado en `prompts/ep01`–`ep08` y en los guiones de ep01–ep04 (actualizado el 2026-12-06).
 
 ## Criterios usados
 
@@ -19,8 +19,8 @@ Basado en `prompts/ep01`–`ep08` y en los guiones de ep01, ep02 y ep03 (2026-12
 - **Las dos primeras líneas de la descripción** (~150 caracteres) son las que se
   ven sin pulsar "más": repiten el gancho y la palabra clave.
 - **Capítulos** con marca de tiempo, empezando en `0:00` (mínimo 3, de 10 s o
-  más): mejoran retención y aparecen en Google. Los de ep01, ep02 y ep03 salen de
-  `video/timing.json` (inicio de cada escena); en ep04-ep08 hay que rellenarlos
+  más): mejoran retención y aparecen en Google. Los de ep01–ep04 salen de
+  `video/timing.json` (inicio de cada escena); en ep05-ep08 hay que rellenarlos
   tras el render.
 - **Una pregunta para comentarios** y un llamado a suscribirse concreto (el
   siguiente expediente), no genérico.
@@ -29,8 +29,8 @@ Basado en `prompts/ep01`–`ep08` y en los guiones de ep01, ep02 y ep03 (2026-12
 - **2 títulos alternativos** por episodio para la prueba A/B de YouTube Studio
   ("Probar y comparar"). La miniatura lleva 2-4 palabras que **complementan**
   el título, no lo repiten.
-- Los datos de las descripciones de ep01, ep02 y ep03 salen de sus guiones
-  (verificados en sus `FUENTES.md`). En ep04-ep08 los textos describen el plan del prompt:
+- Los datos de las descripciones de ep01–ep04 salen de sus guiones
+  (verificados en sus `FUENTES.md`). En ep05-ep08 los textos describen el plan del prompt:
   revisar contra el guion final antes de publicar y borrar lo que no entre.
 
 ## Etiquetas comunes
@@ -188,35 +188,47 @@ Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
 ## Episodio 4: C++17, menos ceremonia
 
-- **Estado:** por generar (`prompts/ep04_cpp17.md`).
-- **Título:** `C++17: de 20 líneas a 5 sin perder claridad | Expediente C++ #04`
+- **Estado:** listo (`ep04/ep04.mp4`, 9:55, voz Chatterbox Multilingual por defecto).
+- **Título:** `C++17: el mismo programa, sin la ceremonia de C++14 | Expediente C++ #04`
 - **Alternativa A:** `Lo mejor de C++17: optional, variant y structured bindings | Expediente C++ #04`
-- **Alternativa B:** `C++17 en 8 minutos: el código que ya deberías escribir | Expediente C++ #04`
+- **Alternativa B:** `C++17 en 10 minutos: el código que ya deberías escribir | Expediente C++ #04`
 - **Texto de miniatura:** `MENOS CEREMONIA`
 
 > [!note]
-> Ajustar "20 líneas a 5" al recuento real del hook antes de publicar.
+> El título original prometía "de 20 líneas a 5", pero el hook real compara 16
+> líneas con 15: lo que desaparece son los nombres de tipos, no las líneas. Por
+> eso el título habla de ceremonia y no de líneas.
 
 ```text
-Un bloque de C++14 lleno de ceremonia que en C++17 se reduce a unas pocas
-líneas. Te mostramos cómo, y dónde está la trampa.
+El mismo programa en C++14 y en C++17: misma salida, pero sin tipos repetidos.
+Así es C++17, el estándar de la "menos ceremonia".
 
-C++17 no trajo una revolución: trajo menos código repetido. Structured bindings,
-if y switch con inicializador, if constexpr, fold expressions, CTAD, variables
-inline, namespaces anidados, [[nodiscard]] y copy elision garantizada. Además,
-los tipos de vocabulario optional, variant, any y string_view (y el error del
+C++17 no trajo una revolución: trajo menos código repetido. Explicado desde cero
+y desde el problema que resuelve cada novedad: structured bindings, if y switch
+con inicializador e if constexpr; fold expressions y CTAD; variables inline,
+namespaces anidados, [[nodiscard]] y copy elision garantizada. Después, los
+tipos de vocabulario optional, variant, any y string_view (y la trampa del
 string_view colgante), filesystem, algoritmos paralelos y lo que se eliminó del
 lenguaje.
 
 Capítulos
-0:00 [rellenar tras el render]
+0:00 El mismo programa en C++14 y en C++17
+0:31 Desempaquetar y decidir: structured bindings e if
+2:20 Plantillas más cortas: fold expressions y CTAD
+3:48 Menos repetición: inline, namespaces, nodiscard y copy elision
+5:36 Tipos de vocabulario: optional, variant, any y string_view
+7:17 La biblioteca: filesystem y algoritmos paralelos
+8:16 Lo que se eliminó en C++17
+9:11 Antes y después (y rumbo a C++20)
 
-Todo el código del video está compilado. Código y cheat sheet: [enlace al repo]
+Todo el código del video está compilado (GCC, -std=c++17). Código y cheat
+sheet: [enlace al repo]
 
 Pregunta para ti: ¿tu proyecto ya usa C++17 o sigue en una versión anterior?
 ¿Por qué?
 
-Próximo expediente: C++20, el gran salto. Suscríbete para verlo.
+Próximo expediente: C++20, el gran salto, con concepts, ranges, modules y
+coroutines. Suscríbete para verlo.
 
 Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 
@@ -379,10 +391,9 @@ Playlist completa: https://www.youtube.com/playlist?list=PLDec35dxaOGE
 ## Antes de publicar
 
 - Sustituir `[enlace al repo]` (la playlist ya está enlazada).
-- Rellenar los capítulos de ep04-ep08 con `video/timing.json` de cada episodio
+- Rellenar los capítulos de ep05-ep08 con `video/timing.json` de cada episodio
   (inicio de cada escena) y revisar que el primero sea `0:00`.
 - Cotejar cada descripción con el guion final: quitar temas que no entraron y
-  ajustar las cifras del título o la miniatura (ep04, ep05) a lo que muestra el
-  video.
+  ajustar las cifras del título o la miniatura (ep05) a lo que muestra el video.
 - Tras publicar el siguiente episodio, editar la descripción del anterior para
   enlazarlo en la línea "Próximo expediente".
